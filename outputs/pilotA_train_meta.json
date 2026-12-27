@@ -1,0 +1,19 @@
+{
+  "seed": 1997,
+  "hidden": 128,
+  "lr": 0.001,
+  "blocks": 2,
+  "heads": 2,
+  "dropout": 0.2,
+  "cond_dropout_p": 0.5,
+  "max_len": 50,
+  "n_genre_tokens": 686,
+  "n_items": 56495,
+  "val_ndcg10_unconditioned_best": 30.8677,
+  "n_train": 2955000,
+  "n_val": 15000,
+  "n_test": 15000,
+  "elapsed_sec": 7907.1,
+  "peak_rss_gib": 8.758415222167969,
+  "peak_vram_mib": 1049.3515625
+}

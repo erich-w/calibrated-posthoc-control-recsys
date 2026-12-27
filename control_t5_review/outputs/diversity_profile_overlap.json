@@ -1,0 +1,65 @@
+{
+  "users": 15000,
+  "pairwise_profile_cosine": {
+    "mean": 0.24614426493644714,
+    "p5": 0.006969099282287063,
+    "p25": 0.08148687146604061,
+    "median": 0.20212915539741516,
+    "p75": 0.3710087090730667,
+    "p95": 0.6354071646928787
+  },
+  "within_genre_cross_user_top20_overlap": {
+    "('genre', 'pop')": {
+      "pool": 4219,
+      "backbone_top20_overlap": 0.05539492771747287,
+      "semantic_top20_overlap": 0.10682056925616526
+    },
+    "('genre', 'indie rock')": {
+      "pool": 1783,
+      "backbone_top20_overlap": 0.07815016757540895,
+      "semantic_top20_overlap": 0.11426249187215527
+    },
+    "('genre', 'electronic')": {
+      "pool": 1352,
+      "backbone_top20_overlap": 0.08285221132679609,
+      "semantic_top20_overlap": 0.18334500525236355
+    },
+    "('genre', 'alternative rock')": {
+      "pool": 1138,
+      "backbone_top20_overlap": 0.09899429600720504,
+      "semantic_top20_overlap": 0.1618334167083542
+    },
+    "('genre', 'singer-songwriter')": {
+      "pool": 1772,
+      "backbone_top20_overlap": 0.05750050020008003,
+      "semantic_top20_overlap": 0.10772770469664383
+    },
+    "('genre', 'hard rock')": {
+      "pool": 976,
+      "backbone_top20_overlap": 0.11767413931144916,
+      "semantic_top20_overlap": 0.1327623286986096
+    },
+    "('genre', 'soul')": {
+      "pool": 1541,
+      "backbone_top20_overlap": 0.11002301265696132,
+      "semantic_top20_overlap": 0.17848781951878345
+    },
+    "('genre', 'indie pop')": {
+      "pool": 1240,
+      "backbone_top20_overlap": 0.09105231569470841,
+      "semantic_top20_overlap": 0.1207022457860251
+    },
+    "('genre', 'punk')": {
+      "pool": 626,
+      "backbone_top20_overlap": 0.1481021204240848,
+      "semantic_top20_overlap": 0.2060280140070035
+    },
+    "('genre', 'synthpop')": {
+      "pool": 548,
+      "backbone_top20_overlap": 0.11981542617046818,
+      "semantic_top20_overlap": 0.2255139812915812
+    }
+  },
+  "mean_backbone_top20_overlap": 0.09595591170846347,
+  "mean_semantic_top20_overlap": 0.1537483577087685
+}

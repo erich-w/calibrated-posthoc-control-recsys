@@ -1,0 +1,15 @@
+{
+  "gate": "C2c'",
+  "component": "C3'_quota_diversity",
+  "criterion": "(a) mean coverage gap at the structural 60% satisfaction operating point within +-5.0pp of unsteered backbone coverage (62.00%); (b) HR@10 retention within CI of B-lambda at the same point (mean CI lower bound >= -2.0pp). Both required.",
+  "pool_k": 200,
+  "quota": 6,
+  "mean_coverage_gap_pp": 23.040604431691673,
+  "n_requests_cov_within_5pp": 0,
+  "n_requests_total": 19,
+  "mean_hr10_ci_lower_bound_pp": -7.955438596491228,
+  "n_requests_hr10_within_ci": 0,
+  "pass_a_coverage": false,
+  "pass_b_hr10_retention": false,
+  "verdict": "FAIL"
+}

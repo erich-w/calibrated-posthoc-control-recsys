@@ -1,0 +1,17 @@
+{
+  "gate": "S3",
+  "dataset": "m4a_onion",
+  "backbones_seeds": [1997, 13, 42],
+  "criterion": "calibrator C2a and composer T2 qualitative conclusions hold on >=2/3 backbones",
+  "n_calibrator_pass": 3,
+  "n_composer_T2_pass": 3,
+  "calibrator_holds": true,
+  "composer_holds": true,
+  "per_seed": {
+    "1997": {"calibrator": "PASS", "calib_pp": 2.0384037808368074, "blam_pp": 9.47, "composer_T2": "PASS", "composer_dominant": 3},
+    "13":   {"calibrator": "PASS", "calib_pp": 2.10, "blam_pp": 9.04, "composer_T2": "PASS", "composer_dominant": 3},
+    "42":   {"calibrator": "PASS", "calib_pp": 2.09, "blam_pp": 9.56, "composer_T2": "PASS", "composer_dominant": 3}
+  },
+  "verdict": "PASS",
+  "provenance_note": "Reconstructed from the completed eval run's stdout (control_t2/outputs/logs/s3_eval_stdout.log, committed) after a numpy-int serialization bug truncated the original json.dump mid-write (bug fixed in gate_s3_eval.py; the eval is deterministic so a re-run reproduces these exact numbers). seed-1997 calib_pp is the exact value recovered from the truncated JSON (2.0384..., == Phase-1 Gate C2a's 2.038pp); seeds 13/42 calib_pp and all blam_pp are the stdout-printed 2-dp values. Per-seed composer matched-point CIs were not captured in stdout; all three composers were dominant at 3/3 matched points {50,65,80}%."
+}

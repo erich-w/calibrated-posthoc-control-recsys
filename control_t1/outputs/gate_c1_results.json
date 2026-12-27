@@ -1,0 +1,39 @@
+{
+  "gate": "C1",
+  "phase_existence_gate": true,
+  "criterion_i_calibration_miscalibrated": true,
+  "criterion_i_detail": [
+    {
+      "type": "genre",
+      "n_targets_with_error_ge_10pp": 1,
+      "max_dispersion_pp": 6.819306893747419
+    },
+    {
+      "type": "novelty_tier",
+      "n_targets_with_error_ge_10pp": 4,
+      "max_dispersion_pp": 13.888226028626633
+    },
+    {
+      "type": "va",
+      "n_targets_with_error_ge_10pp": 1,
+      "max_dispersion_pp": 3.8737462663166937
+    }
+  ],
+  "criterion_ii_composition_broken": false,
+  "criterion_ii_detail": {
+    "n_2attr_broken": 0,
+    "n_2attr_total": 12
+  },
+  "criterion_iii_coverage_collapse": true,
+  "criterion_iii_detail": {
+    "unsteered_coverage_pct": 62.00194707496239,
+    "mean_steered_coverage_pct_at_60pct_satisfaction": 45.487526315789474,
+    "gap_pp": 16.514420759172914
+  },
+  "licensed_components": {
+    "C1_calibrator": true,
+    "C2_composer": false,
+    "C3_diversity_module": true
+  },
+  "verdict": "PROCEED"
+}

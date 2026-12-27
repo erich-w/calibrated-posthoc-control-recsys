@@ -1,0 +1,20 @@
+{
+  "gate": "SD2b",
+  "backbone": "sasrec",
+  "dataset": "steam_wckang",
+  "criterion": "bidirectional calibrator overall mean error on avoidance panel (14 values x [0.05, 0.1, 0.2], value-weighted) <= 5.0pp",
+  "n_val": 20000,
+  "n_test": 20000,
+  "lambda_full_per_type": {
+    "genres": 12.1949,
+    "price": 10.5028,
+    "pop_tier": 13.3963
+  },
+  "overall_mean_error_pp": 0.5154879071882794,
+  "per_type_pp": {
+    "genres": 0.299,
+    "price": 0.2031111111111111,
+    "pop_tier": 1.4051111111111112
+  },
+  "verdict": "PASS"
+}

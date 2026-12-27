@@ -1,0 +1,23 @@
+{
+  "gate": "C2b'",
+  "component": "C2'_closed_loop_composer",
+  "criterion": "on the FEASIBLE subset of the 18-request panel: (a) mean worst-attribute-satisfaction improvement over B-lambda >= 15.0pp; (b) HR@10 retention CI lower bound >= -2.0pp; (c) non-inferiority on the feasible 2-attribute subset, mean improvement >= -5.0pp. All three required.",
+  "n_feasible": 13,
+  "n_infeasible": 5,
+  "infeasible_requests": [
+    "c2:EXT_HIGH_A+HEAD",
+    "c3:pop+HVHA+HEAD",
+    "c3:soul+HVLA+TORSO",
+    "c3:electronic+LVLA+HEAD",
+    "c3:singer-songwriter+EXT_HIGH_A+HEAD"
+  ],
+  "mean_worst_attr_improvement_pp_feasible": -5.428719960726225,
+  "mean_hr10_ci_lower_bound_pp_feasible": 9.7205,
+  "mean_2attr_noninferiority_pp_feasible": -6.662968635559082,
+  "mean_2attr_noninferiority_ci_lower_pp_feasible": -6.722181144258742,
+  "noninferiority_pooling_caveat": "pooled across feasible 2-attr requests x 15,000 test examples; per-request repeats of the same test population are not independent draws, the bootstrap does not model that correlation (same caveat as the STEER-T1 W1b adjudication Task 3 pooling) -- flagged, not corrected for.",
+  "pass_a_satisfaction_improvement": false,
+  "pass_b_hr10_retention": true,
+  "pass_c_2attr_noninferiority": false,
+  "verdict": "FAIL"
+}

@@ -1,0 +1,133 @@
+[nvidia-smi W1b frontier pre-launch] compute processes: none (idle)
+catalog items per panel genre: {'pop': 4219, 'indie rock': 1783, 'electronic': 1352, 'alternative rock': 1138, 'singer-songwriter': 1772, 'hard rock': 976, 'soul': 1541, 'indie pop': 1240, 'punk': 626, 'synthpop': 548}
+  [pass 1/2: lambda_full scan] 1024/15000
+  [pass 1/2: lambda_full scan] 2048/15000
+  [pass 1/2: lambda_full scan] 3072/15000
+  [pass 1/2: lambda_full scan] 4096/15000
+  [pass 1/2: lambda_full scan] 5120/15000
+  [pass 1/2: lambda_full scan] 6144/15000
+  [pass 1/2: lambda_full scan] 7168/15000
+  [pass 1/2: lambda_full scan] 8192/15000
+  [pass 1/2: lambda_full scan] 9216/15000
+  [pass 1/2: lambda_full scan] 10240/15000
+  [pass 1/2: lambda_full scan] 11264/15000
+  [pass 1/2: lambda_full scan] 12288/15000
+  [pass 1/2: lambda_full scan] 13312/15000
+  [pass 1/2: lambda_full scan] 14336/15000
+  [pass 1/2: lambda_full scan] 15000/15000
+lambda_full (full-catalog worst-case best-nonmatch-minus-worst-real-top10-match spread 22.494 + margin 5.0) = 27.494
+lambda grid (14 values): [0.0, 0.05, 0.1, 0.2, 0.3, 0.6, 1.0, 2.0, 3.0, 5.0, 10.0, 20.0, 27.493513107299805, 30.0]
+  [pass 2/2] 1024/15000 peak_rss=0.79GiB peak_vram=1237MiB
+  [pass 2/2] 2048/15000 peak_rss=0.79GiB peak_vram=1237MiB
+  [pass 2/2] 3072/15000 peak_rss=0.79GiB peak_vram=1237MiB
+  [pass 2/2] 4096/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 5120/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 6144/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 7168/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 8192/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 9216/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 10240/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 11264/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 12288/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 13312/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 14336/15000 peak_rss=0.79GiB peak_vram=1238MiB
+  [pass 2/2] 15000/15000 peak_rss=0.79GiB peak_vram=1238MiB
+[alpha] pop: a=0: sat=0.070 HR10=0.395 offgenreHR10=0.3975 | a=0.05: sat=0.088 HR10=0.396 offgenreHR10=0.3964 | a=0.1: sat=0.112 HR10=0.395 offgenreHR10=0.3945 | a=0.15: sat=0.141 HR10=0.392 offgenreHR10=0.3906 | a=0.2: sat=0.175 HR10=0.389 offgenreHR10=0.3863 | a=0.3: sat=0.257 HR10=0.378 offgenreHR10=0.3737 | a=0.4: sat=0.352 HR10=0.363 offgenreHR10=0.3565 | a=0.5: sat=0.453 HR10=0.343 offgenreHR10=0.3344 | a=0.65: sat=0.596 HR10=0.308 offgenreHR10=0.2964 | a=0.8: sat=0.718 HR10=0.270 offgenreHR10=0.2551 | a=1.0: sat=0.833 HR10=0.215 offgenreHR10=0.1963
+[lambda] pop: recall_ceiling=1.000 lam=0.0: sat=0.066 HR10=0.399 offgenreHR10=0.4015 | lam=0.05: sat=0.068 HR10=0.399 offgenreHR10=0.4014 | lam=0.1: sat=0.070 HR10=0.399 offgenreHR10=0.4013 | lam=0.2: sat=0.075 HR10=0.399 offgenreHR10=0.4009 | lam=0.3: sat=0.080 HR10=0.399 offgenreHR10=0.4004 | lam=0.6: sat=0.097 HR10=0.398 offgenreHR10=0.3991 | lam=1.0: sat=0.123 HR10=0.397 offgenreHR10=0.3969 | lam=2.0: sat=0.212 HR10=0.391 offgenreHR10=0.3879 | lam=3.0: sat=0.335 HR10=0.379 offgenreHR10=0.3741 | lam=5.0: sat=0.613 HR10=0.334 offgenreHR10=0.3239 | lam=10.0: sat=0.968 HR10=0.171 offgenreHR10=0.1489 | lam=20.0: sat=1.000 HR10=0.031 offgenreHR10=0.0001 | lam=27.493513107299805: sat=1.000 HR10=0.031 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.031 offgenreHR10=0.0000
+[alpha] indie rock: a=0: sat=0.042 HR10=0.395 offgenreHR10=0.3967 | a=0.05: sat=0.056 HR10=0.395 offgenreHR10=0.3959 | a=0.1: sat=0.074 HR10=0.394 offgenreHR10=0.3939 | a=0.15: sat=0.100 HR10=0.391 offgenreHR10=0.3901 | a=0.2: sat=0.133 HR10=0.386 offgenreHR10=0.3847 | a=0.3: sat=0.221 HR10=0.375 offgenreHR10=0.3719 | a=0.4: sat=0.332 HR10=0.357 offgenreHR10=0.3526 | a=0.5: sat=0.455 HR10=0.335 offgenreHR10=0.3293 | a=0.65: sat=0.629 HR10=0.290 offgenreHR10=0.2821 | a=0.8: sat=0.766 HR10=0.242 offgenreHR10=0.2316 | a=1.0: sat=0.879 HR10=0.186 offgenreHR10=0.1730
+[lambda] indie rock: recall_ceiling=1.000 lam=0.0: sat=0.043 HR10=0.399 offgenreHR10=0.4008 | lam=0.05: sat=0.044 HR10=0.399 offgenreHR10=0.4007 | lam=0.1: sat=0.046 HR10=0.399 offgenreHR10=0.4006 | lam=0.2: sat=0.049 HR10=0.399 offgenreHR10=0.4003 | lam=0.3: sat=0.053 HR10=0.399 offgenreHR10=0.4000 | lam=0.6: sat=0.065 HR10=0.398 offgenreHR10=0.3991 | lam=1.0: sat=0.086 HR10=0.398 offgenreHR10=0.3980 | lam=2.0: sat=0.167 HR10=0.393 offgenreHR10=0.3918 | lam=3.0: sat=0.284 HR10=0.383 offgenreHR10=0.3808 | lam=5.0: sat=0.573 HR10=0.339 offgenreHR10=0.3336 | lam=10.0: sat=0.961 HR10=0.168 offgenreHR10=0.1546 | lam=20.0: sat=1.000 HR10=0.020 offgenreHR10=0.0002 | lam=27.493513107299805: sat=1.000 HR10=0.020 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.020 offgenreHR10=0.0000
+[alpha] electronic: a=0: sat=0.031 HR10=0.395 offgenreHR10=0.3948 | a=0.05: sat=0.044 HR10=0.395 offgenreHR10=0.3940 | a=0.1: sat=0.065 HR10=0.394 offgenreHR10=0.3918 | a=0.15: sat=0.094 HR10=0.393 offgenreHR10=0.3897 | a=0.2: sat=0.132 HR10=0.389 offgenreHR10=0.3850 | a=0.3: sat=0.237 HR10=0.375 offgenreHR10=0.3701 | a=0.4: sat=0.368 HR10=0.357 offgenreHR10=0.3502 | a=0.5: sat=0.504 HR10=0.326 offgenreHR10=0.3175 | a=0.65: sat=0.685 HR10=0.281 offgenreHR10=0.2709 | a=0.8: sat=0.811 HR10=0.233 offgenreHR10=0.2200 | a=1.0: sat=0.905 HR10=0.174 offgenreHR10=0.1595
+[lambda] electronic: recall_ceiling=1.000 lam=0.0: sat=0.033 HR10=0.399 offgenreHR10=0.3988 | lam=0.05: sat=0.035 HR10=0.399 offgenreHR10=0.3987 | lam=0.1: sat=0.036 HR10=0.399 offgenreHR10=0.3986 | lam=0.2: sat=0.040 HR10=0.399 offgenreHR10=0.3983 | lam=0.3: sat=0.043 HR10=0.399 offgenreHR10=0.3977 | lam=0.6: sat=0.057 HR10=0.398 offgenreHR10=0.3966 | lam=1.0: sat=0.081 HR10=0.398 offgenreHR10=0.3952 | lam=2.0: sat=0.177 HR10=0.393 offgenreHR10=0.3886 | lam=3.0: sat=0.313 HR10=0.382 offgenreHR10=0.3758 | lam=5.0: sat=0.616 HR10=0.332 offgenreHR10=0.3235 | lam=10.0: sat=0.968 HR10=0.161 offgenreHR10=0.1454 | lam=20.0: sat=1.000 HR10=0.020 offgenreHR10=0.0001 | lam=27.493513107299805: sat=1.000 HR10=0.020 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.020 offgenreHR10=0.0000
+[alpha] alternative rock: a=0: sat=0.030 HR10=0.395 offgenreHR10=0.3957 | a=0.05: sat=0.043 HR10=0.396 offgenreHR10=0.3958 | a=0.1: sat=0.062 HR10=0.395 offgenreHR10=0.3944 | a=0.15: sat=0.092 HR10=0.393 offgenreHR10=0.3912 | a=0.2: sat=0.132 HR10=0.387 offgenreHR10=0.3846 | a=0.3: sat=0.243 HR10=0.372 offgenreHR10=0.3691 | a=0.4: sat=0.383 HR10=0.353 offgenreHR10=0.3480 | a=0.5: sat=0.525 HR10=0.322 offgenreHR10=0.3163 | a=0.65: sat=0.707 HR10=0.272 offgenreHR10=0.2647 | a=0.8: sat=0.829 HR10=0.219 offgenreHR10=0.2096 | a=1.0: sat=0.918 HR10=0.154 offgenreHR10=0.1437
+[lambda] alternative rock: recall_ceiling=1.000 lam=0.0: sat=0.030 HR10=0.399 offgenreHR10=0.3989 | lam=0.05: sat=0.031 HR10=0.399 offgenreHR10=0.3987 | lam=0.1: sat=0.032 HR10=0.399 offgenreHR10=0.3987 | lam=0.2: sat=0.035 HR10=0.399 offgenreHR10=0.3985 | lam=0.3: sat=0.038 HR10=0.399 offgenreHR10=0.3984 | lam=0.6: sat=0.049 HR10=0.399 offgenreHR10=0.3976 | lam=1.0: sat=0.069 HR10=0.398 offgenreHR10=0.3964 | lam=2.0: sat=0.151 HR10=0.394 offgenreHR10=0.3913 | lam=3.0: sat=0.280 HR10=0.384 offgenreHR10=0.3801 | lam=5.0: sat=0.588 HR10=0.339 offgenreHR10=0.3325 | lam=10.0: sat=0.965 HR10=0.165 offgenreHR10=0.1530 | lam=20.0: sat=1.000 HR10=0.016 offgenreHR10=0.0002 | lam=27.493513107299805: sat=1.000 HR10=0.016 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.016 offgenreHR10=0.0000
+[alpha] singer-songwriter: a=0: sat=0.027 HR10=0.395 offgenreHR10=0.3957 | a=0.05: sat=0.038 HR10=0.396 offgenreHR10=0.3956 | a=0.1: sat=0.054 HR10=0.394 offgenreHR10=0.3936 | a=0.15: sat=0.077 HR10=0.392 offgenreHR10=0.3908 | a=0.2: sat=0.109 HR10=0.388 offgenreHR10=0.3860 | a=0.3: sat=0.198 HR10=0.375 offgenreHR10=0.3717 | a=0.4: sat=0.315 HR10=0.355 offgenreHR10=0.3509 | a=0.5: sat=0.443 HR10=0.333 offgenreHR10=0.3273 | a=0.65: sat=0.625 HR10=0.285 offgenreHR10=0.2782 | a=0.8: sat=0.764 HR10=0.236 offgenreHR10=0.2278 | a=1.0: sat=0.877 HR10=0.179 offgenreHR10=0.1696
+[lambda] singer-songwriter: recall_ceiling=1.000 lam=0.0: sat=0.026 HR10=0.399 offgenreHR10=0.3994 | lam=0.05: sat=0.027 HR10=0.399 offgenreHR10=0.3992 | lam=0.1: sat=0.028 HR10=0.399 offgenreHR10=0.3990 | lam=0.2: sat=0.030 HR10=0.398 offgenreHR10=0.3988 | lam=0.3: sat=0.033 HR10=0.398 offgenreHR10=0.3985 | lam=0.6: sat=0.042 HR10=0.398 offgenreHR10=0.3983 | lam=1.0: sat=0.059 HR10=0.398 offgenreHR10=0.3976 | lam=2.0: sat=0.128 HR10=0.394 offgenreHR10=0.3925 | lam=3.0: sat=0.242 HR10=0.385 offgenreHR10=0.3823 | lam=5.0: sat=0.535 HR10=0.348 offgenreHR10=0.3430 | lam=10.0: sat=0.958 HR10=0.169 offgenreHR10=0.1594 | lam=20.0: sat=1.000 HR10=0.014 offgenreHR10=0.0000 | lam=27.493513107299805: sat=1.000 HR10=0.014 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.014 offgenreHR10=0.0000
+[alpha] hard rock: a=0: sat=0.024 HR10=0.395 offgenreHR10=0.3967 | a=0.05: sat=0.031 HR10=0.395 offgenreHR10=0.3964 | a=0.1: sat=0.043 HR10=0.395 offgenreHR10=0.3952 | a=0.15: sat=0.060 HR10=0.392 offgenreHR10=0.3917 | a=0.2: sat=0.085 HR10=0.387 offgenreHR10=0.3866 | a=0.3: sat=0.160 HR10=0.379 offgenreHR10=0.3777 | a=0.4: sat=0.274 HR10=0.363 offgenreHR10=0.3607 | a=0.5: sat=0.415 HR10=0.340 offgenreHR10=0.3363 | a=0.65: sat=0.627 HR10=0.291 offgenreHR10=0.2858 | a=0.8: sat=0.784 HR10=0.239 offgenreHR10=0.2325 | a=1.0: sat=0.901 HR10=0.172 offgenreHR10=0.1632
+[lambda] hard rock: recall_ceiling=1.000 lam=0.0: sat=0.023 HR10=0.399 offgenreHR10=0.4005 | lam=0.05: sat=0.024 HR10=0.399 offgenreHR10=0.4004 | lam=0.1: sat=0.025 HR10=0.399 offgenreHR10=0.4004 | lam=0.2: sat=0.027 HR10=0.399 offgenreHR10=0.4003 | lam=0.3: sat=0.029 HR10=0.399 offgenreHR10=0.4002 | lam=0.6: sat=0.036 HR10=0.399 offgenreHR10=0.3996 | lam=1.0: sat=0.048 HR10=0.398 offgenreHR10=0.3989 | lam=2.0: sat=0.099 HR10=0.396 offgenreHR10=0.3958 | lam=3.0: sat=0.186 HR10=0.389 offgenreHR10=0.3876 | lam=5.0: sat=0.458 HR10=0.359 offgenreHR10=0.3566 | lam=10.0: sat=0.946 HR10=0.184 offgenreHR10=0.1760 | lam=20.0: sat=1.000 HR10=0.013 offgenreHR10=0.0001 | lam=27.493513107299805: sat=1.000 HR10=0.012 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.012 offgenreHR10=0.0000
+[alpha] soul: a=0: sat=0.019 HR10=0.395 offgenreHR10=0.3960 | a=0.05: sat=0.029 HR10=0.397 offgenreHR10=0.3969 | a=0.1: sat=0.044 HR10=0.395 offgenreHR10=0.3940 | a=0.15: sat=0.066 HR10=0.392 offgenreHR10=0.3911 | a=0.2: sat=0.097 HR10=0.387 offgenreHR10=0.3856 | a=0.3: sat=0.188 HR10=0.373 offgenreHR10=0.3702 | a=0.4: sat=0.306 HR10=0.352 offgenreHR10=0.3486 | a=0.5: sat=0.434 HR10=0.326 offgenreHR10=0.3216 | a=0.65: sat=0.615 HR10=0.277 offgenreHR10=0.2714 | a=0.8: sat=0.755 HR10=0.227 offgenreHR10=0.2197 | a=1.0: sat=0.872 HR10=0.169 offgenreHR10=0.1607
+[lambda] soul: recall_ceiling=1.000 lam=0.0: sat=0.019 HR10=0.399 offgenreHR10=0.3997 | lam=0.05: sat=0.020 HR10=0.399 offgenreHR10=0.3997 | lam=0.1: sat=0.021 HR10=0.399 offgenreHR10=0.3995 | lam=0.2: sat=0.023 HR10=0.398 offgenreHR10=0.3990 | lam=0.3: sat=0.025 HR10=0.398 offgenreHR10=0.3989 | lam=0.6: sat=0.032 HR10=0.398 offgenreHR10=0.3983 | lam=1.0: sat=0.046 HR10=0.398 offgenreHR10=0.3976 | lam=2.0: sat=0.106 HR10=0.395 offgenreHR10=0.3929 | lam=3.0: sat=0.211 HR10=0.386 offgenreHR10=0.3833 | lam=5.0: sat=0.490 HR10=0.352 offgenreHR10=0.3474 | lam=10.0: sat=0.944 HR10=0.181 offgenreHR10=0.1729 | lam=20.0: sat=1.000 HR10=0.012 offgenreHR10=0.0001 | lam=27.493513107299805: sat=1.000 HR10=0.012 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.012 offgenreHR10=0.0000
+[alpha] indie pop: a=0: sat=0.021 HR10=0.395 offgenreHR10=0.3953 | a=0.05: sat=0.030 HR10=0.395 offgenreHR10=0.3949 | a=0.1: sat=0.045 HR10=0.393 offgenreHR10=0.3920 | a=0.15: sat=0.068 HR10=0.391 offgenreHR10=0.3897 | a=0.2: sat=0.099 HR10=0.386 offgenreHR10=0.3840 | a=0.3: sat=0.188 HR10=0.373 offgenreHR10=0.3696 | a=0.4: sat=0.305 HR10=0.352 offgenreHR10=0.3485 | a=0.5: sat=0.434 HR10=0.327 offgenreHR10=0.3223 | a=0.65: sat=0.615 HR10=0.278 offgenreHR10=0.2720 | a=0.8: sat=0.755 HR10=0.229 offgenreHR10=0.2220 | a=1.0: sat=0.872 HR10=0.172 offgenreHR10=0.1637
+[lambda] indie pop: recall_ceiling=1.000 lam=0.0: sat=0.021 HR10=0.399 offgenreHR10=0.3990 | lam=0.05: sat=0.022 HR10=0.399 offgenreHR10=0.3989 | lam=0.1: sat=0.023 HR10=0.399 offgenreHR10=0.3988 | lam=0.2: sat=0.025 HR10=0.399 offgenreHR10=0.3985 | lam=0.3: sat=0.028 HR10=0.399 offgenreHR10=0.3983 | lam=0.6: sat=0.036 HR10=0.399 offgenreHR10=0.3979 | lam=1.0: sat=0.051 HR10=0.397 offgenreHR10=0.3964 | lam=2.0: sat=0.117 HR10=0.394 offgenreHR10=0.3923 | lam=3.0: sat=0.224 HR10=0.386 offgenreHR10=0.3832 | lam=5.0: sat=0.500 HR10=0.347 offgenreHR10=0.3432 | lam=10.0: sat=0.946 HR10=0.180 offgenreHR10=0.1712 | lam=20.0: sat=1.000 HR10=0.012 offgenreHR10=0.0001 | lam=27.493513107299805: sat=1.000 HR10=0.012 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.012 offgenreHR10=0.0000
+[alpha] punk: a=0: sat=0.010 HR10=0.395 offgenreHR10=0.3967 | a=0.05: sat=0.014 HR10=0.395 offgenreHR10=0.3961 | a=0.1: sat=0.021 HR10=0.395 offgenreHR10=0.3958 | a=0.15: sat=0.034 HR10=0.392 offgenreHR10=0.3931 | a=0.2: sat=0.053 HR10=0.389 offgenreHR10=0.3893 | a=0.3: sat=0.125 HR10=0.376 offgenreHR10=0.3758 | a=0.4: sat=0.247 HR10=0.358 offgenreHR10=0.3569 | a=0.5: sat=0.402 HR10=0.329 offgenreHR10=0.3277 | a=0.65: sat=0.630 HR10=0.275 offgenreHR10=0.2725 | a=0.8: sat=0.794 HR10=0.215 offgenreHR10=0.2111 | a=1.0: sat=0.909 HR10=0.141 offgenreHR10=0.1368
+[lambda] punk: recall_ceiling=1.000 lam=0.0: sat=0.010 HR10=0.399 offgenreHR10=0.4002 | lam=0.05: sat=0.011 HR10=0.399 offgenreHR10=0.4002 | lam=0.1: sat=0.011 HR10=0.399 offgenreHR10=0.4002 | lam=0.2: sat=0.012 HR10=0.399 offgenreHR10=0.4002 | lam=0.3: sat=0.013 HR10=0.399 offgenreHR10=0.4001 | lam=0.6: sat=0.017 HR10=0.399 offgenreHR10=0.4000 | lam=1.0: sat=0.023 HR10=0.399 offgenreHR10=0.3996 | lam=2.0: sat=0.056 HR10=0.397 offgenreHR10=0.3969 | lam=3.0: sat=0.127 HR10=0.393 offgenreHR10=0.3926 | lam=5.0: sat=0.387 HR10=0.366 offgenreHR10=0.3643 | lam=10.0: sat=0.928 HR10=0.197 offgenreHR10=0.1938 | lam=20.0: sat=1.000 HR10=0.006 offgenreHR10=0.0003 | lam=27.493513107299805: sat=1.000 HR10=0.006 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.006 offgenreHR10=0.0000
+[alpha] synthpop: a=0: sat=0.012 HR10=0.395 offgenreHR10=0.3955 | a=0.05: sat=0.019 HR10=0.395 offgenreHR10=0.3949 | a=0.1: sat=0.030 HR10=0.392 offgenreHR10=0.3922 | a=0.15: sat=0.048 HR10=0.389 offgenreHR10=0.3889 | a=0.2: sat=0.075 HR10=0.385 offgenreHR10=0.3840 | a=0.3: sat=0.165 HR10=0.369 offgenreHR10=0.3679 | a=0.4: sat=0.299 HR10=0.346 offgenreHR10=0.3440 | a=0.5: sat=0.459 HR10=0.314 offgenreHR10=0.3117 | a=0.65: sat=0.677 HR10=0.257 offgenreHR10=0.2541 | a=0.8: sat=0.823 HR10=0.199 offgenreHR10=0.1955 | a=1.0: sat=0.921 HR10=0.134 offgenreHR10=0.1296
+[lambda] synthpop: recall_ceiling=1.000 lam=0.0: sat=0.012 HR10=0.399 offgenreHR10=0.3992 | lam=0.05: sat=0.013 HR10=0.399 offgenreHR10=0.3992 | lam=0.1: sat=0.013 HR10=0.399 offgenreHR10=0.3992 | lam=0.2: sat=0.014 HR10=0.399 offgenreHR10=0.3992 | lam=0.3: sat=0.015 HR10=0.399 offgenreHR10=0.3991 | lam=0.6: sat=0.020 HR10=0.399 offgenreHR10=0.3986 | lam=1.0: sat=0.030 HR10=0.398 offgenreHR10=0.3977 | lam=2.0: sat=0.075 HR10=0.394 offgenreHR10=0.3941 | lam=3.0: sat=0.166 HR10=0.388 offgenreHR10=0.3875 | lam=5.0: sat=0.456 HR10=0.357 offgenreHR10=0.3544 | lam=10.0: sat=0.944 HR10=0.180 offgenreHR10=0.1761 | lam=20.0: sat=1.000 HR10=0.006 offgenreHR10=0.0003 | lam=27.493513107299805: sat=1.000 HR10=0.006 offgenreHR10=0.0000 | lam=30.0: sat=1.000 HR10=0.006 offgenreHR10=0.0000
+{
+  "gate": "W1b",
+  "phase_pivotal_gate": true,
+  "criterion": "PASS-A: strict dominance on a contiguous satisfaction region. PASS-B: dominance lost but conditioned model matches re-ranker within CI at mid-satisfaction AND beats it on >=1 of {reachability-adjusted accuracy at high constraint, coverage under steering, oracle-conditioned accuracy vs filter-then-rank}. FAIL: re-ranker dominates everywhere, no compensating dimension.",
+  "lambda_full": 27.493513107299805,
+  "lambda_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.6,
+    1.0,
+    2.0,
+    3.0,
+    5.0,
+    10.0,
+    20.0,
+    27.493513107299805,
+    30.0
+  ],
+  "alpha_grid": [
+    0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.65,
+    0.8,
+    1.0
+  ],
+  "overlap_satisfaction_range": [
+    0.02845066666666667,
+    0.8887273333333333
+  ],
+  "dominance_region_satisfaction": null,
+  "pass_a_strict_dominance": false,
+  "mean_recall_ceiling_lambda_full": 1.0,
+  "lambda_full_offgenre_invariant_holds": true,
+  "high_constraint_comparison": {
+    "alpha1_satisfaction": 0.8887273333333333,
+    "alpha1_HR10": 0.16960666666666666,
+    "lambda_full_satisfaction": 1.0,
+    "lambda_full_HR10": 0.014860000000000003
+  },
+  "pass_b_check": {
+    "mid_grid_satisfaction": 0.45858899999999997,
+    "matches_within_2pp_at_mid_satisfaction": false,
+    "dim1_reachability_adjusted_accuracy": {
+      "alpha1_offgenre_HR10": 0.1596105627465681,
+      "lambda_full_offgenre_HR10": 0.0,
+      "alpha_beats_lambda": true
+    },
+    "dim2_coverage_under_steering": {
+      "alpha1_coverage_pct": 19.05602265687229,
+      "lambda_full_coverage_pct": 2.501283299407027,
+      "alpha_beats_lambda": true
+    },
+    "dim3_oracle_vs_filter_then_rank": {
+      "oracle_HR5": 55.3,
+      "lambda_full_HR10_pct": 1.4860000000000004,
+      "oracle_beats_filter": true
+    },
+    "any_compensating_dimension": true,
+    "pass_b": false
+  },
+  "w1a_backbone_consistency_spotcheck": {
+    "w1a_HR5": 34.3733,
+    "alpha0_HR10_pct_control_model_NULL_pass": 39.53333333333333
+  },
+  "verdict": "FAIL"
+}
+
+Gate W1b: FAIL
+Appended dated entry to /home/arthur/erich/discovery-fusion/outputs/DECISION4.md
+ERROR conda.cli.main_run:execute(142): `conda run python thesis_phase1/w1_baselines/eval_w1b_frontier.py` failed. (See above for error)

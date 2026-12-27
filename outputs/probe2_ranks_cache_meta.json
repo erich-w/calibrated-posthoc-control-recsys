@@ -1,0 +1,45 @@
+{
+  "channels": {
+    "ivec256": {
+      "coverage_pct": 100.0,
+      "dim": 100
+    },
+    "blf_spectral": {
+      "coverage_pct": 99.99,
+      "dim": 980
+    },
+    "lyrics_tfidf": {
+      "coverage_pct": 100.0,
+      "dim": 1000
+    },
+    "genres_tfidf": {
+      "coverage_pct": 100.0,
+      "dim": 685
+    },
+    "chroma_bow": {
+      "coverage_pct": 100.0,
+      "dim": 500
+    },
+    "concat[ivec256+blf_spectral+lyrics_tfidf+genres_tfidf]": {
+      "coverage_pct": null,
+      "dim": 2765,
+      "components": [
+        "ivec256",
+        "blf_spectral",
+        "lyrics_tfidf",
+        "genres_tfidf"
+      ]
+    }
+  },
+  "methods": [
+    "blf_spectral",
+    "chroma_bow",
+    "concat[ivec256+blf_spectral+lyrics_tfidf+genres_tfidf]",
+    "genres_tfidf",
+    "ivec256",
+    "lyrics_tfidf",
+    "popularity",
+    "sasrec"
+  ],
+  "n_test": 15000
+}

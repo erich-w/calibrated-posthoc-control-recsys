@@ -1,0 +1,20 @@
+[nvidia-smi CONTROL-T3 Stage 0.1 ablation pre-launch] compute processes: none (idle)
+[m4a_w1a_sasrec] isotonic=2.038pp  PV-NAP=5.450pp  PV-LIN=2.038pp  better_ablation=2.038pp  diff(better-iso)=+0.000pp  -> GRANULARITY
+[common_amz] loading cached S from /home/arthur/erich/discovery-fusion/control_t2/outputs/s2_itemknn_S.npz
+[amazon_item_knn] isotonic=4.000pp  PV-NAP=3.658pp  PV-LIN=4.000pp  better_ablation=3.658pp  diff(better-iso)=-0.342pp  -> GRANULARITY
+
+wrote /home/arthur/erich/discovery-fusion/control_t3/outputs/ablation_pv_results.json  (1929s)
+{
+  "m4a": {
+    "isotonic_overall_pp_FROZEN": 2.0384037808368074,
+    "pv_nap_overall_pp": 5.450026330194976,
+    "pv_lin_overall_pp": 2.0384037808368074,
+    "record": "GRANULARITY"
+  },
+  "amazon": {
+    "isotonic_overall_pp_FROZEN": 4.000244175917224,
+    "pv_nap_overall_pp": 3.6579479590842605,
+    "pv_lin_overall_pp": 4.0002431955776725,
+    "record": "GRANULARITY"
+  }
+}

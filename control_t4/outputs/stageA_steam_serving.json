@@ -1,0 +1,159 @@
+{
+  "dataset": "steam",
+  "backbone": "sasrec",
+  "stop": false,
+  "bar_sc2": {
+    "anchor_pp": 6.623312836246831,
+    "rederived_pp": 6.623312836246831,
+    "ok": true
+  },
+  "cells": [
+    {
+      "median_ms": 1.2801565026165918,
+      "p95_ms": 1.3833485540089896,
+      "p99_ms": 1.4247887726378392,
+      "ci95_median_ms": [
+        1.2762769983964972,
+        1.2830619962187484
+      ],
+      "rps": 781.1544900612055,
+      "n_timed": 200,
+      "p99_over_median": 1.1129801471348422,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "A",
+      "dataset": "steam",
+      "cache": "COLD",
+      "peak_rss_gib": 1.2130012512207031,
+      "peak_vram_mib": 164.35009765625
+    },
+    {
+      "median_ms": 0.11676700160023756,
+      "p95_ms": 0.12720584563794546,
+      "p99_ms": 0.13645348401041696,
+      "ci95_median_ms": [
+        0.1162925036624074,
+        0.11724700016202405
+      ],
+      "rps": 8564.063359471975,
+      "n_timed": 200,
+      "p99_over_median": 1.1685962826859069,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "A",
+      "dataset": "steam",
+      "cache": "WARM",
+      "peak_rss_gib": 1.2130775451660156,
+      "peak_vram_mib": 163.23046875
+    },
+    {
+      "median_ms": 1.5389129985123873,
+      "p95_ms": 1.6051926504587755,
+      "p99_ms": 1.6783301899704384,
+      "ci95_median_ms": [
+        1.5310015005525202,
+        1.5519849985139444
+      ],
+      "rps": 649.8093140851137,
+      "n_timed": 200,
+      "p99_over_median": 1.0905945895530291,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "B",
+      "dataset": "steam",
+      "cache": "COLD",
+      "peak_rss_gib": 1.2130775451660156,
+      "peak_vram_mib": 164.35009765625
+    },
+    {
+      "median_ms": 0.2554365019022953,
+      "p95_ms": 0.28067219755030237,
+      "p99_ms": 0.3038657498836982,
+      "ci95_median_ms": [
+        0.2520260022720322,
+        0.2571399963926524
+      ],
+      "rps": 3914.8672666309103,
+      "n_timed": 200,
+      "p99_over_median": 1.1895940776699454,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "B",
+      "dataset": "steam",
+      "cache": "WARM",
+      "peak_rss_gib": 1.2130813598632812,
+      "peak_vram_mib": 163.23046875
+    },
+    {
+      "median_ms": 1.3345545012271032,
+      "p95_ms": 1.4075261540710926,
+      "p99_ms": 1.4516162052314028,
+      "ci95_median_ms": [
+        1.3289589987834916,
+        1.3426389996311627
+      ],
+      "rps": 749.3137216056106,
+      "n_timed": 200,
+      "p99_over_median": 1.0877159410849562,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "D",
+      "dataset": "steam",
+      "cache": "COLD",
+      "peak_rss_gib": 1.2130889892578125,
+      "peak_vram_mib": 164.36181640625
+    },
+    {
+      "median_ms": 0.15472200175281614,
+      "p95_ms": 0.1687044488789979,
+      "p99_ms": 0.17744193944963627,
+      "ci95_median_ms": [
+        0.15283199900295585,
+        0.15717000496806577
+      ],
+      "rps": 6463.204900862128,
+      "n_timed": 200,
+      "p99_over_median": 1.14684361266937,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "D",
+      "dataset": "steam",
+      "cache": "WARM",
+      "peak_rss_gib": 1.2130889892578125,
+      "peak_vram_mib": 163.2421875
+    },
+    {
+      "median_ms": 17.217772499861894,
+      "p95_ms": 24.4655729511578,
+      "p99_ms": 29.161308185575752,
+      "ci95_median_ms": [
+        11.159570000017993,
+        23.10986399970716
+      ],
+      "rps": 58.079522191852696,
+      "n_timed": 18,
+      "p99_over_median": 1.6936748459076028,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "C",
+      "dataset": "steam",
+      "cache": "COLD",
+      "peak_rss_gib": 1.2130928039550781,
+      "peak_vram_mib": 438.83154296875,
+      "composer_mean_iters": 4.388888888888889
+    },
+    {
+      "median_ms": 15.867277503275545,
+      "p95_ms": 23.1272790548246,
+      "p99_ms": 27.849448614797428,
+      "ci95_median_ms": [
+        9.75353649482713,
+        21.828092998475768
+      ],
+      "rps": 63.02278382624657,
+      "n_timed": 18,
+      "p99_over_median": 1.7551497797305402,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "C",
+      "dataset": "steam",
+      "cache": "WARM",
+      "peak_rss_gib": 1.2130928039550781,
+      "peak_vram_mib": 438.83154296875,
+      "composer_mean_iters": 4.388888888888889
+    }
+  ],
+  "elapsed_s": 63.84961795806885
+}

@@ -1,0 +1,573 @@
+{
+  "per_request": [
+    {
+      "id": "c2:punk+EXT_HIGH_A",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 13,
+      "final_lambda": {
+        "genre:punk": 21.50142029248284,
+        "va:EXT_HIGH_A": 26.025110362857532
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:punk": 88.50933313369751,
+        "va:EXT_HIGH_A": 88.28133344650269
+      },
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct_TEST": 80.31465911865234,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.61399841308594,
+      "worst_attr_improvement_pp": 8.299339294433594,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.5400000214576721,
+      "composer_HR10_pct_TEST": 0.6800000071525574,
+      "HR10_diff_pp": 0.13999999999999999,
+      "HR10_diff_ci95_pp": [
+        0.08,
+        0.20666666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:punk+LVLA",
+      "hypothesis": "tension",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 7,
+      "final_lambda": {
+        "genre:punk": 15.57620171013916,
+        "va:LVLA": 18.220447498439416
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:punk": 88.30933570861816,
+        "va:LVLA": 88.23333382606506
+      },
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 96.66533660888672,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.38865661621094,
+      "worst_attr_improvement_pp": -8.276677131652832,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.3733333349227905,
+      "composer_HR10_pct_TEST": 1.6533334255218506,
+      "HR10_diff_pp": 1.28,
+      "HR10_diff_ci95_pp": [
+        1.0999999999999999,
+        1.46
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:soul+HVLA",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 3,
+      "final_lambda": {
+        "genre:soul": 9.3014944319043,
+        "va:HVLA": 12.23074220413789
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:soul": 90.5680000782013,
+        "va:HVLA": 91.42332673072815
+      },
+      "worst_attribute_by_blambda": "va:HVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 99.96399688720703,
+      "composer_worst_attr_satisfaction_pct_TEST": 91.89466094970703,
+      "worst_attr_improvement_pp": -8.0693359375,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.226666659116745,
+      "composer_HR10_pct_TEST": 13.453332901000977,
+      "HR10_diff_pp": 13.226666666666667,
+      "HR10_diff_ci95_pp": [
+        12.686666666666666,
+        13.780000000000001
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:soul+LVHA",
+      "hypothesis": "tension",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 8,
+      "final_lambda": {
+        "genre:soul": 15.602638252058508,
+        "va:LVHA": 20.073373637956657
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:soul": 88.72467279434204,
+        "va:LVHA": 88.4713351726532
+      },
+      "worst_attribute_by_blambda": "va:LVHA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 94.29933166503906,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.75267028808594,
+      "worst_attr_improvement_pp": -5.546665191650391,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.8733333349227905,
+      "composer_HR10_pct_TEST": 1.6933332681655884,
+      "HR10_diff_pp": 0.8200000000000001,
+      "HR10_diff_ci95_pp": [
+        0.6799999999999999,
+        0.9666666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:electronic+HVHA",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 3,
+      "final_lambda": {
+        "genre:electronic": 9.71371825510373,
+        "va:HVHA": 13.758222441699878
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:electronic": 88.95866870880127,
+        "va:HVHA": 88.8253390789032
+      },
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 99.73999786376953,
+      "composer_worst_attr_satisfaction_pct_TEST": 89.26866912841797,
+      "worst_attr_improvement_pp": -10.471332550048828,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.6333333253860474,
+      "composer_HR10_pct_TEST": 11.793333053588867,
+      "HR10_diff_pp": 11.16,
+      "HR10_diff_ci95_pp": [
+        10.666666666666668,
+        11.673333333333332
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:singer-songwriter+EXT_HIGH_A",
+      "hypothesis": "tension",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 5,
+      "final_lambda": {
+        "genre:singer-songwriter": 11.743261191704507,
+        "va:EXT_HIGH_A": 15.990318073748966
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:singer-songwriter": 88.78399133682251,
+        "va:EXT_HIGH_A": 88.60266208648682
+      },
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct_TEST": 99.41333770751953,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.89066314697266,
+      "worst_attr_improvement_pp": -10.522669792175293,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.6399999856948853,
+      "composer_HR10_pct_TEST": 7.553333282470703,
+      "HR10_diff_pp": 6.913333333333334,
+      "HR10_diff_ci95_pp": [
+        6.513333333333334,
+        7.313333333333333
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:pop+HEAD",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 4,
+      "final_lambda": {
+        "genre:pop": 6.169506992922586,
+        "novelty_tier:HEAD": 4.209547797606353
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:pop": 89.65067267417908,
+        "novelty_tier:HEAD": 90.96200466156006
+      },
+      "worst_attribute_by_blambda": "genre:pop",
+      "blambda_worst_attr_satisfaction_pct_TEST": 100.0,
+      "composer_worst_attr_satisfaction_pct_TEST": 90.32799530029297,
+      "worst_attr_improvement_pp": -9.672003746032715,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.9333332777023315,
+      "composer_HR10_pct_TEST": 20.100000381469727,
+      "HR10_diff_pp": 19.166666666666668,
+      "HR10_diff_ci95_pp": [
+        18.53333333333333,
+        19.8
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:pop+TAIL",
+      "hypothesis": "tension",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 3,
+      "final_lambda": {
+        "genre:pop": 8.056296610868742,
+        "novelty_tier:TAIL": 2.3153687298825023
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:pop": 89.90467190742493,
+        "novelty_tier:TAIL": 89.51399326324463
+      },
+      "worst_attribute_by_blambda": "genre:pop",
+      "blambda_worst_attr_satisfaction_pct_TEST": 100.0,
+      "composer_worst_attr_satisfaction_pct_TEST": 90.51799774169922,
+      "worst_attr_improvement_pp": -9.482002258300781,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 1.600000023841858,
+      "composer_HR10_pct_TEST": 22.413331985473633,
+      "HR10_diff_pp": 20.813333333333333,
+      "HR10_diff_ci95_pp": [
+        20.173333333333332,
+        21.46666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:punk+TAIL",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 3,
+      "final_lambda": {
+        "genre:punk": 9.458988878079332,
+        "novelty_tier:TAIL": 2.2540444458176214
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:punk": 89.92666602134705,
+        "novelty_tier:TAIL": 89.51667547225952
+      },
+      "worst_attribute_by_blambda": "genre:punk",
+      "blambda_worst_attr_satisfaction_pct_TEST": 100.0,
+      "composer_worst_attr_satisfaction_pct_TEST": 90.64066314697266,
+      "worst_attr_improvement_pp": -9.359335899353027,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.36666664481163025,
+      "composer_HR10_pct_TEST": 20.753332138061523,
+      "HR10_diff_pp": 20.386666666666667,
+      "HR10_diff_ci95_pp": [
+        19.753166666666665,
+        21.04
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:HVHA+HEAD",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 8,
+      "final_lambda": {
+        "va:HVHA": 18.246695621737025,
+        "novelty_tier:HEAD": 11.416253281368284
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "va:HVHA": 88.2580041885376,
+        "novelty_tier:HEAD": 88.50200176239014
+      },
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 90.0546646118164,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.51399993896484,
+      "worst_attr_improvement_pp": -1.5406608581542969,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 3.133333444595337,
+      "composer_HR10_pct_TEST": 6.8933329582214355,
+      "HR10_diff_pp": 3.7600000000000002,
+      "HR10_diff_ci95_pp": [
+        3.453333333333333,
+        4.066833333333331
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:LVLA+TAIL",
+      "hypothesis": "compatible",
+      "n_attrs": 2,
+      "converged": true,
+      "n_iterations": 2,
+      "final_lambda": {
+        "va:LVLA": 11.932024401621408,
+        "novelty_tier:TAIL": 2.8967119773666896
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "va:LVLA": 90.61000347137451,
+        "novelty_tier:TAIL": 91.72066450119019
+      },
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 99.99666595458984,
+      "composer_worst_attr_satisfaction_pct_TEST": 91.34532928466797,
+      "worst_attr_improvement_pp": -8.65134048461914,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.3733333349227905,
+      "composer_HR10_pct_TEST": 20.700000762939453,
+      "HR10_diff_pp": 20.326666666666668,
+      "HR10_diff_ci95_pp": [
+        19.686666666666667,
+        20.979999999999997
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:EXT_HIGH_A+HEAD",
+      "hypothesis": "tension",
+      "n_attrs": 2,
+      "converged": false,
+      "n_iterations": 20,
+      "final_lambda": {
+        "va:EXT_HIGH_A": 39.05469454020917,
+        "novelty_tier:HEAD": 29.730000719666855
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "va:EXT_HIGH_A": 86.95601224899292,
+        "novelty_tier:HEAD": 87.21468448638916
+      },
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct_TEST": 61.721336364746094,
+      "composer_worst_attr_satisfaction_pct_TEST": 87.36599731445312,
+      "worst_attr_improvement_pp": 25.64466094970703,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 4.806666851043701,
+      "composer_HR10_pct_TEST": 3.9533331394195557,
+      "HR10_diff_pp": -0.8533333333333334,
+      "HR10_diff_ci95_pp": [
+        -1.02,
+        -0.6933333333333334
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "c3:punk+EXT_HIGH_A+TAIL",
+      "hypothesis": "compatible",
+      "n_attrs": 3,
+      "converged": true,
+      "n_iterations": 11,
+      "final_lambda": {
+        "genre:punk": 19.39578647155613,
+        "va:EXT_HIGH_A": 23.440765983915384,
+        "novelty_tier:TAIL": 3.6536128767390768
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:punk": 88.45800161361694,
+        "va:EXT_HIGH_A": 88.1860077381134,
+        "novelty_tier:TAIL": 89.7246778011322
+      },
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct_TEST": 77.68133544921875,
+      "composer_worst_attr_satisfaction_pct_TEST": 88.6173324584961,
+      "worst_attr_improvement_pp": 10.93599796295166,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.31333333253860474,
+      "composer_HR10_pct_TEST": 0.6000000238418579,
+      "HR10_diff_pp": 0.2866666666666667,
+      "HR10_diff_ci95_pp": [
+        0.20666666666666667,
+        0.37333333333333335
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:pop+HVHA+HEAD",
+      "hypothesis": "compatible",
+      "n_attrs": 3,
+      "converged": false,
+      "n_iterations": 20,
+      "final_lambda": {
+        "genre:pop": 26.864231417999864,
+        "va:HVHA": 52.30334410519462,
+        "novelty_tier:HEAD": 39.824421194260545
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:pop": 83.33600759506226,
+        "va:HVHA": 77.0246684551239,
+        "novelty_tier:HEAD": 78.95534038543701
+      },
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 36.747337341308594,
+      "composer_worst_attr_satisfaction_pct_TEST": 77.33733367919922,
+      "worst_attr_improvement_pp": 40.58999252319336,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.9266667366027832,
+      "composer_HR10_pct_TEST": 0.7866666913032532,
+      "HR10_diff_pp": -0.13999999999999999,
+      "HR10_diff_ci95_pp": [
+        -0.22,
+        -0.06
+      ],
+      "HR10_diff_p": 0.0002
+    },
+    {
+      "id": "c3:soul+HVLA+TORSO",
+      "hypothesis": "compatible",
+      "n_attrs": 3,
+      "converged": false,
+      "n_iterations": 20,
+      "final_lambda": {
+        "genre:soul": 48.29068544590104,
+        "va:HVLA": 66.99369975824246,
+        "novelty_tier:TORSO": 46.111076134619736
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:soul": 75.70266127586365,
+        "va:HVLA": 70.09665966033936,
+        "novelty_tier:TORSO": 74.2006778717041
+      },
+      "worst_attribute_by_blambda": "va:HVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 19.957334518432617,
+      "composer_worst_attr_satisfaction_pct_TEST": 70.38999938964844,
+      "worst_attr_improvement_pp": 50.43266296386719,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.4933333396911621,
+      "composer_HR10_pct_TEST": 0.46666663885116577,
+      "HR10_diff_pp": -0.02666666666666667,
+      "HR10_diff_ci95_pp": [
+        -0.08,
+        0.02666666666666667
+      ],
+      "HR10_diff_p": 0.401
+    },
+    {
+      "id": "c3:indie_rock+LVLA+TAIL",
+      "hypothesis": "compatible",
+      "n_attrs": 3,
+      "converged": true,
+      "n_iterations": 4,
+      "final_lambda": {
+        "genre:indie rock": 8.091360602213001,
+        "va:LVLA": 10.544315363947664,
+        "novelty_tier:TAIL": 4.056509545975209
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:indie rock": 90.32599925994873,
+        "va:LVLA": 91.31534099578857,
+        "novelty_tier:TAIL": 90.36333560943604
+      },
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 99.94866180419922,
+      "composer_worst_attr_satisfaction_pct_TEST": 91.73198699951172,
+      "worst_attr_improvement_pp": -8.216672897338867,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.2666666507720947,
+      "composer_HR10_pct_TEST": 13.633333206176758,
+      "HR10_diff_pp": 13.366666666666665,
+      "HR10_diff_ci95_pp": [
+        12.833333333333332,
+        13.913499999999997
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:electronic+LVLA+HEAD",
+      "hypothesis": "tension",
+      "n_attrs": 3,
+      "converged": false,
+      "n_iterations": 20,
+      "final_lambda": {
+        "genre:electronic": 43.537236035004355,
+        "va:LVLA": 85.89746601996288,
+        "novelty_tier:HEAD": 60.26214694026251
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:electronic": 77.11799740791321,
+        "va:LVLA": 63.04534077644348,
+        "novelty_tier:HEAD": 69.83667016029358
+      },
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct_TEST": 10.009334564208984,
+      "composer_worst_attr_satisfaction_pct_TEST": 63.05999755859375,
+      "worst_attr_improvement_pp": 53.0506591796875,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.6266666650772095,
+      "composer_HR10_pct_TEST": 0.5533333420753479,
+      "HR10_diff_pp": -0.07333333333333333,
+      "HR10_diff_ci95_pp": [
+        -0.13999999999999999,
+        -0.013333333333333334
+      ],
+      "HR10_diff_p": 0.0236
+    },
+    {
+      "id": "c3:singer-songwriter+EXT_HIGH_A+HEAD",
+      "hypothesis": "tension",
+      "n_attrs": 3,
+      "converged": false,
+      "n_iterations": 20,
+      "final_lambda": {
+        "genre:singer-songwriter": 38.503976318829416,
+        "va:EXT_HIGH_A": 102.01806368734012,
+        "novelty_tier:HEAD": 72.57129281773311
+      },
+      "final_achieved_per_attr_pct_VAL": {
+        "genre:singer-songwriter": 79.22134399414062,
+        "va:EXT_HIGH_A": 55.450671911239624,
+        "novelty_tier:HEAD": 65.32666087150574
+      },
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct_TEST": 20.013336181640625,
+      "composer_worst_attr_satisfaction_pct_TEST": 55.58000183105469,
+      "worst_attr_improvement_pp": 35.56666564941406,
+      "worst_attr_improvement_p": 0.0,
+      "blambda_HR10_pct_TEST": 0.18666666746139526,
+      "composer_HR10_pct_TEST": 0.14666667580604553,
+      "HR10_diff_pp": -0.04,
+      "HR10_diff_ci95_pp": [
+        -0.08016666666666651,
+        0.0
+      ],
+      "HR10_diff_p": 0.0646
+    }
+  ],
+  "gate_C2bprime": {
+    "gate": "C2b'",
+    "component": "C2'_closed_loop_composer",
+    "criterion": "on the FEASIBLE subset of the 18-request panel: (a) mean worst-attribute-satisfaction improvement over B-lambda >= 15.0pp; (b) HR@10 retention CI lower bound >= -2.0pp; (c) non-inferiority on the feasible 2-attribute subset, mean improvement >= -5.0pp. All three required.",
+    "n_feasible": 13,
+    "n_infeasible": 5,
+    "infeasible_requests": [
+      "c2:EXT_HIGH_A+HEAD",
+      "c3:pop+HVHA+HEAD",
+      "c3:soul+HVLA+TORSO",
+      "c3:electronic+LVLA+HEAD",
+      "c3:singer-songwriter+EXT_HIGH_A+HEAD"
+    ],
+    "mean_worst_attr_improvement_pp_feasible": -5.428719960726225,
+    "mean_hr10_ci_lower_bound_pp_feasible": 9.7205,
+    "mean_2attr_noninferiority_pp_feasible": -6.662968635559082,
+    "mean_2attr_noninferiority_ci_lower_pp_feasible": -6.722181144258742,
+    "noninferiority_pooling_caveat": "pooled across feasible 2-attr requests x 15,000 test examples; per-request repeats of the same test population are not independent draws, the bootstrap does not model that correlation (same caveat as the STEER-T1 W1b adjudication Task 3 pooling) -- flagged, not corrected for.",
+    "pass_a_satisfaction_improvement": false,
+    "pass_b_hr10_retention": true,
+    "pass_c_2attr_noninferiority": false,
+    "verdict": "FAIL"
+  },
+  "target": 0.9,
+  "tol": 0.02,
+  "max_iter": 20,
+  "k_mult": 0.5
+}

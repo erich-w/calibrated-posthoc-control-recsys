@@ -1,0 +1,16 @@
+{
+  "gate": "C0",
+  "criterion": "plain-backbone HR@5 within +-0.05pp of 34.37 reproduced from the top-2000 score cache",
+  "overall_HR@5": 34.3733,
+  "repeat_HR@5": 56.5593,
+  "novel_HR@5": 21.3174,
+  "reference_HR@5": 34.37,
+  "diff_pp": 0.0033,
+  "tolerance_pp": 0.05,
+  "verdict": "PASS",
+  "n_test": 15000,
+  "repeat_fraction_pct": 37.0467,
+  "top2000_suffices_for_top10_assertion": true,
+  "top2000_sort_violations": 0,
+  "backbone_checkpoint": "outputs/w1a_plain_sasrec_best_state.pt (FROZEN, no training this phase)"
+}

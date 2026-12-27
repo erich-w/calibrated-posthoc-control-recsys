@@ -1,0 +1,15 @@
+{
+  "sasrec_reference_available": true,
+  "primary_HR10": 0.5875,
+  "sasrec_reference_HR10": 0.1571,
+  "ratio_primary_to_sasrec_HR10": 3.74,
+  "pass_criterion_a_ge_30pct_of_sasrec": true,
+  "primary_HR5": 0.321,
+  "popularity_HR5": 0.6402,
+  "ratio_primary_to_popularity_HR5": 0.5014,
+  "bootstrap_p": 0.0,
+  "ci95_lo_pp": -0.3413,
+  "ci95_hi_pp": -0.2976,
+  "pass_criterion_b_significant_and_5x_popularity": false,
+  "PASS": false
+}

@@ -1,0 +1,56 @@
+{
+  "n_items": 11961,
+  "panel": {
+    "genres": [
+      "Indie",
+      "Action",
+      "Adventure",
+      "Casual",
+      "Strategy",
+      "RPG",
+      "Simulation",
+      "Early Access"
+    ],
+    "price_points": [
+      "P10",
+      "P50",
+      "P90"
+    ],
+    "pop_tiers": [
+      "HEAD",
+      "MID",
+      "TAIL"
+    ]
+  },
+  "genre_counts_ge_floor": {
+    "Indie": 7737,
+    "Action": 5266,
+    "Adventure": 4238,
+    "Casual": 3419,
+    "Strategy": 2614,
+    "RPG": 2136,
+    "Simulation": 1923,
+    "Early Access": 950,
+    "Free to Play": 834,
+    "Sports": 459,
+    "Racing": 438,
+    "Massively Multiplayer": 397
+  },
+  "genre_floor": 300,
+  "price_pctl_logprice_targets": {
+    "P10": 1.095273387402595,
+    "P50": 2.196112848483529,
+    "P90": 3.0440461338325413
+  },
+  "price_present_pct": 90.536,
+  "free_to_play_pct": 8.16,
+  "pop_tier_tercile_edges_logcount": {
+    "q1_count": 16.0,
+    "q2_count": 80.0
+  },
+  "pop_tier_ids": {
+    "TAIL": 1,
+    "MID": 2,
+    "HEAD": 3
+  }
+}

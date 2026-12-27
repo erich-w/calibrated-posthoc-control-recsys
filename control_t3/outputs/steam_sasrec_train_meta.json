@@ -1,0 +1,11 @@
+{
+  "seed": 1997,
+  "hidden": 128,
+  "lr": 0.001,
+  "n_items": 11961,
+  "max_len": 50,
+  "val_ndcg10_best": 0.1669,
+  "n_train": 2585259,
+  "n_val": 281210,
+  "elapsed_sec": 3162.6
+}

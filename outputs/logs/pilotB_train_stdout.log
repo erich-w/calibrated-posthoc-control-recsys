@@ -1,0 +1,45 @@
+Running as unit: pilotB-train.scope; invocation ID: 6475a21e291b4a7ea037ccaf1bc1c211
+nvidia-smi compute processes before starting: ['1170214, 1738 MiB']
+n_items=207649 train=4435713 val=729576 test=729576 device=cuda negs_per_pos=256 t=0.75 (38s to load)
+  epoch 0 val NDCG@10=0.0556 beta=0.2509 (401s) peak_rss=14.25GiB peak_vram=2120MiB
+  epoch 1 val NDCG@10=0.0555 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 2 val NDCG@10=0.0556 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 3 val NDCG@10=0.0556 beta=0.2509 (404s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 4 val NDCG@10=0.0557 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 5 val NDCG@10=0.0558 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 6 val NDCG@10=0.0567 beta=0.2509 (402s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 7 val NDCG@10=0.0566 beta=0.2509 (404s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 8 val NDCG@10=0.0567 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 9 val NDCG@10=0.0567 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 10 val NDCG@10=0.0565 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 11 val NDCG@10=0.0569 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 12 val NDCG@10=0.0565 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 13 val NDCG@10=0.0569 beta=0.2509 (402s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 14 val NDCG@10=0.0571 beta=0.2509 (404s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 15 val NDCG@10=0.0569 beta=0.2509 (404s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 16 val NDCG@10=0.0570 beta=0.2509 (401s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 17 val NDCG@10=0.0573 beta=0.2509 (354s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 18 val NDCG@10=0.0572 beta=0.2509 (195s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 19 val NDCG@10=0.0575 beta=0.2509 (243s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 20 val NDCG@10=0.0575 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 21 val NDCG@10=0.0576 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 22 val NDCG@10=0.0581 beta=0.2509 (196s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 23 val NDCG@10=0.0576 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 24 val NDCG@10=0.0584 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 25 val NDCG@10=0.0578 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 26 val NDCG@10=0.0575 beta=0.2509 (196s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 27 val NDCG@10=0.0578 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 28 val NDCG@10=0.0584 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 29 val NDCG@10=0.0578 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 30 val NDCG@10=0.0577 beta=0.2509 (196s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 31 val NDCG@10=0.0579 beta=0.2509 (196s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 32 val NDCG@10=0.0581 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 33 val NDCG@10=0.0581 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 34 val NDCG@10=0.0585 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 35 val NDCG@10=0.0582 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 36 val NDCG@10=0.0580 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 37 val NDCG@10=0.0586 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 38 val NDCG@10=0.0585 beta=0.2509 (192s) peak_rss=14.35GiB peak_vram=2120MiB
+  epoch 39 val NDCG@10=0.0585 beta=0.2509 (196s) peak_rss=14.35GiB peak_vram=2120MiB
+Saved /home/arthur/erich/discovery-fusion/outputs/amazon_beauty_gbce_sasrec_predictions.pkl
+Saved /home/arthur/erich/discovery-fusion/outputs/amazon_beauty_gbce_sasrec_meta.json

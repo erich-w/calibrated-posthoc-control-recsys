@@ -1,0 +1,7 @@
+# Environment of the post-review analyses in control_t5_review/ (Python 3.12.10, Windows, RTX 5080)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+psutil==7.2.2

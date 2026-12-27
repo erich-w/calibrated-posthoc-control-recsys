@@ -1,0 +1,40 @@
+[nvidia-smi CONTROL-T2 S4 personalized-boost pre-launch] compute processes: none (idle)
+[S4] loaded W1a backbone, 56495 items, 15000 test; unsteered_cov=62.00% (0s)
+  [S4] genre:pop: pers cov60=42.5% (gap +19.5pp) conc=15.9% | blam cov60=45.4% conc=11.1% | HR10diff=-3.33pp (sat_reached=89%) (7s)
+  [S4] genre:indie rock: pers cov60=43.2% (gap +18.9pp) conc=26.5% | blam cov60=44.1% conc=19.9% | HR10diff=-3.71pp (sat_reached=87%) (15s)
+  [S4] genre:electronic: pers cov60=43.5% (gap +18.5pp) conc=19.4% | blam cov60=44.5% conc=17.1% | HR10diff=-1.66pp (sat_reached=90%) (20s)
+  [S4] genre:alternative rock: pers cov60=44.5% (gap +17.5pp) conc=25.3% | blam cov60=44.5% conc=17.4% | HR10diff=-2.52pp (sat_reached=90%) (28s)
+  [S4] genre:singer-songwriter: pers cov60=40.4% (gap +21.6pp) conc=20.9% | blam cov60=42.6% conc=14.1% | HR10diff=-3.97pp (sat_reached=80%) (37s)
+  [S4] genre:hard rock: pers cov60=41.0% (gap +21.0pp) conc=31.3% | blam cov60=43.3% conc=23.8% | HR10diff=+0.99pp (sat_reached=72%) (45s)
+  [S4] genre:soul: pers cov60=39.3% (gap +22.7pp) conc=38.2% | blam cov60=42.4% conc=32.7% | HR10diff=+1.09pp (sat_reached=71%) (52s)
+  [S4] genre:indie pop: pers cov60=39.6% (gap +22.4pp) conc=41.2% | blam cov60=42.3% conc=32.2% | HR10diff=+1.87pp (sat_reached=73%) (58s)
+  [S4] genre:punk: pers cov60=41.0% (gap +21.0pp) conc=44.3% | blam cov60=43.4% conc=33.2% | HR10diff=-0.41pp (sat_reached=62%) (66s)
+  [S4] genre:synthpop: pers cov60=40.5% (gap +21.5pp) conc=34.3% | blam cov60=42.5% conc=23.6% | HR10diff=+1.01pp (sat_reached=69%) (74s)
+  [S4] novelty_tier:HEAD: pers cov60=48.4% (gap +13.6pp) conc=5.8% | blam cov60=47.0% conc=6.0% | HR10diff=-1.27pp (sat_reached=99%) (80s)
+  [S4] novelty_tier:TORSO: pers cov60=54.6% (gap +7.4pp) conc=1.0% | blam cov60=52.2% conc=1.1% | HR10diff=+1.46pp (sat_reached=100%) (86s)
+  [S4] novelty_tier:TAIL: pers cov60=64.1% (gap -2.0pp) conc=1.1% | blam cov60=63.8% conc=1.0% | HR10diff=-0.38pp (sat_reached=100%) (92s)
+  [S4] va:HVHA: pers cov60=48.8% (gap +13.3pp) conc=40.9% | blam cov60=45.2% conc=65.5% | HR10diff=+1.54pp (sat_reached=50%) (99s)
+  [S4] va:LVHA: pers cov60=48.6% (gap +13.4pp) conc=31.9% | blam cov60=45.8% conc=33.3% | HR10diff=+0.95pp (sat_reached=52%) (105s)
+  [S4] va:LVLA: pers cov60=46.1% (gap +15.9pp) conc=29.6% | blam cov60=45.1% conc=39.2% | HR10diff=+1.93pp (sat_reached=57%) (113s)
+  [S4] va:HVLA: pers cov60=49.5% (gap +12.5pp) conc=24.8% | blam cov60=45.1% conc=56.3% | HR10diff=+1.69pp (sat_reached=49%) (120s)
+  [S4] va:EXT_HIGH_V: pers cov60=51.2% (gap +10.8pp) conc=22.2% | blam cov60=44.0% conc=32.2% | HR10diff=+1.75pp (sat_reached=42%) (126s)
+  [S4] va:EXT_HIGH_A: pers cov60=50.6% (gap +11.4pp) conc=21.4% | blam cov60=45.0% conc=46.4% | HR10diff=+1.89pp (sat_reached=46%) (132s)
+{
+  "gate": "S4",
+  "component": "personalized_boost_diversity",
+  "dataset": "m4a_onion",
+  "backbone": "frozen_W1a_SASRec",
+  "criterion": "(a) mean coverage gap at matched 60% satisfaction within +-5.0pp of unsteered (62.00%); (b) HR@10 retention vs B-lambda at matched 60%, mean per-request CI lower bound >= -2.0pp.",
+  "unsteered_coverage_pct": 62.00194707496239,
+  "mean_coverage_gap_pp": 15.82590440654743,
+  "pass_a_coverage": false,
+  "mean_hr10_ci_lower_pp": -0.3305263157894737,
+  "pass_b_retention": true,
+  "concentration_personalized_mean_pct": 25.050193390075638,
+  "concentration_personalized_max_pct": 44.31006669291902,
+  "concentration_blambda_mean_pct": 26.641210127215658,
+  "phase1_concentration_baseline_pct": 64.0,
+  "verdict": "FAIL"
+}
+
+Gate S4: FAIL  (132s)

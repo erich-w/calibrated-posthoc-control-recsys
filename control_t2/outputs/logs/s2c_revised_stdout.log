@@ -1,0 +1,119 @@
+[nvidia-smi CONTROL-T2 S2c composition pre-launch] compute processes: none (idle)
+[common_amz] loading cached S from /home/arthur/erich/discovery-fusion/control_t2/outputs/s2_itemknn_S.npz
+[S2c] lambda_full: {'category': 3.2087035179138184, 'brand_tier': 3.071537733078003, 'price': 3.141103506088257} (36s)
+[S2c] cached bases: ctrl (3000, 207650), test (20000, 207650) (70s)
+[S2c] warm-start calibrators built (131s)
+  [S2c] c2:Fragrance+P90 feasible=[False, False, False, True, True, False, False, True] (208s)
+  [S2c] c2:Fragrance+P10 feasible=[False, False, False, False, False, True, True, True] (286s)
+  [S2c] c2:Tools+P10 feasible=[False, False, False, False, False, False, True, True] (364s)
+  [S2c] c2:SkinCare+P50 feasible=[True, False, False, False, False, False, False, True] (441s)
+  [S2c] c2:SalonEquip+P90 feasible=[False, False, False, False, False, True, True, True] (517s)
+  [S2c] c2:Makeup+HEAD feasible=[False, False, False, False, False, False, True, True] (596s)
+  [S2c] c2:Makeup+TAIL feasible=[False, False, False, False, False, False, True, True] (674s)
+  [S2c] c2:HairCare+HEAD feasible=[True, True, True, False, False, False, True, True] (748s)
+  [S2c] c2:SalonEquip+TAIL feasible=[False, False, False, False, False, False, False, True] (827s)
+  [S2c] c2:P90+HEAD feasible=[False, False, False, False, True, False, False, True] (906s)
+  [S2c] c2:P10+TAIL feasible=[False, False, False, False, False, False, False, True] (985s)
+  [S2c] c2:P90+TAIL feasible=[False, True, False, False, False, False, True, True] (1062s)
+  [S2c] c3:Makeup+P50+HEAD feasible=[False, False, False, False, False, False, False, True] (1153s)
+  [S2c] c3:Fragrance+P90+HEAD feasible=[False, False, False, False, False, False, False, True] (1246s)
+  [S2c] c3:Tools+P10+TAIL feasible=[False, False, False, False, False, False, False, True] (1337s)
+  [S2c] c3:HairCare+P50+HEAD feasible=[False, False, False, False, False, False, False, True] (1428s)
+  [S2c] c3:SalonEquip+P10+HEAD feasible=[False, False, False, False, False, False, False, False] (1520s)
+  [S2c] c3:Fragrance+P10+TAIL feasible=[False, False, False, False, False, False, False, False] (1614s)
+{
+  "gate": "S2c",
+  "backbone": "item_knn_cosine_cooccurrence",
+  "dataset": "amazon_beauty",
+  "criterion": "C2' strictly dominates B-lambda on worst-attr-satisfaction x HR@10 retention on a contiguous region covering >=2 of matched {50,65,80}% with pooled CIs excluding zero (lower bound > 0).",
+  "n_ctrl": 3000,
+  "n_test_frontier": 20000,
+  "seed": 1997,
+  "matched_worst_pp": {
+    "50": {
+      "mean_diff_pp": -0.0008333333333333334,
+      "ci95_pp": [
+        -0.015277777777777777,
+        0.013333333333333334
+      ],
+      "p_value": 0.9402,
+      "n_pooled": 360000,
+      "dominates": false
+    },
+    "65": {
+      "mean_diff_pp": 0.03388888888888889,
+      "ci95_pp": [
+        0.021666666666666667,
+        0.04666666666666667
+      ],
+      "p_value": 0.0,
+      "n_pooled": 360000,
+      "dominates": true
+    },
+    "80": {
+      "mean_diff_pp": 0.030555555555555555,
+      "ci95_pp": [
+        0.02,
+        0.041388888888888885
+      ],
+      "p_value": 0.0,
+      "n_pooled": 360000,
+      "dominates": true
+    }
+  },
+  "matched_joint_pp_secondary": {
+    "50": {
+      "mean_diff_pp": -0.017222222222222222,
+      "ci95_pp": [
+        -0.03166666666666666,
+        -0.0030555555555555553
+      ]
+    },
+    "65": {
+      "mean_diff_pp": 0.009722222222222222,
+      "ci95_pp": [
+        -0.003611111111111111,
+        0.02277777777777778
+      ]
+    },
+    "80": {
+      "mean_diff_pp": 0.029722222222222223,
+      "ci95_pp": [
+        0.016944444444444446,
+        0.042499999999999996
+      ]
+    }
+  },
+  "n_matched_points_dominant": 2,
+  "contiguous_ok": true,
+  "matched_mismatch_pp": {
+    "50": {
+      "mean_abs_pp": 9.393555045127869,
+      "max_abs_pp": 22.115004539489746,
+      "mean_signed_c2_minus_blam_pp": 2.7837774886025324
+    },
+    "65": {
+      "mean_abs_pp": 5.472443713082208,
+      "max_abs_pp": 22.115004539489746,
+      "mean_signed_c2_minus_blam_pp": 3.0096104939778647
+    },
+    "80": {
+      "mean_abs_pp": 2.7412224213282266,
+      "max_abs_pp": 8.11799693107605,
+      "mean_signed_c2_minus_blam_pp": 0.6667777034971449
+    }
+  },
+  "blam_s_grid": {
+    "n": 200,
+    "range": [
+      0.0,
+      1.0
+    ],
+    "revision": "2026-07-19 audit fix: density-only change from Phase-1's 11-pt grid (which had no operating point near the matched points on item-kNN); bars unchanged"
+  },
+  "n_tension_pairs": 5,
+  "n_tension_infeasible_at_90": 2,
+  "verdict": "PASS"
+}
+
+Gate S2c: PASS  (1814s)

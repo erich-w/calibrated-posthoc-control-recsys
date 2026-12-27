@@ -1,0 +1,146 @@
+{
+  "genre": {
+    "pop": {
+      "target": "pop",
+      "pool_size": 4219,
+      "match_type": "categorical"
+    },
+    "indie rock": {
+      "target": "indie rock",
+      "pool_size": 1783,
+      "match_type": "categorical"
+    },
+    "electronic": {
+      "target": "electronic",
+      "pool_size": 1352,
+      "match_type": "categorical"
+    },
+    "alternative rock": {
+      "target": "alternative rock",
+      "pool_size": 1138,
+      "match_type": "categorical"
+    },
+    "singer-songwriter": {
+      "target": "singer-songwriter",
+      "pool_size": 1772,
+      "match_type": "categorical"
+    },
+    "hard rock": {
+      "target": "hard rock",
+      "pool_size": 976,
+      "match_type": "categorical"
+    },
+    "soul": {
+      "target": "soul",
+      "pool_size": 1541,
+      "match_type": "categorical"
+    },
+    "indie pop": {
+      "target": "indie pop",
+      "pool_size": 1240,
+      "match_type": "categorical"
+    },
+    "punk": {
+      "target": "punk",
+      "pool_size": 626,
+      "match_type": "categorical"
+    },
+    "synthpop": {
+      "target": "synthpop",
+      "pool_size": 548,
+      "match_type": "categorical"
+    }
+  },
+  "novelty_tier": {
+    "HEAD": {
+      "target": "HEAD",
+      "pool_size": 565,
+      "match_type": "categorical"
+    },
+    "TORSO": {
+      "target": "TORSO",
+      "pool_size": 5085,
+      "match_type": "categorical"
+    },
+    "TAIL": {
+      "target": "TAIL",
+      "pool_size": 50845,
+      "match_type": "categorical"
+    }
+  },
+  "va": {
+    "HVHA": {
+      "type": "quadrant_centroid",
+      "target": [
+        6.177516937255859,
+        4.49088716506958
+      ],
+      "n_items_in_quadrant": 10547,
+      "match_type": "continuous_radius"
+    },
+    "LVHA": {
+      "type": "quadrant_centroid",
+      "target": [
+        5.25513219833374,
+        4.518828868865967
+      ],
+      "n_items_in_quadrant": 12890,
+      "match_type": "continuous_radius"
+    },
+    "LVLA": {
+      "type": "quadrant_centroid",
+      "target": [
+        5.440646171569824,
+        4.035674095153809
+      ],
+      "n_items_in_quadrant": 11839,
+      "match_type": "continuous_radius"
+    },
+    "HVLA": {
+      "type": "quadrant_centroid",
+      "target": [
+        6.062910079956055,
+        4.014197826385498
+      ],
+      "n_items_in_quadrant": 15558,
+      "match_type": "continuous_radius"
+    },
+    "EXT_HIGH_V": {
+      "type": "extreme",
+      "target": [
+        6.519260883331299,
+        4.246062755584717
+      ],
+      "note": "P95 valence, mean arousal",
+      "match_type": "continuous_radius"
+    },
+    "EXT_HIGH_A": {
+      "type": "extreme",
+      "target": [
+        5.736937999725342,
+        4.790464878082275
+      ],
+      "note": "mean valence, P95 arousal",
+      "match_type": "continuous_radius"
+    }
+  },
+  "va_population_stats": {
+    "mean_v": 5.736937999725342,
+    "mean_a": 4.246062755584717,
+    "p95_v": 6.519260883331299,
+    "p95_a": 4.790464878082275,
+    "n_valid": 50834,
+    "n_zero_excluded": 5661
+  },
+  "novelty_tier_thresholds": {
+    "head_frac": 0.01,
+    "torso_frac": 0.09,
+    "tail_frac": 0.9,
+    "counts": {
+      "HEAD": 565,
+      "TORSO": 5085,
+      "TAIL": 50845
+    },
+    "source": "same construction as D1 (probes/d1_popularity_strata/stratify.py), freq from outputs/probe2_ranks_cache.npz (train-target Counter)"
+  }
+}

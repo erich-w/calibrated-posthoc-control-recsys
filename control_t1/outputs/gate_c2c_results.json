@@ -1,0 +1,13 @@
+{
+  "gate": "C2c",
+  "component": "C3_diversity_module",
+  "criterion": "(a) mean coverage gap at matched 60% satisfaction within +-5.0pp of unsteered backbone coverage (62.00%); (b) HR@10 retention within CI of B-lambda at the same matched satisfaction (mean CI lower bound >= -2.0pp). Both required.",
+  "mean_coverage_gap_pp": 16.272166628742873,
+  "n_requests_cov_within_5pp": 1,
+  "n_requests_total": 19,
+  "mean_hr10_ci_lower_bound_pp": -0.9456140350877194,
+  "n_requests_hr10_within_ci": 13,
+  "pass_a_coverage": false,
+  "pass_b_hr10_retention": true,
+  "verdict": "FAIL"
+}

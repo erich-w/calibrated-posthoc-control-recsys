@@ -1,0 +1,18 @@
+{
+  "label": "reference config, not a tuned baseline (per MODEGATE-P0X handoff \u00a73/\u00a76)",
+  "best_cfg": {
+    "hidden": 128,
+    "lr": 0.001,
+    "seed": 1997
+  },
+  "lr_grid_tried": [
+    0.001,
+    0.0003
+  ],
+  "val_ndcg10_best": 0.0622,
+  "n_train": 4435713,
+  "n_val": 729576,
+  "n_test": 729576,
+  "n_items": 207649,
+  "elapsed_sec": 19272.3
+}

@@ -1,0 +1,496 @@
+{
+  "gate_S4": {
+    "gate": "S4",
+    "component": "personalized_boost_diversity",
+    "dataset": "m4a_onion",
+    "backbone": "frozen_W1a_SASRec",
+    "criterion": "(a) mean coverage gap at matched 60% satisfaction within +-5.0pp of unsteered (62.00%); (b) HR@10 retention vs B-lambda at matched 60%, mean per-request CI lower bound >= -2.0pp.",
+    "unsteered_coverage_pct": 62.00194707496239,
+    "mean_coverage_gap_pp": 15.82590440654743,
+    "pass_a_coverage": false,
+    "mean_hr10_ci_lower_pp": -0.3305263157894737,
+    "pass_b_retention": true,
+    "concentration_personalized_mean_pct": 25.050193390075638,
+    "concentration_personalized_max_pct": 44.31006669291902,
+    "concentration_blambda_mean_pct": 26.641210127215658,
+    "phase1_concentration_baseline_pct": 64.0,
+    "verdict": "FAIL"
+  },
+  "per_request": [
+    {
+      "id": "genre:pop",
+      "pers": {
+        "cov60": 42.460489432777734,
+        "conc60": 0.1587054184080285,
+        "nearest_lambda": 27.493513107299805,
+        "achieved_sat_at_nearest_pct": 61.29466247558594,
+        "hr10_at60_pct": 31.240001678466797,
+        "max_sat_pct": 89.0219955444336
+      },
+      "blam": {
+        "cov60": 45.372433304166925,
+        "conc60": 0.11099992527978095,
+        "nearest_lambda": 4.582252184549968,
+        "achieved_sat_at_nearest_pct": 55.659996032714844,
+        "hr10_at60_pct": 34.56666946411133,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 19.541457642184653,
+      "hr10_diff_pp": -3.3266666666666667,
+      "hr10_diff_ci95_pp": [
+        -3.646666666666667,
+        -3.02
+      ]
+    },
+    {
+      "id": "genre:indie rock",
+      "pers": {
+        "cov60": 43.150981408343604,
+        "conc60": 0.26504675639701664,
+        "nearest_lambda": 29.78463919957479,
+        "achieved_sat_at_nearest_pct": 61.73533630371094,
+        "hr10_at60_pct": 31.433332443237305,
+        "max_sat_pct": 86.85933685302734
+      },
+      "blam": {
+        "cov60": 44.074892418016084,
+        "conc60": 0.19892657783068618,
+        "nearest_lambda": 4.582252184549968,
+        "achieved_sat_at_nearest_pct": 51.31999969482422,
+        "hr10_at60_pct": 35.13999938964844,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 18.850965666618784,
+      "hr10_diff_pp": -3.7066666666666666,
+      "hr10_diff_ci95_pp": [
+        -4.02,
+        -3.4066666666666667
+      ]
+    },
+    {
+      "id": "genre:electronic",
+      "pers": {
+        "cov60": 43.50472204947003,
+        "conc60": 0.19367957110789075,
+        "nearest_lambda": 25.202387015024822,
+        "achieved_sat_at_nearest_pct": 58.115333557128906,
+        "hr10_at60_pct": 32.88666534423828,
+        "max_sat_pct": 90.49866485595703
+      },
+      "blam": {
+        "cov60": 44.53810700392311,
+        "conc60": 0.17116332001641868,
+        "nearest_lambda": 4.582252184549968,
+        "achieved_sat_at_nearest_pct": 55.512664794921875,
+        "hr10_at60_pct": 34.546669006347656,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 18.497225025492355,
+      "hr10_diff_pp": -1.66,
+      "hr10_diff_ci95_pp": [
+        -1.913333333333333,
+        -1.413166666666669
+      ]
+    },
+    {
+      "id": "genre:alternative rock",
+      "pers": {
+        "cov60": 44.52614279390154,
+        "conc60": 0.2533427198788648,
+        "nearest_lambda": 27.493513107299805,
+        "achieved_sat_at_nearest_pct": 60.066001892089844,
+        "hr10_at60_pct": 32.50666427612305,
+        "max_sat_pct": 90.13333129882812
+      },
+      "blam": {
+        "cov60": 44.45849899760423,
+        "conc60": 0.174347689083579,
+        "nearest_lambda": 4.582252184549968,
+        "achieved_sat_at_nearest_pct": 52.50800323486328,
+        "hr10_at60_pct": 35.02666473388672,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 17.475804281060846,
+      "hr10_diff_pp": -2.52,
+      "hr10_diff_ci95_pp": [
+        -2.7866666666666666,
+        -2.26
+      ]
+    },
+    {
+      "id": "genre:singer-songwriter",
+      "pers": {
+        "cov60": 40.40778835177744,
+        "conc60": 0.20943013636116695,
+        "nearest_lambda": 34.366891384124756,
+        "achieved_sat_at_nearest_pct": 59.167335510253906,
+        "hr10_at60_pct": 31.900001525878906,
+        "max_sat_pct": 79.78800201416016
+      },
+      "blam": {
+        "cov60": 42.621707552103395,
+        "conc60": 0.1413768628033212,
+        "nearest_lambda": 4.582252184549968,
+        "achieved_sat_at_nearest_pct": 47.2400016784668,
+        "hr10_at60_pct": 35.87333297729492,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 21.594158723184947,
+      "hr10_diff_pp": -3.9733333333333336,
+      "hr10_diff_ci95_pp": [
+        -4.3,
+        -3.6533333333333333
+      ]
+    },
+    {
+      "id": "genre:hard rock",
+      "pers": {
+        "cov60": 41.01700244750818,
+        "conc60": 0.3127517111964972,
+        "nearest_lambda": 41.24026966094971,
+        "achieved_sat_at_nearest_pct": 59.422672271728516,
+        "hr10_at60_pct": 31.033334732055664,
+        "max_sat_pct": 71.81866455078125
+      },
+      "blam": {
+        "cov60": 43.25088319710191,
+        "conc60": 0.2381786131016364,
+        "nearest_lambda": 6.873378276824951,
+        "achieved_sat_at_nearest_pct": 72.46666717529297,
+        "hr10_at60_pct": 30.03999900817871,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 20.984944627454205,
+      "hr10_diff_pp": 0.9933333333333334,
+      "hr10_diff_ci95_pp": [
+        0.66,
+        1.3201666666666643
+      ]
+    },
+    {
+      "id": "genre:soul",
+      "pers": {
+        "cov60": 39.28907727596614,
+        "conc60": 0.38186273887898475,
+        "nearest_lambda": 41.24026966094971,
+        "achieved_sat_at_nearest_pct": 59.875999450683594,
+        "hr10_at60_pct": 30.23333168029785,
+        "max_sat_pct": 71.25
+      },
+      "blam": {
+        "cov60": 42.371747375739915,
+        "conc60": 0.3274897261754067,
+        "nearest_lambda": 6.873378276824951,
+        "achieved_sat_at_nearest_pct": 72.9886703491211,
+        "hr10_at60_pct": 29.146665573120117,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 22.712869798996245,
+      "hr10_diff_pp": 1.0866666666666667,
+      "hr10_diff_ci95_pp": [
+        0.7666666666666666,
+        1.4066666666666667
+      ]
+    },
+    {
+      "id": "genre:indie pop",
+      "pers": {
+        "cov60": 39.62815263647427,
+        "conc60": 0.412158696895324,
+        "nearest_lambda": 38.94914356867473,
+        "achieved_sat_at_nearest_pct": 59.2486686706543,
+        "hr10_at60_pct": 30.613332748413086,
+        "max_sat_pct": 73.25133514404297
+      },
+      "blam": {
+        "cov60": 42.30655780551357,
+        "conc60": 0.32165881990546946,
+        "nearest_lambda": 6.873378276824951,
+        "achieved_sat_at_nearest_pct": 74.05733489990234,
+        "hr10_at60_pct": 28.740001678466797,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 22.37379443848812,
+      "hr10_diff_pp": 1.8733333333333335,
+      "hr10_diff_ci95_pp": [
+        1.5666666666666667,
+        2.1866666666666665
+      ]
+    },
+    {
+      "id": "genre:punk",
+      "pers": {
+        "cov60": 40.98486220091708,
+        "conc60": 0.44310066692919026,
+        "nearest_lambda": 52.69590012232463,
+        "achieved_sat_at_nearest_pct": 59.67133712768555,
+        "hr10_at60_pct": 31.113332748413086,
+        "max_sat_pct": 61.66933059692383
+      },
+      "blam": {
+        "cov60": 43.44752952993831,
+        "conc60": 0.33186584239327477,
+        "nearest_lambda": 6.873378276824951,
+        "achieved_sat_at_nearest_pct": 66.66867065429688,
+        "hr10_at60_pct": 31.520000457763672,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 21.01708487404531,
+      "hr10_diff_pp": -0.4066666666666666,
+      "hr10_diff_ci95_pp": [
+        -0.72,
+        -0.09333333333333334
+      ]
+    },
+    {
+      "id": "genre:synthpop",
+      "pers": {
+        "cov60": 40.48641906236442,
+        "conc60": 0.3427696686081213,
+        "nearest_lambda": 45.82252184549968,
+        "achieved_sat_at_nearest_pct": 60.82733154296875,
+        "hr10_at60_pct": 30.47333335876465,
+        "max_sat_pct": 69.15867614746094
+      },
+      "blam": {
+        "cov60": 42.54708526272354,
+        "conc60": 0.23607470532567537,
+        "nearest_lambda": 6.873378276824951,
+        "achieved_sat_at_nearest_pct": 72.02933502197266,
+        "hr10_at60_pct": 29.46666717529297,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 21.51552801259797,
+      "hr10_diff_pp": 1.0066666666666666,
+      "hr10_diff_ci95_pp": [
+        0.6866666666666666,
+        1.3266666666666667
+      ]
+    },
+    {
+      "id": "novelty_tier:HEAD",
+      "pers": {
+        "cov60": 48.40569316147527,
+        "conc60": 0.05835171254836927,
+        "nearest_lambda": 8.76046371459961,
+        "achieved_sat_at_nearest_pct": 56.46533966064453,
+        "hr10_at60_pct": 36.61333465576172,
+        "max_sat_pct": 99.43600463867188
+      },
+      "blam": {
+        "cov60": 46.95029512558929,
+        "conc60": 0.05981498979189329,
+        "nearest_lambda": 2.1901159286499023,
+        "achieved_sat_at_nearest_pct": 48.21466827392578,
+        "hr10_at60_pct": 37.88666534423828,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 13.596253913487118,
+      "hr10_diff_pp": -1.2733333333333332,
+      "hr10_diff_ci95_pp": [
+        -1.4866666666666668,
+        -1.06
+      ]
+    },
+    {
+      "id": "novelty_tier:TORSO",
+      "pers": {
+        "cov60": 54.55388293564663,
+        "conc60": 0.01029048526128133,
+        "nearest_lambda": 4.380231857299805,
+        "achieved_sat_at_nearest_pct": 63.07533264160156,
+        "hr10_at60_pct": 38.7066650390625,
+        "max_sat_pct": 99.89066314697266
+      },
+      "blam": {
+        "cov60": 52.23540277771236,
+        "conc60": 0.010797356224695246,
+        "nearest_lambda": 2.1901159286499023,
+        "achieved_sat_at_nearest_pct": 73.38066864013672,
+        "hr10_at60_pct": 37.246665954589844,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 7.448064139315761,
+      "hr10_diff_pp": 1.46,
+      "hr10_diff_ci95_pp": [
+        1.2266666666666668,
+        1.6933333333333336
+      ]
+    },
+    {
+      "id": "novelty_tier:TAIL",
+      "pers": {
+        "cov60": 64.05040409433721,
+        "conc60": 0.010979794976968108,
+        "nearest_lambda": 2.1901159286499023,
+        "achieved_sat_at_nearest_pct": 59.94066619873047,
+        "hr10_at60_pct": 39.52000045776367,
+        "max_sat_pct": 99.82799530029297
+      },
+      "blam": {
+        "cov60": 63.8386734479029,
+        "conc60": 0.010455655105983681,
+        "nearest_lambda": 0.0,
+        "achieved_sat_at_nearest_pct": 49.349998474121094,
+        "hr10_at60_pct": 39.89999771118164,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": -2.0484570193748226,
+      "hr10_diff_pp": -0.38,
+      "hr10_diff_ci95_pp": [
+        -0.5866666666666667,
+        -0.17333333333333334
+      ]
+    },
+    {
+      "id": "va:HVHA",
+      "pers": {
+        "cov60": 48.751216921851494,
+        "conc60": 0.4086,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 50.492000579833984,
+        "hr10_at60_pct": 35.133331298828125,
+        "max_sat_pct": 50.492000579833984
+      },
+      "blam": {
+        "cov60": 45.170901968245026,
+        "conc60": 0.6549902391539038,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 60.596675872802734,
+        "hr10_at60_pct": 33.59333419799805,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 13.250730153110894,
+      "hr10_diff_pp": 1.54,
+      "hr10_diff_ci95_pp": [
+        1.2933333333333332,
+        1.7933333333333332
+      ]
+    },
+    {
+      "id": "va:LVHA",
+      "pers": {
+        "cov60": 48.6025311974511,
+        "conc60": 0.31853333333333333,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 52.2239990234375,
+        "hr10_at60_pct": 34.90666580200195,
+        "max_sat_pct": 52.2239990234375
+      },
+      "blam": {
+        "cov60": 45.77389348892699,
+        "conc60": 0.3332042590368355,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 60.881996154785156,
+        "hr10_at60_pct": 33.959999084472656,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 13.399415877511288,
+      "hr10_diff_pp": 0.9466666666666667,
+      "hr10_diff_ci95_pp": [
+        0.7000000000000001,
+        1.2
+      ]
+    },
+    {
+      "id": "va:LVLA",
+      "pers": {
+        "cov60": 46.13505619966369,
+        "conc60": 0.2959333333333333,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 57.36399841308594,
+        "hr10_at60_pct": 34.393333435058594,
+        "max_sat_pct": 57.36399841308594
+      },
+      "blam": {
+        "cov60": 45.10657064281156,
+        "conc60": 0.39155499241400465,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 67.24933624267578,
+        "hr10_at60_pct": 32.46000289916992,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 15.8668908752987,
+      "hr10_diff_pp": 1.9333333333333333,
+      "hr10_diff_ci95_pp": [
+        1.6666666666666667,
+        2.1933333333333334
+      ]
+    },
+    {
+      "id": "va:HVLA",
+      "pers": {
+        "cov60": 49.5442074519869,
+        "conc60": 0.24806666666666666,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 48.676002502441406,
+        "hr10_at60_pct": 35.63999938964844,
+        "max_sat_pct": 48.676002502441406
+      },
+      "blam": {
+        "cov60": 45.07383822367473,
+        "conc60": 0.5628907906156465,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 59.90400314331055,
+        "hr10_at60_pct": 33.9466667175293,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 12.457739622975488,
+      "hr10_diff_pp": 1.6933333333333336,
+      "hr10_diff_ci95_pp": [
+        1.4533333333333334,
+        1.9466666666666668
+      ]
+    },
+    {
+      "id": "va:EXT_HIGH_V",
+      "pers": {
+        "cov60": 51.22754226037702,
+        "conc60": 0.2218,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 42.08066940307617,
+        "hr10_at60_pct": 36.253334045410156,
+        "max_sat_pct": 42.08066940307617
+      },
+      "blam": {
+        "cov60": 43.98021138174502,
+        "conc60": 0.3215500635984397,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 55.04133605957031,
+        "hr10_at60_pct": 34.50666809082031,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 10.774404814585367,
+      "hr10_diff_pp": 1.7466666666666666,
+      "hr10_diff_ci95_pp": [
+        1.5133333333333334,
+        1.9866666666666668
+      ]
+    },
+    {
+      "id": "va:EXT_HIGH_A",
+      "pers": {
+        "cov60": 50.61863881759448,
+        "conc60": 0.21413333333333334,
+        "nearest_lambda": 51.15659713745117,
+        "achieved_sat_at_nearest_pct": 46.05400085449219,
+        "hr10_at60_pct": 36.23999786376953,
+        "max_sat_pct": 46.05400085449219
+      },
+      "blam": {
+        "cov60": 45.00305540465938,
+        "conc60": 0.46448949631432496,
+        "nearest_lambda": 8.52609952290853,
+        "achieved_sat_at_nearest_pct": 58.157997131347656,
+        "hr10_at60_pct": 34.3466682434082,
+        "max_sat_pct": 100.0
+      },
+      "cov_gap_pp": 11.383308257367908,
+      "hr10_diff_pp": 1.8933333333333333,
+      "hr10_diff_ci95_pp": [
+        1.6466666666666667,
+        2.1466666666666665
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1394 @@
+{
+  "m4a": {
+    "n_requests": 18,
+    "target_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "convergence_recorded_K0.5": 0.2569444444444444,
+    "convergence_half_K0.25": 0.8888888888888888,
+    "gain_sweep_lower_bound_false_alarm_share": 0.8504672897196262,
+    "eval_vs_marginal_tol002": {
+      "n_cells": 144,
+      "n_true_infeasible": 9,
+      "n_pred_infeasible": 107,
+      "TP": 9,
+      "FP": 98,
+      "TN": 37,
+      "FN": 0,
+      "precision": 0.08411214953271028,
+      "recall": 1.0,
+      "false_positive_rate": 0.725925925925926,
+      "false_discovery_rate_among_flagged": 0.9158878504672897
+    },
+    "eval_vs_marginal_strict": {
+      "n_cells": 144,
+      "n_true_infeasible": 9,
+      "n_pred_infeasible": 107,
+      "TP": 9,
+      "FP": 98,
+      "TN": 37,
+      "FN": 0,
+      "precision": 0.08411214953271028,
+      "recall": 1.0,
+      "false_positive_rate": 0.725925925925926,
+      "false_discovery_rate_among_flagged": 0.9158878504672897
+    },
+    "eval_vs_joint": {
+      "n_cells": 144,
+      "n_true_infeasible": 30,
+      "n_pred_infeasible": 107,
+      "TP": 29,
+      "FP": 78,
+      "TN": 36,
+      "FN": 1,
+      "precision": 0.27102803738317754,
+      "recall": 0.9666666666666667,
+      "false_positive_rate": 0.6842105263157895,
+      "false_discovery_rate_among_flagged": 0.7289719626168224
+    },
+    "request_intersection_summary": [
+      {
+        "id": "c2:punk+EXT_HIGH_A",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ]
+        ],
+        "per_attr_counts": [
+          626,
+          1499
+        ],
+        "joint_intersection_count": 15,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c2:punk+LVLA",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "LVLA"
+          ]
+        ],
+        "per_attr_counts": [
+          626,
+          1499
+        ],
+        "joint_intersection_count": 23,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c2:soul+HVLA",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "HVLA"
+          ]
+        ],
+        "per_attr_counts": [
+          1541,
+          1499
+        ],
+        "joint_intersection_count": 66,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:soul+LVHA",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "LVHA"
+          ]
+        ],
+        "per_attr_counts": [
+          1541,
+          1499
+        ],
+        "joint_intersection_count": 23,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:electronic+HVHA",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "electronic"
+          ],
+          [
+            "va",
+            "HVHA"
+          ]
+        ],
+        "per_attr_counts": [
+          1352,
+          1499
+        ],
+        "joint_intersection_count": 48,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:singer-songwriter+EXT_HIGH_A",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "singer-songwriter"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ]
+        ],
+        "per_attr_counts": [
+          1772,
+          1499
+        ],
+        "joint_intersection_count": 31,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 4
+      },
+      {
+        "id": "c2:pop+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          4219,
+          565
+        ],
+        "joint_intersection_count": 55,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c2:pop+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          4219,
+          50845
+        ],
+        "joint_intersection_count": 3819,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:punk+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          626,
+          50845
+        ],
+        "joint_intersection_count": 558,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:HVHA+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "va",
+            "HVHA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1499,
+          565
+        ],
+        "joint_intersection_count": 17,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:LVLA+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1499,
+          50845
+        ],
+        "joint_intersection_count": 1350,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 4
+      },
+      {
+        "id": "c2:EXT_HIGH_A+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1499,
+          565
+        ],
+        "joint_intersection_count": 14,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 0
+      },
+      {
+        "id": "c3:punk+EXT_HIGH_A+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          626,
+          1499,
+          50845
+        ],
+        "joint_intersection_count": 14,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:pop+HVHA+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "va",
+            "HVHA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          4219,
+          1499,
+          565
+        ],
+        "joint_intersection_count": 4,
+        "max_worst_marginal_pct": 80.0,
+        "composer_converged_count_of_8": 0
+      },
+      {
+        "id": "c3:soul+HVLA+TORSO",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "HVLA"
+          ],
+          [
+            "novelty_tier",
+            "TORSO"
+          ]
+        ],
+        "per_attr_counts": [
+          1541,
+          1499,
+          5085
+        ],
+        "joint_intersection_count": 2,
+        "max_worst_marginal_pct": 70.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:indie_rock+LVLA+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "indie rock"
+          ],
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1783,
+          1499,
+          50845
+        ],
+        "joint_intersection_count": 70,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c3:electronic+LVLA+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "electronic"
+          ],
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1352,
+          1499,
+          565
+        ],
+        "joint_intersection_count": 1,
+        "max_worst_marginal_pct": 70.0,
+        "composer_converged_count_of_8": 0
+      },
+      {
+        "id": "c3:singer-songwriter+EXT_HIGH_A+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "singer-songwriter"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1772,
+          1499,
+          565
+        ],
+        "joint_intersection_count": 0,
+        "max_worst_marginal_pct": 60.0,
+        "composer_converged_count_of_8": 0
+      }
+    ]
+  },
+  "amazon": {
+    "n_requests": 18,
+    "target_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "convergence_recorded_K0.1": 0.22916666666666666,
+    "convergence_half_K0.05": 0.6180555555555556,
+    "gain_sweep_lower_bound_false_alarm_share": 0.5045045045045046,
+    "eval_vs_marginal_tol002": {
+      "n_cells": 144,
+      "n_true_infeasible": 6,
+      "n_pred_infeasible": 111,
+      "TP": 6,
+      "FP": 105,
+      "TN": 33,
+      "FN": 0,
+      "precision": 0.05405405405405406,
+      "recall": 1.0,
+      "false_positive_rate": 0.7608695652173914,
+      "false_discovery_rate_among_flagged": 0.9459459459459459
+    },
+    "eval_vs_marginal_strict": {
+      "n_cells": 144,
+      "n_true_infeasible": 6,
+      "n_pred_infeasible": 111,
+      "TP": 6,
+      "FP": 105,
+      "TN": 33,
+      "FN": 0,
+      "precision": 0.05405405405405406,
+      "recall": 1.0,
+      "false_positive_rate": 0.7608695652173914,
+      "false_discovery_rate_among_flagged": 0.9459459459459459
+    },
+    "eval_vs_joint": {
+      "n_cells": 144,
+      "n_true_infeasible": 17,
+      "n_pred_infeasible": 111,
+      "TP": 16,
+      "FP": 95,
+      "TN": 32,
+      "FN": 1,
+      "precision": 0.14414414414414414,
+      "recall": 0.9411764705882353,
+      "false_positive_rate": 0.7480314960629921,
+      "false_discovery_rate_among_flagged": 0.8558558558558559
+    },
+    "request_intersection_summary": [
+      {
+        "id": "c2:Fragrance+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ],
+        "per_attr_counts": [
+          7923,
+          1289
+        ],
+        "joint_intersection_count": 101,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:Fragrance+P10",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ],
+        "per_attr_counts": [
+          7923,
+          2940
+        ],
+        "joint_intersection_count": 8,
+        "max_worst_marginal_pct": 90.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:Tools+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Tools & Accessories"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ],
+        "per_attr_counts": [
+          22888,
+          2940
+        ],
+        "joint_intersection_count": 528,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:SkinCare+P50",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Skin Care"
+          ],
+          [
+            "price",
+            "P50"
+          ]
+        ],
+        "per_attr_counts": [
+          45322,
+          1744
+        ],
+        "joint_intersection_count": 298,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:SalonEquip+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ],
+        "per_attr_counts": [
+          1038,
+          1289
+        ],
+        "joint_intersection_count": 12,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c2:Makeup+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          23765,
+          37754
+        ],
+        "joint_intersection_count": 7406,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:Makeup+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          23765,
+          79322
+        ],
+        "joint_intersection_count": 6089,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:HairCare+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Hair Care"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          55493,
+          37754
+        ],
+        "joint_intersection_count": 9972,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 5
+      },
+      {
+        "id": "c2:SalonEquip+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1038,
+          79322
+        ],
+        "joint_intersection_count": 564,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c2:P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1289,
+          37754
+        ],
+        "joint_intersection_count": 212,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 2
+      },
+      {
+        "id": "c2:P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          2940,
+          79322
+        ],
+        "joint_intersection_count": 1350,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c2:P90+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1289,
+          79322
+        ],
+        "joint_intersection_count": 493,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 3
+      },
+      {
+        "id": "c3:Makeup+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          23765,
+          1744,
+          37754
+        ],
+        "joint_intersection_count": 40,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:Fragrance+P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          7923,
+          1289,
+          37754
+        ],
+        "joint_intersection_count": 13,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:Tools+P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Tools & Accessories"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          22888,
+          2940,
+          79322
+        ],
+        "joint_intersection_count": 283,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:HairCare+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Hair Care"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          55493,
+          1744,
+          37754
+        ],
+        "joint_intersection_count": 52,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 1
+      },
+      {
+        "id": "c3:SalonEquip+P10+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1038,
+          2940,
+          37754
+        ],
+        "joint_intersection_count": 0,
+        "max_worst_marginal_pct": 60.0,
+        "composer_converged_count_of_8": 0
+      },
+      {
+        "id": "c3:Fragrance+P10+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          7923,
+          2940,
+          79322
+        ],
+        "joint_intersection_count": 2,
+        "max_worst_marginal_pct": 70.0,
+        "composer_converged_count_of_8": 0
+      }
+    ]
+  },
+  "steam": {
+    "n_requests": 18,
+    "target_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "eval_vs_marginal_tol002": {
+      "n_cells": 144,
+      "n_true_infeasible": 0,
+      "n_pred_infeasible": 0,
+      "TP": 0,
+      "FP": 0,
+      "TN": 144,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "false_positive_rate": 0.0,
+      "false_discovery_rate_among_flagged": null
+    },
+    "eval_vs_marginal_strict": {
+      "n_cells": 144,
+      "n_true_infeasible": 0,
+      "n_pred_infeasible": 0,
+      "TP": 0,
+      "FP": 0,
+      "TN": 144,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "false_positive_rate": 0.0,
+      "false_discovery_rate_among_flagged": null
+    },
+    "eval_vs_joint": {
+      "n_cells": 144,
+      "n_true_infeasible": 0,
+      "n_pred_infeasible": 0,
+      "TP": 0,
+      "FP": 0,
+      "TN": 144,
+      "FN": 0,
+      "precision": null,
+      "recall": null,
+      "false_positive_rate": 0.0,
+      "false_discovery_rate_among_flagged": null
+    },
+    "request_intersection_summary": [
+      {
+        "id": "c2:RPG+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "RPG"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ],
+        "per_attr_counts": [
+          2136,
+          1145
+        ],
+        "joint_intersection_count": 258,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Casual+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ],
+        "per_attr_counts": [
+          3419,
+          1385
+        ],
+        "joint_intersection_count": 615,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Indie+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ],
+        "per_attr_counts": [
+          7737,
+          1385
+        ],
+        "joint_intersection_count": 1123,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Action+P50",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "price",
+            "P50"
+          ]
+        ],
+        "per_attr_counts": [
+          5266,
+          1034
+        ],
+        "joint_intersection_count": 434,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Strategy+P90",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ],
+        "per_attr_counts": [
+          2614,
+          1145
+        ],
+        "joint_intersection_count": 331,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Action+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          5266,
+          3982
+        ],
+        "joint_intersection_count": 1982,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Indie+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          7737,
+          4019
+        ],
+        "joint_intersection_count": 2811,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Casual+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          3419,
+          3982
+        ],
+        "joint_intersection_count": 750,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:Strategy+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          2614,
+          4019
+        ],
+        "joint_intersection_count": 759,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          1145,
+          3982
+        ],
+        "joint_intersection_count": 656,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1385,
+          4019
+        ],
+        "joint_intersection_count": 705,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c2:P90+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          1145,
+          4019
+        ],
+        "joint_intersection_count": 184,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:Action+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          5266,
+          1034,
+          3982
+        ],
+        "joint_intersection_count": 135,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:RPG+P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "RPG"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          2136,
+          1145,
+          3982
+        ],
+        "joint_intersection_count": 155,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:Indie+P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ],
+        "per_attr_counts": [
+          7737,
+          1385,
+          4019
+        ],
+        "joint_intersection_count": 576,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:Casual+P10+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          3419,
+          1385,
+          3982
+        ],
+        "joint_intersection_count": 85,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:Strategy+P90+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          2614,
+          1145,
+          3982
+        ],
+        "joint_intersection_count": 184,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      },
+      {
+        "id": "c3:Indie+P90+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ],
+        "per_attr_counts": [
+          7737,
+          1145,
+          3982
+        ],
+        "joint_intersection_count": 322,
+        "max_worst_marginal_pct": 100.0,
+        "composer_converged_count_of_8": 8
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+[nvidia-smi W1b adjudication pre-launch] compute processes: none (idle)
+=== Task 1: filter-to-true-genre-then-rank on W1a backbone ===
+  1024/15000 peak_rss=0.78GiB
+  2048/15000 peak_rss=0.78GiB
+  3072/15000 peak_rss=0.78GiB
+  4096/15000 peak_rss=0.78GiB
+  5120/15000 peak_rss=0.78GiB
+  6144/15000 peak_rss=0.78GiB
+  7168/15000 peak_rss=0.78GiB
+  8192/15000 peak_rss=0.78GiB
+  9216/15000 peak_rss=0.78GiB
+  10240/15000 peak_rss=0.78GiB
+  11264/15000 peak_rss=0.78GiB
+  12288/15000 peak_rss=0.78GiB
+  13312/15000 peak_rss=0.78GiB
+  14336/15000 peak_rss=0.78GiB
+  15000/15000 peak_rss=0.79GiB
+{
+  "filter_true_genre_HR5": 56.7333,
+  "filter_true_genre_HR10": 65.1533,
+  "oracle_conditioned_HR5": 55.3,
+  "oracle_conditioned_HR10": 63.8267,
+  "diff_HR5_filter_minus_oracle_pp": 1.4333,
+  "ci95_HR5_diff_pp": [
+    0.9133,
+    1.9333
+  ],
+  "diff_HR10_filter_minus_oracle_pp": 1.3267,
+  "ci95_HR10_diff_pp": [
+    0.8267,
+    1.8267
+  ],
+  "n": 15000,
+  "note": "diff = filter_true_genre - oracle_conditioned; negative means filter-then-rank trails oracle conditioning."
+}
+
+=== Task 2: interpolated coverage / off-genre-HR10 at 40/60/85% satisfaction ===
+{
+  "40pct": {
+    "target_satisfaction": 0.4,
+    "alpha_native_range": [
+      0.02845066666666667,
+      0.8887273333333333
+    ],
+    "lambda_native_range": [
+      0.028409333333333335,
+      1.0
+    ],
+    "alpha_bracket_satisfaction": [
+      0.31812466666666667,
+      0.4524213333333333
+    ],
+    "lambda_bracket_satisfaction": [
+      0.23658466666666667,
+      0.521604
+    ],
+    "coverage_pct": {
+      "alpha": 52.4864139466942,
+      "lambda": 52.45947543859102,
+      "alpha_beats_lambda": true
+    },
+    "offgenre_HR10_reachability": {
+      "alpha": 0.3350816382635002,
+      "lambda": 0.35950140350142734,
+      "alpha_beats_lambda": false
+    }
+  },
+  "60pct": {
+    "target_satisfaction": 0.6,
+    "alpha_native_range": [
+      0.02845066666666667,
+      0.8887273333333333
+    ],
+    "lambda_native_range": [
+      0.028409333333333335,
+      1.0
+    ],
+    "alpha_bracket_satisfaction": [
+      0.4524213333333333,
+      0.6404093333333334
+    ],
+    "lambda_bracket_satisfaction": [
+      0.521604,
+      0.9526406666666668
+    ],
+    "coverage_pct": {
+      "alpha": 42.391492483337906,
+      "lambda": 41.67523616848274,
+      "alpha_beats_lambda": true
+    },
+    "offgenre_HR10_reachability": {
+      "alpha": 0.2854622696393414,
+      "lambda": 0.31002063789101414,
+      "alpha_beats_lambda": false
+    }
+  },
+  "85pct": {
+    "target_satisfaction": 0.85,
+    "alpha_native_range": [
+      0.02845066666666667,
+      0.8887273333333333
+    ],
+    "lambda_native_range": [
+      0.028409333333333335,
+      1.0
+    ],
+    "alpha_bracket_satisfaction": [
+      0.7798926666666668,
+      0.8887273333333333
+    ],
+    "lambda_bracket_satisfaction": [
+      0.521604,
+      0.9526406666666668
+    ],
+    "coverage_pct": {
+      "alpha": 22.878736403546675,
+      "lambda": 20.96576325773204,
+      "alpha_beats_lambda": true
+    },
+    "offgenre_HR10_reachability": {
+      "alpha": 0.18198727115432017,
+      "lambda": 0.20731314633321316,
+      "alpha_beats_lambda": false
+    }
+  }
+}
+
+=== Task 3: matched mid-satisfaction (target 0.4586) accuracy gap -- nearest native points: alpha=0.5 (sat=0.4524), lambda=5.0 (sat=0.5216) ===
+  1024/15000
+  2048/15000
+  3072/15000
+  4096/15000
+  5120/15000
+  6144/15000
+  7168/15000
+  8192/15000
+  9216/15000
+  10240/15000
+  11264/15000
+  12288/15000
+  13312/15000
+  14336/15000
+  15000/15000
+{
+  "mid_satisfaction_target": 0.45858899999999997,
+  "alpha_star": 0.5,
+  "alpha_star_native_satisfaction": 0.4524213333333333,
+  "lambda_star": 5.0,
+  "lambda_star_native_satisfaction": 0.521604,
+  "alpha_HR10_at_alpha_star": 32.9567,
+  "lambda_HR10_at_lambda_star": 34.7393,
+  "diff_HR10_lambda_minus_alpha_pp": 1.7827,
+  "ci95_diff_pp": [
+    1.6393,
+    1.926
+  ],
+  "n_pooled_genre_example_pairs": 150000,
+  "caveat": "pooled across 10 panel genres x 15,000 examples (150,000 rows); the 10 genre-versions of a given example are not independent draws -- the paired bootstrap does not model this correlation. Flagged, not corrected for, per this task's adjudication (not pre-registered-gate) status."
+}
+
+Appended adjudication entry to /home/arthur/erich/discovery-fusion/outputs/DECISION4.md
+Saved /home/arthur/erich/discovery-fusion/outputs/w1b_adjudication_results.json
+Saved /home/arthur/erich/discovery-fusion/outputs/w1b_filter_true_genre_predictions.pkl

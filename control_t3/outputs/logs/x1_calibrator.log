@@ -1,0 +1,13 @@
+[nvidia-smi CONTROL-T3 Gate X1 calibrator pre-launch] compute processes: none (idle)
+[X1] val=15000 test=15000 device=cuda
+[X1] lambda_full per type: {'genre': 45.7267, 'novelty_tier': 44.5349, 'va': 45.7267}
+[X1:coarse20] calib=5.484pp blam=20.549pp rel=73.3% (79s)
+[X1:dense200] calib=2.805pp blam=5.217pp rel=46.2% (435s)
+
+{
+  "X1_P1_coarse_exceeds_5pp": true,
+  "X1_P2_dense_passes_bars": false,
+  "verdict": "CLAIM-C3-SCOPE-NARROWS"
+}
+
+Gate X1: CLAIM-C3-SCOPE-NARROWS  (435s)

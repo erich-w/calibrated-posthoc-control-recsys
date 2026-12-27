@@ -1,0 +1,49 @@
+{
+  "gate": "SD0_preprocess",
+  "dataset": "steam_wckang",
+  "acquisition": {
+    "source_url": "https://cseweb.ucsd.edu/~wckang/steam_reviews.json.gz",
+    "download_date": "2026-07-20",
+    "sha256": "40c6343deedf488689987749c5f8435233da48c163fbaa2a7766c215d584bc61",
+    "n_raw_records": 7793069
+  },
+  "n_users": 281210,
+  "n_items": 11961,
+  "n_interactions_5core": 3484688,
+  "n_train_examples": 2585259,
+  "n_val": 281210,
+  "n_test": 281210,
+  "median_history_len": 7,
+  "mean_history_len": 11.193339497172932,
+  "repeat_target_fraction": 0.0,
+  "repeat_structural_note": "Steam reviews are one-per-(user,game); (user,item) deduped, so repeats are structurally ~0 by construction \u2014 like Amazon, this bounds the replay confound on this dataset.",
+  "max_len": 50,
+  "core": 5,
+  "sd0_pass_test_users_ge_5000": true,
+  "elapsed_sec": 147.6,
+  "attribute_inventory": {
+    "genres_coverage_pct": 98.554,
+    "price_present_pct": 90.536,
+    "free_to_play_pct": 8.16,
+    "any_metadata_attr_coverage_pct": 99.967,
+    "n_panel_genres_ge_300": 12,
+    "panel_genres_top8": [
+      "Indie",
+      "Action",
+      "Adventure",
+      "Casual",
+      "Strategy",
+      "RPG",
+      "Simulation",
+      "Early Access"
+    ],
+    "price_pctl_logprice_targets": {
+      "P10": 1.095273387402595,
+      "P50": 2.196112848483529,
+      "P90": 3.0440461338325413
+    },
+    "pop_tier_available_pct": 100.0,
+    "sd0_attr_pass_ge_60pct": true
+  },
+  "sd0_overall_pass": true
+}

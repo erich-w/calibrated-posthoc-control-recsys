@@ -1,0 +1,342 @@
+{
+  "per_request": [
+    {
+      "id": "genre:pop",
+      "lambda_60": 5.031381199057726,
+      "achieved_satisfaction_pct": 61.91133117675781,
+      "coverage_pct": 43.586158067085584,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 18.415789007876803,
+      "n_quota_relaxed": 1204,
+      "blambda_HR10_pct": 33.36666488647461,
+      "quota_HR10_pct": 29.313335418701172,
+      "HR10_diff_pp": -4.053333333333333,
+      "HR10_diff_ci95_pp": [
+        -4.566666666666666,
+        -3.5533333333333332
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:indie rock",
+      "lambda_60": 5.3042874875778585,
+      "achieved_satisfaction_pct": 61.59933853149414,
+      "coverage_pct": 41.35056199663687,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 20.651385078325518,
+      "n_quota_relaxed": 961,
+      "blambda_HR10_pct": 33.0533332824707,
+      "quota_HR10_pct": 28.66666603088379,
+      "HR10_diff_pp": -4.386666666666667,
+      "HR10_diff_ci95_pp": [
+        -4.886666666666667,
+        -3.8933333333333335
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:electronic",
+      "lambda_60": 5.055217367488003,
+      "achieved_satisfaction_pct": 60.107994079589844,
+      "coverage_pct": 40.48499867244889,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 21.5169484025135,
+      "n_quota_relaxed": 90,
+      "blambda_HR10_pct": 32.99333572387695,
+      "quota_HR10_pct": 28.81999969482422,
+      "HR10_diff_pp": -4.173333333333333,
+      "HR10_diff_ci95_pp": [
+        -4.673333333333334,
+        -3.6933333333333334
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:alternative rock",
+      "lambda_60": 5.214807145641802,
+      "achieved_satisfaction_pct": 60.3339958190918,
+      "coverage_pct": 40.16284626958138,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 21.83910080538101,
+      "n_quota_relaxed": 210,
+      "blambda_HR10_pct": 33.19333267211914,
+      "quota_HR10_pct": 28.586668014526367,
+      "HR10_diff_pp": -4.6066666666666665,
+      "HR10_diff_ci95_pp": [
+        -5.086666666666666,
+        -4.14
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:singer-songwriter",
+      "lambda_60": 5.561516041207579,
+      "achieved_satisfaction_pct": 60.8553352355957,
+      "coverage_pct": 41.64616337729002,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 20.355783697672365,
+      "n_quota_relaxed": 560,
+      "blambda_HR10_pct": 32.97999954223633,
+      "quota_HR10_pct": 28.52666664123535,
+      "HR10_diff_pp": -4.453333333333333,
+      "HR10_diff_ci95_pp": [
+        -4.926666666666667,
+        -3.966666666666667
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:hard rock",
+      "lambda_60": 6.078993834407831,
+      "achieved_satisfaction_pct": 61.157997131347656,
+      "coverage_pct": 40.33808301619612,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 21.663864058766265,
+      "n_quota_relaxed": 674,
+      "blambda_HR10_pct": 32.81999969482422,
+      "quota_HR10_pct": 28.406667709350586,
+      "HR10_diff_pp": -4.413333333333333,
+      "HR10_diff_ci95_pp": [
+        -4.9,
+        -3.92
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:soul",
+      "lambda_60": 5.955726086195059,
+      "achieved_satisfaction_pct": 60.53666305541992,
+      "coverage_pct": 40.8071510753164,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 21.19479599964599,
+      "n_quota_relaxed": 367,
+      "blambda_HR10_pct": 32.400001525878906,
+      "quota_HR10_pct": 28.233333587646484,
+      "HR10_diff_pp": -4.166666666666666,
+      "HR10_diff_ci95_pp": [
+        -4.673333333333334,
+        -3.6733333333333333
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:indie pop",
+      "lambda_60": 5.856272078617976,
+      "achieved_satisfaction_pct": 60.38666915893555,
+      "coverage_pct": 40.95583679971679,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 21.046110275245596,
+      "n_quota_relaxed": 278,
+      "blambda_HR10_pct": 32.28666687011719,
+      "quota_HR10_pct": 28.213333129882812,
+      "HR10_diff_pp": -4.073333333333333,
+      "HR10_diff_ci95_pp": [
+        -4.58,
+        -3.58
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:punk",
+      "lambda_60": 6.5450416122989115,
+      "achieved_satisfaction_pct": 60.48666763305664,
+      "coverage_pct": 39.8725550933711,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 22.12939198159129,
+      "n_quota_relaxed": 302,
+      "blambda_HR10_pct": 32.540000915527344,
+      "quota_HR10_pct": 27.97333335876465,
+      "HR10_diff_pp": -4.566666666666666,
+      "HR10_diff_ci95_pp": [
+        -5.046666666666667,
+        -4.086666666666667
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "genre:synthpop",
+      "lambda_60": 6.132500336708285,
+      "achieved_satisfaction_pct": 60.02132797241211,
+      "coverage_pct": 38.90963802106381,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 23.092309053898575,
+      "n_quota_relaxed": 12,
+      "blambda_HR10_pct": 32.246665954589844,
+      "quota_HR10_pct": 27.880001068115234,
+      "HR10_diff_pp": -4.366666666666666,
+      "HR10_diff_ci95_pp": [
+        -4.859999999999999,
+        -3.8933333333333335
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "novelty_tier:HEAD",
+      "lambda_60": 3.1730146440514413,
+      "achieved_satisfaction_pct": 60.20799255371094,
+      "coverage_pct": 39.407027170546066,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 22.594919904416322,
+      "n_quota_relaxed": 160,
+      "blambda_HR10_pct": 35.84000015258789,
+      "quota_HR10_pct": 27.6733341217041,
+      "HR10_diff_pp": -8.166666666666666,
+      "HR10_diff_ci95_pp": [
+        -8.706666666666667,
+        -7.626666666666666
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "novelty_tier:TORSO",
+      "lambda_60": 1.3736227265624723,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 42.6232409947783,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 19.378706080184088,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 38.7933349609375,
+      "quota_HR10_pct": 28.053335189819336,
+      "HR10_diff_pp": -10.74,
+      "HR10_diff_ci95_pp": [
+        -11.306666666666667,
+        -10.186666666666666
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "novelty_tier:TAIL",
+      "lambda_60": 0.69406857582336,
+      "achieved_satisfaction_pct": 60.03733444213867,
+      "coverage_pct": 52.02407292680768,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 9.977874148154704,
+      "n_quota_relaxed": 29,
+      "blambda_HR10_pct": 39.53333282470703,
+      "quota_HR10_pct": 28.020000457763672,
+      "HR10_diff_pp": -11.513333333333334,
+      "HR10_diff_ci95_pp": [
+        -12.086666666666666,
+        -10.96
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:HVHA",
+      "lambda_60": 8.652941472613225,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 33.3480839012302,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 28.65386317373219,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 33.23999786376953,
+      "quota_HR10_pct": 22.553333282470703,
+      "HR10_diff_pp": -10.686666666666667,
+      "HR10_diff_ci95_pp": [
+        -11.26,
+        -10.126666666666667
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:LVHA",
+      "lambda_60": 8.596312930811056,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 33.20116824497743,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 28.800778829984957,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 33.83333206176758,
+      "quota_HR10_pct": 22.293333053588867,
+      "HR10_diff_pp": -11.540000000000001,
+      "HR10_diff_ci95_pp": [
+        -12.120000000000001,
+        -10.966666666666667
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:LVLA",
+      "lambda_60": 7.990989680555312,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 31.18152048853881,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 30.82042658642358,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 33.77333450317383,
+      "quota_HR10_pct": 20.306665420532227,
+      "HR10_diff_pp": -13.466666666666665,
+      "HR10_diff_ci95_pp": [
+        -14.08,
+        -12.853333333333333
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:HVLA",
+      "lambda_60": 8.71349878970879,
+      "achieved_satisfaction_pct": 60.00066375732422,
+      "coverage_pct": 32.29312328524648,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 29.708823789715908,
+      "n_quota_relaxed": 1,
+      "blambda_HR10_pct": 33.63999938964844,
+      "quota_HR10_pct": 22.020000457763672,
+      "HR10_diff_pp": -11.62,
+      "HR10_diff_ci95_pp": [
+        -12.213333333333333,
+        -11.046666666666667
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:EXT_HIGH_V",
+      "lambda_60": 9.23124605110394,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 35.21019559253031,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 26.791751482432076,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 33.18666458129883,
+      "quota_HR10_pct": 24.200000762939453,
+      "HR10_diff_pp": -8.986666666666666,
+      "HR10_diff_ci95_pp": [
+        -9.526666666666667,
+        -8.453333333333333
+      ],
+      "HR10_diff_p": 0.0
+    },
+    {
+      "id": "va:EXT_HIGH_A",
+      "lambda_60": 8.895213197031255,
+      "achieved_satisfaction_pct": 60.000003814697266,
+      "coverage_pct": 32.86308522878131,
+      "unsteered_coverage_pct": 62.00194707496239,
+      "coverage_gap_pp": 29.13886184618108,
+      "n_quota_relaxed": 0,
+      "blambda_HR10_pct": 33.57999801635742,
+      "quota_HR10_pct": 22.493331909179688,
+      "HR10_diff_pp": -11.086666666666666,
+      "HR10_diff_ci95_pp": [
+        -11.653333333333334,
+        -10.52
+      ],
+      "HR10_diff_p": 0.0
+    }
+  ],
+  "gate_C2cprime": {
+    "gate": "C2c'",
+    "component": "C3'_quota_diversity",
+    "criterion": "(a) mean coverage gap at the structural 60% satisfaction operating point within +-5.0pp of unsteered backbone coverage (62.00%); (b) HR@10 retention within CI of B-lambda at the same point (mean CI lower bound >= -2.0pp). Both required.",
+    "pool_k": 200,
+    "quota": 6,
+    "mean_coverage_gap_pp": 23.040604431691673,
+    "n_requests_cov_within_5pp": 0,
+    "n_requests_total": 19,
+    "mean_hr10_ci_lower_bound_pp": -7.955438596491228,
+    "n_requests_hr10_within_ci": 0,
+    "pass_a_coverage": false,
+    "pass_b_hr10_retention": false,
+    "verdict": "FAIL"
+  }
+}

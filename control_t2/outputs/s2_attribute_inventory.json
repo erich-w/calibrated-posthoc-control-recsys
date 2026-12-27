@@ -1,0 +1,440 @@
+{
+  "dataset": "amazon2023_beauty_personal_care",
+  "n_catalog_items": 207649,
+  "n_matched_in_jsonl": 207649,
+  "match_pct": 100.0,
+  "category_hierarchy": {
+    "L0": {
+      "coverage_pct": 100.0,
+      "n_unique": 1,
+      "top10": [
+        {
+          "value": "Beauty & Personal Care",
+          "count": 207649,
+          "share_of_present_pct": 100.0
+        }
+      ]
+    },
+    "L1": {
+      "coverage_pct": 100.0,
+      "n_unique": 59,
+      "top10": [
+        {
+          "value": "Hair Care",
+          "count": 55493,
+          "share_of_present_pct": 26.724
+        },
+        {
+          "value": "Skin Care",
+          "count": 45322,
+          "share_of_present_pct": 21.826
+        },
+        {
+          "value": "Foot, Hand & Nail Care",
+          "count": 28174,
+          "share_of_present_pct": 13.568
+        },
+        {
+          "value": "Makeup",
+          "count": 23765,
+          "share_of_present_pct": 11.445
+        },
+        {
+          "value": "Tools & Accessories",
+          "count": 22888,
+          "share_of_present_pct": 11.022
+        },
+        {
+          "value": "Shave & Hair Removal",
+          "count": 10621,
+          "share_of_present_pct": 5.115
+        },
+        {
+          "value": "Personal Care",
+          "count": 8858,
+          "share_of_present_pct": 4.266
+        },
+        {
+          "value": "Fragrance",
+          "count": 7923,
+          "share_of_present_pct": 3.816
+        },
+        {
+          "value": "Salon & Spa",
+          "count": 2566,
+          "share_of_present_pct": 1.236
+        },
+        {
+          "value": "Salon & Spa Equipment",
+          "count": 1038,
+          "share_of_present_pct": 0.5
+        }
+      ]
+    },
+    "L2": {
+      "coverage_pct": 98.879,
+      "n_unique": 73,
+      "top10": [
+        {
+          "value": "Face",
+          "count": 26791,
+          "share_of_present_pct": 13.048
+        },
+        {
+          "value": "Nail Art & Polish",
+          "count": 19878,
+          "share_of_present_pct": 9.681
+        },
+        {
+          "value": "Body",
+          "count": 18247,
+          "share_of_present_pct": 8.887
+        },
+        {
+          "value": "Shampoo & Conditioner",
+          "count": 11001,
+          "share_of_present_pct": 5.358
+        },
+        {
+          "value": "Eyes",
+          "count": 10743,
+          "share_of_present_pct": 5.232
+        },
+        {
+          "value": "Hair Extensions, Wigs & Accessories",
+          "count": 10491,
+          "share_of_present_pct": 5.11
+        },
+        {
+          "value": "Makeup Brushes & Tools",
+          "count": 10062,
+          "share_of_present_pct": 4.901
+        },
+        {
+          "value": "Men's",
+          "count": 9483,
+          "share_of_present_pct": 4.619
+        },
+        {
+          "value": "Hair Accessories",
+          "count": 9459,
+          "share_of_present_pct": 4.607
+        },
+        {
+          "value": "Styling Tools & Appliances",
+          "count": 9364,
+          "share_of_present_pct": 4.561
+        }
+      ]
+    },
+    "L3": {
+      "coverage_pct": 94.374,
+      "n_unique": 264,
+      "top10": [
+        {
+          "value": "Cleansers",
+          "count": 11850,
+          "share_of_present_pct": 6.047
+        },
+        {
+          "value": "Moisturizers",
+          "count": 7527,
+          "share_of_present_pct": 3.841
+        },
+        {
+          "value": "Treatments & Masks",
+          "count": 6980,
+          "share_of_present_pct": 3.562
+        },
+        {
+          "value": "Creams & Moisturizers",
+          "count": 6022,
+          "share_of_present_pct": 3.073
+        },
+        {
+          "value": "Eye",
+          "count": 5735,
+          "share_of_present_pct": 2.927
+        },
+        {
+          "value": "Nail Polish",
+          "count": 5726,
+          "share_of_present_pct": 2.922
+        },
+        {
+          "value": "Wigs",
+          "count": 4874,
+          "share_of_present_pct": 2.487
+        },
+        {
+          "value": "Nail Art Accessories",
+          "count": 4490,
+          "share_of_present_pct": 2.291
+        },
+        {
+          "value": "False Nails & Accessories",
+          "count": 4279,
+          "share_of_present_pct": 2.184
+        },
+        {
+          "value": "Shampoos",
+          "count": 4176,
+          "share_of_present_pct": 2.131
+        }
+      ]
+    },
+    "L4": {
+      "coverage_pct": 38.405,
+      "n_unique": 206,
+      "top10": [
+        {
+          "value": "False Eyelashes & Adhesives",
+          "count": 4423,
+          "share_of_present_pct": 5.546
+        },
+        {
+          "value": "Face Moisturizers",
+          "count": 3853,
+          "share_of_present_pct": 4.832
+        },
+        {
+          "value": "Lotions",
+          "count": 3688,
+          "share_of_present_pct": 4.625
+        },
+        {
+          "value": "Soaps",
+          "count": 3294,
+          "share_of_present_pct": 4.131
+        },
+        {
+          "value": "Serums",
+          "count": 3123,
+          "share_of_present_pct": 3.916
+        },
+        {
+          "value": "Body Washes",
+          "count": 2939,
+          "share_of_present_pct": 3.685
+        },
+        {
+          "value": "Clips",
+          "count": 2928,
+          "share_of_present_pct": 3.672
+        },
+        {
+          "value": "Masks",
+          "count": 2708,
+          "share_of_present_pct": 3.396
+        },
+        {
+          "value": "Washes",
+          "count": 2140,
+          "share_of_present_pct": 2.683
+        },
+        {
+          "value": "Oils",
+          "count": 1831,
+          "share_of_present_pct": 2.296
+        }
+      ]
+    }
+  },
+  "main_category": {
+    "n_unique": 29,
+    "top10": [
+      {
+        "value": "All Beauty",
+        "count": 158755,
+        "share_of_present_pct": 78.624
+      },
+      {
+        "value": "Health & Personal Care",
+        "count": 17172,
+        "share_of_present_pct": 8.505
+      },
+      {
+        "value": "Premium Beauty",
+        "count": 12731,
+        "share_of_present_pct": 6.305
+      },
+      {
+        "value": "Amazon Home",
+        "count": 5456,
+        "share_of_present_pct": 2.702
+      },
+      {
+        "value": "Tools & Home Improvement",
+        "count": 2921,
+        "share_of_present_pct": 1.447
+      },
+      {
+        "value": "AMAZON FASHION",
+        "count": 1373,
+        "share_of_present_pct": 0.68
+      },
+      {
+        "value": "Industrial & Scientific",
+        "count": 1092,
+        "share_of_present_pct": 0.541
+      },
+      {
+        "value": "Grocery",
+        "count": 444,
+        "share_of_present_pct": 0.22
+      },
+      {
+        "value": "Toys & Games",
+        "count": 367,
+        "share_of_present_pct": 0.182
+      },
+      {
+        "value": "Sports & Outdoors",
+        "count": 319,
+        "share_of_present_pct": 0.158
+      }
+    ]
+  },
+  "price": {
+    "coverage_pct": 58.226,
+    "n_present": 120906,
+    "min": 0.01,
+    "max": 3398.0,
+    "median": 15.99,
+    "quartile_edges": [
+      9.98,
+      15.99,
+      26.99
+    ],
+    "quintile_edges": [
+      8.99,
+      12.99,
+      19.9,
+      30.0
+    ]
+  },
+  "average_rating": {
+    "coverage_pct": 100.0,
+    "n_present": 207649,
+    "min": 1.0,
+    "max": 5.0,
+    "median": 4.3,
+    "quartile_edges": [
+      4.0,
+      4.3,
+      4.5
+    ]
+  },
+  "store_brand": {
+    "coverage_pct": 93.511,
+    "n_unique_stores": 40168,
+    "top20": [
+      {
+        "value": "REVLON",
+        "count": 1027,
+        "share_of_present_pct": 0.529
+      },
+      {
+        "value": "Neutrogena",
+        "count": 774,
+        "share_of_present_pct": 0.399
+      },
+      {
+        "value": "COVERGIRL",
+        "count": 748,
+        "share_of_present_pct": 0.385
+      },
+      {
+        "value": "L'Oreal Paris",
+        "count": 739,
+        "share_of_present_pct": 0.381
+      },
+      {
+        "value": "Bath & Body Works",
+        "count": 716,
+        "share_of_present_pct": 0.369
+      },
+      {
+        "value": "Sally Hansen",
+        "count": 684,
+        "share_of_present_pct": 0.352
+      },
+      {
+        "value": "Dove",
+        "count": 680,
+        "share_of_present_pct": 0.35
+      },
+      {
+        "value": "Conair",
+        "count": 592,
+        "share_of_present_pct": 0.305
+      },
+      {
+        "value": "e.l.f.",
+        "count": 564,
+        "share_of_present_pct": 0.29
+      },
+      {
+        "value": "Maybelline New York",
+        "count": 561,
+        "share_of_present_pct": 0.289
+      },
+      {
+        "value": "SheaMoisture",
+        "count": 555,
+        "share_of_present_pct": 0.286
+      },
+      {
+        "value": "Garnier",
+        "count": 551,
+        "share_of_present_pct": 0.284
+      },
+      {
+        "value": "Olay",
+        "count": 551,
+        "share_of_present_pct": 0.284
+      },
+      {
+        "value": "Clinique",
+        "count": 536,
+        "share_of_present_pct": 0.276
+      },
+      {
+        "value": "KISS",
+        "count": 484,
+        "share_of_present_pct": 0.249
+      },
+      {
+        "value": "NYX PROFESSIONAL MAKEUP",
+        "count": 459,
+        "share_of_present_pct": 0.236
+      },
+      {
+        "value": "Burt's Bees",
+        "count": 450,
+        "share_of_present_pct": 0.232
+      },
+      {
+        "value": "Pantene",
+        "count": 440,
+        "share_of_present_pct": 0.227
+      },
+      {
+        "value": "Suave",
+        "count": 373,
+        "share_of_present_pct": 0.192
+      },
+      {
+        "value": "Physicians Formula",
+        "count": 366,
+        "share_of_present_pct": 0.188
+      }
+    ],
+    "brand_tier_counts": {
+      "head(>=100 items)": 165,
+      "mid(10-99)": 3400,
+      "tail(<10)": 36603
+    },
+    "items_in_head_brands_pct": 19.443
+  }
+}

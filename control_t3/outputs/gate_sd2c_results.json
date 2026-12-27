@@ -1,0 +1,135 @@
+{
+  "gate": "SD2c",
+  "backbone": "sasrec",
+  "dataset": "steam_wckang",
+  "criterion": "C2' dominates fine-grid B-lambda on worst-attr x HR@10 on a contiguous >=2/3 of {50,65,80}% with USER-LEVEL CIs (Holm) lower bound > 0 AND point >= +0.25pp (A1+A2).",
+  "n_ctrl": 3000,
+  "n_test_frontier": 20000,
+  "seed": 1997,
+  "K_selected": 0.25,
+  "K_convergence_by_candidate": {
+    "0.5": 0.3611111111111111,
+    "0.25": 1.0,
+    "0.1": 0.9930555555555556
+  },
+  "K_convergence_main": 1.0,
+  "matched_worst_pp": {
+    "50": {
+      "mean_diff_pp": -0.4769444465637207,
+      "ci95_pp": [
+        -0.5819444090593606,
+        -0.3688888857141137
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    },
+    "65": {
+      "mean_diff_pp": -0.44277780689299107,
+      "ci95_pp": [
+        -0.5249999929219484,
+        -0.3602777828928083
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    },
+    "80": {
+      "mean_diff_pp": -0.3922222647815943,
+      "ci95_pp": [
+        -0.44805556535720825,
+        -0.33722221851348877
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    }
+  },
+  "n_matched_points_dominant": 0,
+  "contiguous_ok": false,
+  "margin_pp": 0.25,
+  "bootstrap": "user-level B=10000 Holm-across-3-matched-points",
+  "K_sensitivity_pm50pct": {
+    "K_x0.5": {
+      "K": 0.125,
+      "n_dominant": 0,
+      "matched": {
+        "50": {
+          "mean_diff_pp": -0.43111112900078297,
+          "ci95_pp": [
+            -0.5355555564165115,
+            -0.32360415847506385
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        },
+        "65": {
+          "mean_diff_pp": -0.4536110907793045,
+          "ci95_pp": [
+            -0.5344444431830198,
+            -0.371944461367093
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        },
+        "80": {
+          "mean_diff_pp": -0.2830555662512779,
+          "ci95_pp": [
+            -0.3380555659532547,
+            -0.2288888907060027
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        }
+      }
+    },
+    "K_x1.5": {
+      "K": 0.375,
+      "n_dominant": 0,
+      "matched": {
+        "50": {
+          "mean_diff_pp": -0.4858333617448807,
+          "ci95_pp": [
+            -0.5911180342081934,
+            -0.3794374823337422
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        },
+        "65": {
+          "mean_diff_pp": -0.40805558674037457,
+          "ci95_pp": [
+            -0.48889588098973036,
+            -0.3261111443862319
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        },
+        "80": {
+          "mean_diff_pp": -0.4019444342702627,
+          "ci95_pp": [
+            -0.45833331532776356,
+            -0.3472222248092294
+          ],
+          "p_value": 0.0,
+          "holm_p": 0.0
+        }
+      }
+    }
+  },
+  "infeasibility_over_tension": {
+    "flagged_infeasible_at_90": [],
+    "tension_pairs": [
+      "c2:Strategy+P90",
+      "c2:P90+TAIL",
+      "c3:Strategy+P90+HEAD",
+      "c3:Indie+P90+HEAD"
+    ],
+    "precision": null,
+    "recall": 0.0
+  },
+  "verdict": "FAIL"
+}

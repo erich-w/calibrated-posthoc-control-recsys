@@ -1,0 +1,69 @@
+[nvidia-smi CONTROL-T2 S3 eval pre-launch] compute processes: none (idle)
+  [lambda_full pre-pass] 1024/15000
+  [lambda_full pre-pass] 2048/15000
+  [lambda_full pre-pass] 3072/15000
+  [lambda_full pre-pass] 4096/15000
+  [lambda_full pre-pass] 5120/15000
+  [lambda_full pre-pass] 6144/15000
+  [lambda_full pre-pass] 7168/15000
+  [lambda_full pre-pass] 8192/15000
+  [lambda_full pre-pass] 9216/15000
+  [lambda_full pre-pass] 10240/15000
+  [lambda_full pre-pass] 11264/15000
+  [lambda_full pre-pass] 12288/15000
+  [lambda_full pre-pass] 13312/15000
+  [lambda_full pre-pass] 14336/15000
+  [lambda_full pre-pass] 15000/15000
+[S3] seed 1997: calib PASS (2.04pp vs B-lambda 9.47pp) | composer_T2 PASS (3/3) (657s)
+  [lambda_full pre-pass] 1024/15000
+  [lambda_full pre-pass] 2048/15000
+  [lambda_full pre-pass] 3072/15000
+  [lambda_full pre-pass] 4096/15000
+  [lambda_full pre-pass] 5120/15000
+  [lambda_full pre-pass] 6144/15000
+  [lambda_full pre-pass] 7168/15000
+  [lambda_full pre-pass] 8192/15000
+  [lambda_full pre-pass] 9216/15000
+  [lambda_full pre-pass] 10240/15000
+  [lambda_full pre-pass] 11264/15000
+  [lambda_full pre-pass] 12288/15000
+  [lambda_full pre-pass] 13312/15000
+  [lambda_full pre-pass] 14336/15000
+  [lambda_full pre-pass] 15000/15000
+[S3] seed 13: calib PASS (2.10pp vs B-lambda 9.04pp) | composer_T2 PASS (3/3) (1308s)
+  [lambda_full pre-pass] 1024/15000
+  [lambda_full pre-pass] 2048/15000
+  [lambda_full pre-pass] 3072/15000
+  [lambda_full pre-pass] 4096/15000
+  [lambda_full pre-pass] 5120/15000
+  [lambda_full pre-pass] 6144/15000
+  [lambda_full pre-pass] 7168/15000
+  [lambda_full pre-pass] 8192/15000
+  [lambda_full pre-pass] 9216/15000
+  [lambda_full pre-pass] 10240/15000
+  [lambda_full pre-pass] 11264/15000
+  [lambda_full pre-pass] 12288/15000
+  [lambda_full pre-pass] 13312/15000
+  [lambda_full pre-pass] 14336/15000
+  [lambda_full pre-pass] 15000/15000
+[S3] seed 42: calib PASS (2.09pp vs B-lambda 9.56pp) | composer_T2 PASS (3/3) (1959s)
+Traceback (most recent call last):
+  File "/home/arthur/erich/discovery-fusion/control_t2/s3_robustness/gate_s3_eval.py", line 206, in <module>
+    raise SystemExit(main())
+  File "/home/arthur/erich/discovery-fusion/control_t2/s3_robustness/gate_s3_eval.py", line 180, in main
+    json.dump(gate, open(GATE_JSON, "w"), indent=2)
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

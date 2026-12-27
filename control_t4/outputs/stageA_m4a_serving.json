@@ -1,0 +1,212 @@
+{
+  "dataset": "m4a",
+  "stop": false,
+  "arm_e_branch": "E-MEASURED",
+  "arm_e_branch_info": {
+    "reload_unconditioned_HR@5": 34.16,
+    "reference_unconditioned_HR@5": 34.16,
+    "diff_pp": 0.0,
+    "tol_pp": 0.05,
+    "reproduces": true
+  },
+  "bar_sc2": {
+    "anchor_pp": 2.0384037808368074,
+    "rederived_pp": 2.0384037808368074,
+    "ok": true
+  },
+  "cells": [
+    {
+      "median_ms": 1.3700345007237047,
+      "p95_ms": 1.4597890982258832,
+      "p99_ms": 1.4982542189682135,
+      "ci95_median_ms": [
+        1.3603000043076463,
+        1.376555271781399
+      ],
+      "rps": 729.9086260030399,
+      "n_timed": 200,
+      "p99_over_median": 1.0935886783703463,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "A",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.8893470764160156,
+      "peak_vram_mib": 132.25244140625
+    },
+    {
+      "median_ms": 0.11663250188576058,
+      "p95_ms": 0.12772770060109903,
+      "p99_ms": 0.13711031322600317,
+      "ci95_median_ms": [
+        0.11607749911490828,
+        0.11838401560453349
+      ],
+      "rps": 8573.939372229894,
+      "n_timed": 200,
+      "p99_over_median": 1.1755755129072019,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "A",
+      "dataset": "m4a",
+      "cache": "WARM",
+      "peak_rss_gib": 0.8894882202148438,
+      "peak_vram_mib": 131.45556640625
+    },
+    {
+      "median_ms": 1.5965950005920604,
+      "p95_ms": 1.7397555464413017,
+      "p99_ms": 1.7786257153056795,
+      "ci95_median_ms": [
+        1.5860960011195857,
+        1.6047889948822558
+      ],
+      "rps": 626.3329145019076,
+      "n_timed": 200,
+      "p99_over_median": 1.1140118280754463,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "B",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.8894882202148438,
+      "peak_vram_mib": 132.25244140625
+    },
+    {
+      "median_ms": 0.23190399952000007,
+      "p95_ms": 0.2651862527272897,
+      "p99_ms": 0.3015838145074664,
+      "ci95_median_ms": [
+        0.23107299784896895,
+        0.23398399935103953
+      ],
+      "rps": 4312.129165817846,
+      "n_timed": 200,
+      "p99_over_median": 1.300468362476245,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "B",
+      "dataset": "m4a",
+      "cache": "WARM",
+      "peak_rss_gib": 0.8894882202148438,
+      "peak_vram_mib": 131.45556640625
+    },
+    {
+      "median_ms": 1.4249604973883834,
+      "p95_ms": 1.517941302881809,
+      "p99_ms": 1.597377800644608,
+      "ci95_median_ms": [
+        1.4194120012689382,
+        1.4361719986482058
+      ],
+      "rps": 701.7738399294326,
+      "n_timed": 200,
+      "p99_over_median": 1.1209979529763983,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "D",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.8998908996582031,
+      "peak_vram_mib": 132.306640625
+    },
+    {
+      "median_ms": 0.17164299788419157,
+      "p95_ms": 0.18355769971094557,
+      "p99_ms": 0.20355447049951178,
+      "ci95_median_ms": [
+        0.17135099915321916,
+        0.1720235013635829
+      ],
+      "rps": 5826.045992710435,
+      "n_timed": 200,
+      "p99_over_median": 1.185917707151975,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "D",
+      "dataset": "m4a",
+      "cache": "WARM",
+      "peak_rss_gib": 0.8998947143554688,
+      "peak_vram_mib": 131.509765625
+    },
+    {
+      "median_ms": 3954.411936498218,
+      "p95_ms": 4174.1436845517455,
+      "p99_ms": 4174.686268109581,
+      "ci95_median_ms": [
+        3939.273593005055,
+        4164.664073992753
+      ],
+      "rps": 0.2528821013233988,
+      "n_timed": 18,
+      "p99_over_median": 1.0557034358454886,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "C",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.9170951843261719,
+      "peak_vram_mib": 1014.16455078125,
+      "composer_mean_iters": 16.88888888888889,
+      "composer_iters_per_request": [
+        20,
+        20,
+        2,
+        20,
+        20,
+        20,
+        20,
+        1,
+        1,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "arm": "C",
+      "dataset": "m4a",
+      "cache": "WARM",
+      "not_applicable": true,
+      "reason": "no cached-probe code path in the committed M4A composer mechanism"
+    },
+    {
+      "median_ms": 1.3958874988020398,
+      "p95_ms": 1.525533750464092,
+      "p99_ms": 1.5982832408917602,
+      "ci95_median_ms": [
+        1.3870914990548044,
+        1.4070915021875408
+      ],
+      "rps": 716.3901108493391,
+      "n_timed": 200,
+      "p99_over_median": 1.1449943081110892,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "E",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.9170951843261719,
+      "peak_vram_mib": 132.2529296875,
+      "measured": true
+    },
+    {
+      "median_ms": 1.3730315004067961,
+      "p95_ms": 1.4622452043113299,
+      "p99_ms": 1.5614478054339997,
+      "ci95_median_ms": [
+        1.3685524972970597,
+        1.380892499582842
+      ],
+      "rps": 728.315409882238,
+      "n_timed": 200,
+      "p99_over_median": 1.1372264984243845,
+      "anomaly_p99_gt_10x_median": false,
+      "arm": "E_unconditioned",
+      "dataset": "m4a",
+      "cache": "COLD",
+      "peak_rss_gib": 0.9170951843261719,
+      "peak_vram_mib": 132.2529296875,
+      "measured": true
+    }
+  ],
+  "elapsed_s": 115.70083689689636
+}

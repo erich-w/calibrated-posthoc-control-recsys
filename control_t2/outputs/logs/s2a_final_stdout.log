@@ -1,0 +1,33 @@
+[nvidia-smi CONTROL-T2 S2a calibrator pre-launch] compute processes: none (idle)
+[common_amz] loading cached S from /home/arthur/erich/discovery-fusion/control_t2/outputs/s2_itemknn_S.npz
+[S2a] VAL sample=20000 TEST sample=20000  device=cuda
+[S2a] lambda_full per type: {'category': 3.2087035179138184, 'brand_tier': 3.071537733078003, 'price': 3.141103506088257}  (40s)
+[S2a] VAL sweep done (781s)
+[S2a] TEST sweeps done (1557s)
+{
+  "gate": "S2a",
+  "backbone": "item_knn_cosine_cooccurrence",
+  "dataset": "amazon_beauty",
+  "criterion": "calibrator beats B-lambda overall mean calibration error by >=50% relative AND achieves <=5.0pp absolute",
+  "n_val_sample": 20000,
+  "n_test_sample": 20000,
+  "seed": 1997,
+  "lambda_full_per_type": {
+    "category": 3.2087035179138184,
+    "brand_tier": 3.071537733078003,
+    "price": 3.141103506088257
+  },
+  "calibrator_overall_mean_error_pp": 4.000244175917224,
+  "blambda_overall_mean_error_pp": 11.576657244862107,
+  "relative_improvement": 0.6544560237634579,
+  "pass_relative_condition": true,
+  "pass_absolute_condition": true,
+  "per_type_calibrator_mean_error_pp": {
+    "category": 3.566898500377483,
+    "brand_tier": 4.628082911173504,
+    "price": 4.576901420950891
+  },
+  "verdict": "PASS"
+}
+
+Gate S2a: PASS  (1557s)

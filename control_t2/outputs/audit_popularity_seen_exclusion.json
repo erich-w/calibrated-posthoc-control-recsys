@@ -1,0 +1,11 @@
+{
+  "audit": "popularity HR@10 with vs without seen-item exclusion (protocol-asymmetry check)",
+  "n_test": 729576,
+  "popularity_HR@10_pct_no_exclusion": 0.8839,
+  "historical_reference_pct": 0.8839,
+  "reproduces_historical": true,
+  "popularity_HR@10_pct_with_seen_exclusion": 0.8848,
+  "itemknn_HR@10_pct": 1.3966,
+  "backbone_selection_robust_to_protocol": true,
+  "elapsed_sec": 36.0
+}

@@ -1,0 +1,29 @@
+[nvidia-smi CONTROL-T2 S2b bidirectional pre-launch] compute processes: none (idle)
+[common_amz] loading cached S from /home/arthur/erich/discovery-fusion/control_t2/outputs/s2_itemknn_S.npz
+[S2b] VAL=20000 TEST=20000 device=cuda
+[S2b] lambda_full: {'category': 3.2087035179138184, 'brand_tier': 3.071537733078003, 'price': 3.141103506088257}  (40s)
+[S2b] VAL sweep done (785s)
+[S2b] TEST sweep done (816s)
+{
+  "gate": "S2b",
+  "backbone": "item_knn_cosine_cooccurrence",
+  "dataset": "amazon_beauty",
+  "criterion": "bidirectional calibrator overall mean error on the avoidance panel (19 values x [0.05, 0.1, 0.2], value-weighted) <= 5.0pp",
+  "n_val_sample": 20000,
+  "n_test_sample": 20000,
+  "seed": 1997,
+  "lambda_full_per_type": {
+    "category": 3.2087035179138184,
+    "brand_tier": 3.071537733078003,
+    "price": 3.141103506088257
+  },
+  "overall_mean_error_pp": 1.6277894227389706,
+  "per_type_mean_error_pp": {
+    "category": 1.4843636943083822,
+    "brand_tier": 0.6791663997703126,
+    "price": 2.5124998390674596
+  },
+  "verdict": "PASS"
+}
+
+Gate S2b: PASS  (816s)

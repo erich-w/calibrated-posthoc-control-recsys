@@ -1,0 +1,26 @@
+{
+  "label": "4x-epoch-budget audit (SCALE-KT2 T3): same reference config as probes/p2_amazon/train_sasrec_reference.py best_cfg, MAX_EPOCHS=160 (4x the original 40), PATIENCE=10 unchanged",
+  "best_cfg": {
+    "hidden": 128,
+    "lr": 0.001,
+    "seed": 1997
+  },
+  "original_max_epochs": 40,
+  "budget_mult": 4,
+  "max_epochs_this_run": 160,
+  "patience": 10,
+  "val_ndcg10_best": 0.0763,
+  "final_test_HR10_pct": 0.1569,
+  "final_test_NDCG10_pct": 0.0712,
+  "popularity_HR10_test_pct": 0.8839,
+  "fork_threshold_2x_popularity_pct": 1.7678,
+  "fork_crossed_at_epoch": null,
+  "fork_verdict": "OPEN_PROBLEM_HARDENED",
+  "n_train": 4435713,
+  "n_val": 729576,
+  "n_test": 729576,
+  "n_items": 207649,
+  "elapsed_sec": 9234.8,
+  "peak_rss_gib": 14.278762817382812,
+  "peak_vram_mib": 2465.75830078125
+}

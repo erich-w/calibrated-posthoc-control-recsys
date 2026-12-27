@@ -1,0 +1,13 @@
+{
+  "gate": "C2b",
+  "component": "C2_composer",
+  "criterion": "(a) mean worst-attribute satisfaction improvement over B-lambda at matched joint strength (s=1.0) across the 18-request composed panel >= 15.0pp; (b) HR@10 retention within CI of B-lambda at matched joint satisfaction (mean CI lower bound >= -2.0pp). Both required.",
+  "mean_worst_attr_improvement_pp": 2.377778786751959,
+  "n_requests_individually_ge_15pp": 0,
+  "n_requests_total": 18,
+  "mean_hr10_ci_lower_bound_pp": 2.869990740740741,
+  "n_requests_hr10_within_ci": 18,
+  "pass_a_satisfaction_improvement": false,
+  "pass_b_hr10_retention": true,
+  "verdict": "FAIL"
+}

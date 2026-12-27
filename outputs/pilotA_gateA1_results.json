@@ -1,0 +1,10 @@
+{
+  "gate": "A1",
+  "criterion": "unconditioned HR@5 within +-1.0pp of 34.37",
+  "overall_HR@5": 34.16,
+  "repeat_HR@5": 56.8832,
+  "novel_HR@5": 20.7879,
+  "reference_HR@5": 34.37,
+  "diff_pp": -0.21,
+  "verdict": "PASS"
+}

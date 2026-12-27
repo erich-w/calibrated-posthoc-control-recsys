@@ -1,0 +1,12 @@
+{
+  "gate": "B2 (final)",
+  "criterion": "sampled-softmax+logQ SASRec HR@10 >= 2.0x popularity (1.7678)",
+  "logq_sasrec_HR@10": 0.1545,
+  "logq_sasrec_HR@5": 0.1439,
+  "popularity_HR@10": 0.8839,
+  "reference_ce_sasrec_HR@10": 0.1571,
+  "gbce_sasrec_HR@10_stageB1": 0.1527,
+  "threshold_2x_popularity": 1.7678,
+  "gap_closed": false,
+  "final_verdict": "GENUINE_OPEN_PROBLEM_CONFIRMED"
+}

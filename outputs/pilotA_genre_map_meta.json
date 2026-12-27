@@ -1,0 +1,94 @@
+{
+  "source": "/home/arthur/erich/discovery-fusion/data/m4a_onion_content_raw/id_genres_tf-idf.tsv.bz2",
+  "rule": "primary genre = argmax over 685 id_genres_tf-idf columns per item; all-zero row -> NULL bucket (no genre tag)",
+  "n_items_catalog": 56495,
+  "n_raw_rows": 109269,
+  "n_matched_to_catalog": 56495,
+  "n_labeled": 56481,
+  "n_null": 14,
+  "null_frac": 0.0002478095406673157,
+  "n_distinct_genres_used": 656,
+  "top20_genres_by_count": [
+    [
+      "pop",
+      4219
+    ],
+    [
+      "indie rock",
+      1783
+    ],
+    [
+      "singer-songwriter",
+      1772
+    ],
+    [
+      "soul",
+      1541
+    ],
+    [
+      "electronic",
+      1352
+    ],
+    [
+      "indie pop",
+      1240
+    ],
+    [
+      "rock",
+      1210
+    ],
+    [
+      "alternative rock",
+      1138
+    ],
+    [
+      "rap",
+      1056
+    ],
+    [
+      "hip hop",
+      981
+    ],
+    [
+      "hard rock",
+      976
+    ],
+    [
+      "country",
+      791
+    ],
+    [
+      "folk",
+      791
+    ],
+    [
+      "pop rock",
+      776
+    ],
+    [
+      "pop punk",
+      763
+    ],
+    [
+      "soundtrack",
+      729
+    ],
+    [
+      "progressive rock",
+      715
+    ],
+    [
+      "classic rock",
+      692
+    ],
+    [
+      "mpb",
+      689
+    ],
+    [
+      "punk",
+      626
+    ]
+  ],
+  "null_genre_token": "__NULL__"
+}

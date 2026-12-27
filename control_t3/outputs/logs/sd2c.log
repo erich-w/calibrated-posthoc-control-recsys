@@ -1,0 +1,75 @@
+[nvidia-smi SD2c composition pre-launch] compute processes: none (idle)
+[SD2c] backbone=sasrec lambda_full={'genres': 12.195, 'price': 10.503, 'pop_tier': 13.396}
+[SD2c] cached bases ctrl(3000, 11962) test(20000, 11962) (7s)
+[SD2c] warm-start calibrators built (10s)
+[SD2c] B-lambda frontiers cached (90s)
+[SD2c] K=0.5 convergence_frac=0.361 (106s)
+[SD2c] K=0.25 convergence_frac=1.000 (106s)
+[SD2c] K=0.1 convergence_frac=0.993 (106s)
+[SD2c] selected K=0.25 (conv 1.000; best 1.000) (106s)
+  [SD2c K=0.25] c2:RPG+P90 feas=[True, True, True, True, True, True, True, True] (106s)
+  [SD2c K=0.25] c2:Casual+P10 feas=[True, True, True, True, True, True, True, True] (107s)
+  [SD2c K=0.25] c2:Indie+P10 feas=[True, True, True, True, True, True, True, True] (107s)
+  [SD2c K=0.25] c2:Action+P50 feas=[True, True, True, True, True, True, True, True] (107s)
+  [SD2c K=0.25] c2:Strategy+P90 feas=[True, True, True, True, True, True, True, True] (107s)
+  [SD2c K=0.25] c2:Action+HEAD feas=[True, True, True, True, True, True, True, True] (108s)
+  [SD2c K=0.25] c2:Indie+TAIL feas=[True, True, True, True, True, True, True, True] (108s)
+  [SD2c K=0.25] c2:Casual+HEAD feas=[True, True, True, True, True, True, True, True] (108s)
+  [SD2c K=0.25] c2:Strategy+TAIL feas=[True, True, True, True, True, True, True, True] (109s)
+  [SD2c K=0.25] c2:P90+HEAD feas=[True, True, True, True, True, True, True, True] (109s)
+  [SD2c K=0.25] c2:P10+TAIL feas=[True, True, True, True, True, True, True, True] (109s)
+  [SD2c K=0.25] c2:P90+TAIL feas=[True, True, True, True, True, True, True, True] (109s)
+  [SD2c K=0.25] c3:Action+P50+HEAD feas=[True, True, True, True, True, True, True, True] (110s)
+  [SD2c K=0.25] c3:RPG+P90+HEAD feas=[True, True, True, True, True, True, True, True] (110s)
+  [SD2c K=0.25] c3:Indie+P10+TAIL feas=[True, True, True, True, True, True, True, True] (111s)
+  [SD2c K=0.25] c3:Casual+P10+HEAD feas=[True, True, True, True, True, True, True, True] (111s)
+  [SD2c K=0.25] c3:Strategy+P90+HEAD feas=[True, True, True, True, True, True, True, True] (111s)
+  [SD2c K=0.25] c3:Indie+P90+HEAD feas=[True, True, True, True, True, True, True, True] (112s)
+[SD2c] sensitivity K=0.125: n_dom=0 (127s)
+[SD2c] sensitivity K=0.375: n_dom=0 (141s)
+
+{
+  "matched": {
+    "50": {
+      "mean_diff_pp": -0.4769444465637207,
+      "ci95_pp": [
+        -0.5819444090593606,
+        -0.3688888857141137
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    },
+    "65": {
+      "mean_diff_pp": -0.44277780689299107,
+      "ci95_pp": [
+        -0.5249999929219484,
+        -0.3602777828928083
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    },
+    "80": {
+      "mean_diff_pp": -0.3922222647815943,
+      "ci95_pp": [
+        -0.44805556535720825,
+        -0.33722221851348877
+      ],
+      "p_value": 0.0,
+      "holm_p": 0.0,
+      "dominates": false,
+      "dir_only": false
+    }
+  },
+  "verdict": "FAIL",
+  "K": 0.25,
+  "infeas_prec_recall": [
+    null,
+    0.0
+  ]
+}
+
+Gate SD2c: FAIL (141s)

@@ -1,0 +1,30 @@
+/home/arthur/erich/discovery-fusion/control_t2/s2_amazon/backbone_itemknn.py:58: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  targets = np.array([int(ex["target"]) for ex in data], dtype=np.int64)
+[preflight] n_items(+pad)=207650  building training co-occurrence from val histories
+[preflight] n_users=729576  training interactions (X nnz)=4823382 (~58 MB COO); C=X^T X projected nnz ~ sum(seqlen^2)=61M
+[watchdog] X built, rss=1.7 GiB, t=7s
+[watchdog] S (cosine) built, nnz=51M, rss=2.5 GiB, t=15s
+[watchdog] 4000/729576  HR@10=1.3000%  rss=2.5  t=23s
+[watchdog] 84000/729576  HR@10=1.4393%  rss=2.5  t=57s
+[watchdog] 164000/729576  HR@10=1.4110%  rss=2.5  t=91s
+[watchdog] 244000/729576  HR@10=1.3951%  rss=2.5  t=126s
+[watchdog] 324000/729576  HR@10=1.3997%  rss=2.5  t=161s
+[watchdog] 404000/729576  HR@10=1.4047%  rss=2.5  t=196s
+[watchdog] 484000/729576  HR@10=1.4008%  rss=2.5  t=230s
+[watchdog] 564000/729576  HR@10=1.4000%  rss=2.5  t=265s
+[watchdog] 644000/729576  HR@10=1.3974%  rss=2.5  t=300s
+[watchdog] 724000/729576  HR@10=1.3968%  rss=2.5  t=335s
+
+{
+  "backbone": "item_knn_cosine_cooccurrence",
+  "protocol": "full-catalog rank, leave-last-out, worst-case ties, seen-items excluded",
+  "n_test": 729576,
+  "hits_at_10": 10189,
+  "HR@10_pct": 1.3966,
+  "reachable_targets_pct": 43.1503,
+  "popularity_HR@10_pct": 0.8839,
+  "sasrec_4xbudget_HR@10_pct": 0.1569,
+  "beats_popularity": true,
+  "elapsed_sec": 337.0,
+  "peak_rss_gib": 2.465
+}

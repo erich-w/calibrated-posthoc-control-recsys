@@ -1,0 +1,13 @@
+{
+  "subsample_frac": 0.01,
+  "rss_after_full_data_load_bytes": 7475499008,
+  "measured_peak_rss_bytes": 7943462912,
+  "measured_peak_vram_bytes": 1100324864,
+  "total_ram_bytes": 100900179968,
+  "total_vram_bytes": 51038257152,
+  "projected_rss_bytes": 54271889408.0,
+  "projected_rss_frac_of_ram": 0.5378770327784556,
+  "projected_vram_bytes": 1100324864,
+  "projected_vram_frac_of_gpu": 0.021558825191131795,
+  "launch_ok": true
+}

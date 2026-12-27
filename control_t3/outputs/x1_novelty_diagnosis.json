@@ -1,0 +1,84 @@
+{
+  "catalog_tier_items": {
+    "HEAD": 565,
+    "TORSO": 5085,
+    "TAIL": 50845
+  },
+  "lambda_full_novelty": 44.534873962402344,
+  "per_value": {
+    "HEAD": {
+      "pool_items": 565,
+      "lambda_grid_mult": [
+        0,
+        0.05,
+        0.1,
+        0.3,
+        0.65,
+        1.3
+      ],
+      "satisfaction_pct_over_grid": [
+        7.880000114440918,
+        59.06999969482422,
+        85.69000244140625,
+        99.37000274658203,
+        99.98999786376953,
+        100.0
+      ],
+      "base_rate_at_lambda0_pct": 7.880000114440918,
+      "max_reachable_pct": 100.0,
+      "targets_below_floor": []
+    },
+    "TORSO": {
+      "pool_items": 5085,
+      "lambda_grid_mult": [
+        0,
+        0.05,
+        0.1,
+        0.3,
+        0.65,
+        1.3
+      ],
+      "satisfaction_pct_over_grid": [
+        24.850000381469727,
+        78.08000183105469,
+        92.41999816894531,
+        99.62999725341797,
+        99.98999786376953,
+        100.0
+      ],
+      "base_rate_at_lambda0_pct": 24.850000381469727,
+      "max_reachable_pct": 100.0,
+      "targets_below_floor": [
+        20
+      ]
+    },
+    "TAIL": {
+      "pool_items": 50845,
+      "lambda_grid_mult": [
+        0,
+        0.05,
+        0.1,
+        0.3,
+        0.65,
+        1.3
+      ],
+      "satisfaction_pct_over_grid": [
+        67.2699966430664,
+        95.29000091552734,
+        98.66000366210938,
+        99.93000030517578,
+        100.0,
+        100.0
+      ],
+      "base_rate_at_lambda0_pct": 67.2699966430664,
+      "max_reachable_pct": 100.0,
+      "targets_below_floor": [
+        20,
+        40,
+        60
+      ]
+    }
+  },
+  "diagnosis": "STRUCTURAL: TAIL base-rate floor at lambda=0 exceeds low targets; a positive-only boost cannot suppress an over-represented tier, so those targets are unreachable by the calibrator regardless of grid density.",
+  "cause": "STRUCTURAL"
+}

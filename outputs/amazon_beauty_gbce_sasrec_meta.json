@@ -1,0 +1,18 @@
+{
+  "label": "Stage B1 gBCE-SASRec, same fixed budget/architecture as P2-AMZ reference",
+  "best_cfg": {
+    "hidden": 128,
+    "lr": 0.001,
+    "seed": 1997,
+    "negs_per_pos": 256,
+    "gbce_t": 0.75
+  },
+  "val_ndcg10_best": 0.0586,
+  "n_train": 4435713,
+  "n_val": 729576,
+  "n_test": 729576,
+  "n_items": 207649,
+  "elapsed_sec": 11545.3,
+  "peak_rss_gib": 14.350326538085938,
+  "peak_vram_mib": 2120.22900390625
+}

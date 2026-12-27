@@ -1,0 +1,40 @@
+{
+  "gate": "T2_frontier",
+  "component": "C2'_final_disposition",
+  "criterion": "C2' survives ('retention-preserving composition') iff its curve strictly dominates B-lambda's on a contiguous region covering >=2 of the 3 matched points {50,65,80}% with pooled CIs excluding zero (lower bound > 0). Otherwise FAIL, final.",
+  "matched_points_pp": {
+    "50": {
+      "mean_diff_pp": 11.231851851851852,
+      "ci95_pp": [
+        11.082222222222223,
+        11.37925925925926
+      ],
+      "p_value": 0.0,
+      "n_pooled": 270000,
+      "dominates": true
+    },
+    "65": {
+      "mean_diff_pp": 6.52925925925926,
+      "ci95_pp": [
+        6.397407407407407,
+        6.663703703703703
+      ],
+      "p_value": 0.0,
+      "n_pooled": 270000,
+      "dominates": true
+    },
+    "80": {
+      "mean_diff_pp": 3.0577777777777775,
+      "ci95_pp": [
+        2.947037037037037,
+        3.1655555555555557
+      ],
+      "p_value": 0.0,
+      "n_pooled": 270000,
+      "dominates": true
+    }
+  },
+  "n_matched_points_dominant": 3,
+  "contiguous_ok": true,
+  "verdict": "PASS"
+}

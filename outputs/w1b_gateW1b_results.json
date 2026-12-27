@@ -1,0 +1,75 @@
+{
+  "gate": "W1b",
+  "phase_pivotal_gate": true,
+  "criterion": "PASS-A: strict dominance on a contiguous satisfaction region. PASS-B: dominance lost but conditioned model matches re-ranker within CI at mid-satisfaction AND beats it on >=1 of {reachability-adjusted accuracy at high constraint, coverage under steering, oracle-conditioned accuracy vs filter-then-rank}. FAIL: re-ranker dominates everywhere, no compensating dimension.",
+  "lambda_full": 27.493513107299805,
+  "lambda_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.6,
+    1.0,
+    2.0,
+    3.0,
+    5.0,
+    10.0,
+    20.0,
+    27.493513107299805,
+    30.0
+  ],
+  "alpha_grid": [
+    0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.65,
+    0.8,
+    1.0
+  ],
+  "overlap_satisfaction_range": [
+    0.02845066666666667,
+    0.8887273333333333
+  ],
+  "dominance_region_satisfaction": null,
+  "pass_a_strict_dominance": false,
+  "mean_recall_ceiling_lambda_full": 1.0,
+  "lambda_full_offgenre_invariant_holds": true,
+  "high_constraint_comparison": {
+    "alpha1_satisfaction": 0.8887273333333333,
+    "alpha1_HR10": 0.16960666666666666,
+    "lambda_full_satisfaction": 1.0,
+    "lambda_full_HR10": 0.014860000000000003
+  },
+  "pass_b_check": {
+    "mid_grid_satisfaction": 0.45858899999999997,
+    "matches_within_2pp_at_mid_satisfaction": false,
+    "dim1_reachability_adjusted_accuracy": {
+      "alpha1_offgenre_HR10": 0.1596105627465681,
+      "lambda_full_offgenre_HR10": 0.0,
+      "alpha_beats_lambda": true
+    },
+    "dim2_coverage_under_steering": {
+      "alpha1_coverage_pct": 19.05602265687229,
+      "lambda_full_coverage_pct": 2.501283299407027,
+      "alpha_beats_lambda": true
+    },
+    "dim3_oracle_vs_filter_then_rank": {
+      "oracle_HR5": 55.3,
+      "lambda_full_HR10_pct": 1.4860000000000004,
+      "oracle_beats_filter": true
+    },
+    "any_compensating_dimension": true,
+    "pass_b": false
+  },
+  "w1a_backbone_consistency_spotcheck": {
+    "w1a_HR5": 34.3733,
+    "alpha0_HR10_pct_control_model_NULL_pass": 39.53333333333333
+  },
+  "verdict": "FAIL"
+}

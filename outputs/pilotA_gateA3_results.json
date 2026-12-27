@@ -1,0 +1,74 @@
+{
+  "gate": "A3",
+  "criterion": "(i) monotonicity: Spearman>=0.9 for >=8/10 panel genres; (ii) dynamic range: mean best-w satisfaction >= 3x mean w=0 satisfaction",
+  "n_panel_genres_evaluated": 10,
+  "monotonic_count": 10,
+  "monotonicity_pass": true,
+  "mean_w0_satisfaction": 0.8887273333333333,
+  "mean_best_satisfaction": 0.9999713333333334,
+  "dynamic_range_ratio": 1.1251722500564478,
+  "dynamic_range_pass": false,
+  "per_genre": {
+    "pop": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.8332266666666667,
+      "best_satisfaction": 0.99986,
+      "monotonic_pass": true
+    },
+    "indie rock": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.8788466666666667,
+      "best_satisfaction": 0.9999866666666667,
+      "monotonic_pass": true
+    },
+    "electronic": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.9054666666666666,
+      "best_satisfaction": 0.9999933333333333,
+      "monotonic_pass": true
+    },
+    "alternative rock": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.9179,
+      "best_satisfaction": 1.0,
+      "monotonic_pass": true
+    },
+    "singer-songwriter": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.8767066666666666,
+      "best_satisfaction": 0.9999866666666667,
+      "monotonic_pass": true
+    },
+    "hard rock": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.9010666666666667,
+      "best_satisfaction": 1.0,
+      "monotonic_pass": true
+    },
+    "soul": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.87162,
+      "best_satisfaction": 0.9999733333333334,
+      "monotonic_pass": true
+    },
+    "indie pop": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.8719333333333333,
+      "best_satisfaction": 0.99994,
+      "monotonic_pass": true
+    },
+    "punk": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.9090333333333334,
+      "best_satisfaction": 0.9999866666666667,
+      "monotonic_pass": true
+    },
+    "synthpop": {
+      "spearman_rho": 0.9999999999999999,
+      "w0_satisfaction": 0.9214733333333334,
+      "best_satisfaction": 0.9999866666666667,
+      "monotonic_pass": true
+    }
+  },
+  "verdict": "FAIL"
+}

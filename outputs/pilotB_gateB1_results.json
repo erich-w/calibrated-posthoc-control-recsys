@@ -1,0 +1,11 @@
+{
+  "gate": "B1",
+  "criterion": "gBCE-SASRec HR@10 >= 2.0x popularity (1.7678)",
+  "gbce_sasrec_HR@10": 0.1527,
+  "gbce_sasrec_HR@5": 0.1438,
+  "popularity_HR@10": 0.8839,
+  "reference_ce_sasrec_HR@10": 0.1571,
+  "threshold_2x_popularity": 1.7678,
+  "gap_closed": false,
+  "action": "PROCEED_TO_B2"
+}

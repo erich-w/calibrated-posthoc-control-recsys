@@ -1,0 +1,12 @@
+{
+  "gate": "C1b",
+  "component": "C1b_bidirectional_calibrator",
+  "criterion": "overall mean calibration error on the pre-declared avoidance panel (19 values x 3 targets [0.05, 0.1, 0.2], value-weighted) <= 5.0pp",
+  "overall_mean_error_pp": 0.972666546963809,
+  "per_type_mean_error_pp": {
+    "genre": 1.0859555229544644,
+    "novelty_tier": 1.5485924482345585,
+    "va": 0.495888636344009
+  },
+  "verdict": "PASS"
+}

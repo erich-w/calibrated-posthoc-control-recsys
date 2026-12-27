@@ -1,0 +1,16 @@
+{
+  "gate": "C2a",
+  "component": "C1_calibrator",
+  "criterion": "calibrator beats B-lambda overall mean calibration error by >=50% relative AND achieves <=5.0pp absolute (both required)",
+  "calibrator_overall_mean_error_pp": 2.0384037808368074,
+  "blambda_overall_mean_error_pp": 9.469078947368418,
+  "relative_improvement": 0.7847305115770202,
+  "pass_relative_condition": true,
+  "pass_absolute_condition": true,
+  "per_type_calibrator_mean_error_pp": {
+    "genre": 1.3812835440039626,
+    "novelty_tier": 5.648944601416587,
+    "va": 1.3283337652683247
+  },
+  "verdict": "PASS"
+}

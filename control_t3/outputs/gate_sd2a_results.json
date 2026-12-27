@@ -1,0 +1,25 @@
+{
+  "gate": "SD2a",
+  "backbone": "sasrec",
+  "dataset": "steam_wckang",
+  "criterion": "calibrator overall mean cal error <=5pp AND >=50% relative vs B-lambda (both fine-grid)",
+  "n_val": 20000,
+  "n_test": 20000,
+  "seed": 1997,
+  "lambda_full_per_type": {
+    "genres": 12.1949,
+    "price": 10.5028,
+    "pop_tier": 13.3963
+  },
+  "calibrator_overall_pp": 6.623312836246831,
+  "blambda_overall_pp": 21.33346498062435,
+  "relative_improvement": 0.6895341266755162,
+  "pass_absolute": false,
+  "pass_relative": true,
+  "per_type_pp": {
+    "genres": 4.63440625,
+    "price": 0.9296666666666668,
+    "pop_tier": 17.620500000000003
+  },
+  "verdict": "FAIL"
+}

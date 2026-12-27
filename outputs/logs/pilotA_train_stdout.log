@@ -1,0 +1,48 @@
+Running as unit: pilotA-train.scope; invocation ID: d0174cc4964f431c8db504132bdcd740
+[nvidia-smi pilotA pre-launch] compute processes: none (idle)
+n_items=56495 n_genre_tokens=686 device=cuda
+loaded: train=2955000 val=15000 test=15000 (19s)
+  epoch 0 val NDCG@10 (unconditioned)=9.8757 (103s) peak_rss=8.65GiB peak_vram=1049MiB
+  epoch 1 val NDCG@10 (unconditioned)=13.0061 (104s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 2 val NDCG@10 (unconditioned)=15.5748 (105s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 3 val NDCG@10 (unconditioned)=18.1597 (104s) peak_rss=8.78GiB peak_vram=1049MiB
+  epoch 4 val NDCG@10 (unconditioned)=19.8926 (106s) peak_rss=8.72GiB peak_vram=1049MiB
+  epoch 5 val NDCG@10 (unconditioned)=21.2517 (106s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 6 val NDCG@10 (unconditioned)=22.5698 (134s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 7 val NDCG@10 (unconditioned)=23.4029 (215s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 8 val NDCG@10 (unconditioned)=24.3084 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 9 val NDCG@10 (unconditioned)=25.0066 (219s) peak_rss=8.72GiB peak_vram=1049MiB
+  epoch 10 val NDCG@10 (unconditioned)=25.7574 (214s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 11 val NDCG@10 (unconditioned)=26.3283 (219s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 12 val NDCG@10 (unconditioned)=26.7681 (210s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 13 val NDCG@10 (unconditioned)=27.1709 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 14 val NDCG@10 (unconditioned)=27.5121 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 15 val NDCG@10 (unconditioned)=27.8175 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 16 val NDCG@10 (unconditioned)=28.0645 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 17 val NDCG@10 (unconditioned)=28.2756 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 18 val NDCG@10 (unconditioned)=28.6811 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 19 val NDCG@10 (unconditioned)=28.8466 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 20 val NDCG@10 (unconditioned)=29.0071 (211s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 21 val NDCG@10 (unconditioned)=29.2544 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 22 val NDCG@10 (unconditioned)=29.3929 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 23 val NDCG@10 (unconditioned)=29.5639 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 24 val NDCG@10 (unconditioned)=29.5415 (219s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 25 val NDCG@10 (unconditioned)=29.8254 (214s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 26 val NDCG@10 (unconditioned)=30.0575 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 27 val NDCG@10 (unconditioned)=29.9879 (214s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 28 val NDCG@10 (unconditioned)=30.1716 (219s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 29 val NDCG@10 (unconditioned)=30.2515 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 30 val NDCG@10 (unconditioned)=30.3163 (219s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 31 val NDCG@10 (unconditioned)=30.4086 (214s) peak_rss=8.76GiB peak_vram=1049MiB
+  epoch 32 val NDCG@10 (unconditioned)=30.4130 (218s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 33 val NDCG@10 (unconditioned)=30.6341 (210s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 34 val NDCG@10 (unconditioned)=30.5633 (210s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 35 val NDCG@10 (unconditioned)=30.6097 (219s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 36 val NDCG@10 (unconditioned)=30.6526 (214s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 37 val NDCG@10 (unconditioned)=30.7100 (219s) peak_rss=8.79GiB peak_vram=1049MiB
+  epoch 38 val NDCG@10 (unconditioned)=30.8677 (214s) peak_rss=8.73GiB peak_vram=1049MiB
+  epoch 39 val NDCG@10 (unconditioned)=30.8012 (219s) peak_rss=8.76GiB peak_vram=1049MiB
+Saved /home/arthur/erich/discovery-fusion/outputs/pilotA_control_sasrec_state.pt
+Saved /home/arthur/erich/discovery-fusion/outputs/pilotA_unconditioned_predictions.pkl
+Saved /home/arthur/erich/discovery-fusion/outputs/pilotA_oracle_predictions.pkl
+Saved /home/arthur/erich/discovery-fusion/outputs/pilotA_train_meta.json

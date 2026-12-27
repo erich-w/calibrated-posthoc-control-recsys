@@ -1,0 +1,10 @@
+{
+  "seed": 13,
+  "hidden": 128,
+  "lr": 0.001,
+  "config": "W1a-identical",
+  "val_ndcg10_best": 31.636,
+  "n_items": 56495,
+  "elapsed_sec": 4078.7,
+  "peak_vram_mib": 950.24462890625
+}

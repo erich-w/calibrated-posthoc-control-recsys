@@ -1,0 +1,45 @@
+[nvidia-smi CONTROL-T2 S5 BERT4Rec pre-launch] compute processes: none (idle)
+[S5] train=2955000 val=15000 n_items=56495 device=cuda
+/home/arthur/miniconda3/envs/discovery-fusion/lib/python3.10/site-packages/torch/nn/modules/transformer.py:505: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+  [BERT4Rec] epoch 0 val NDCG@10=4.8932 (288s) rss=3.5GiB vram=13180MiB
+  [BERT4Rec] epoch 1 val NDCG@10=9.1956 (287s) rss=3.5GiB vram=13180MiB
+  [BERT4Rec] epoch 2 val NDCG@10=13.3820 (287s) rss=3.5GiB vram=13180MiB
+  [BERT4Rec] epoch 3 val NDCG@10=16.9837 (287s) rss=3.5GiB vram=13180MiB
+  [BERT4Rec] epoch 4 val NDCG@10=19.1582 (287s) rss=3.5GiB vram=13180MiB
+  [BERT4Rec] epoch 5 val NDCG@10=20.2382 (287s) rss=3.5GiB vram=13184MiB
+  [BERT4Rec] epoch 6 val NDCG@10=21.2039 (287s) rss=3.5GiB vram=13185MiB
+  [BERT4Rec] epoch 7 val NDCG@10=21.6465 (287s) rss=3.5GiB vram=13185MiB
+  [BERT4Rec] epoch 8 val NDCG@10=22.1015 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 9 val NDCG@10=22.4444 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 10 val NDCG@10=22.6017 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 11 val NDCG@10=22.7245 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 12 val NDCG@10=22.9856 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 13 val NDCG@10=23.2525 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 14 val NDCG@10=23.6747 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 15 val NDCG@10=24.3516 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 16 val NDCG@10=24.7667 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 17 val NDCG@10=25.2598 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 18 val NDCG@10=25.6076 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 19 val NDCG@10=25.8108 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 20 val NDCG@10=26.0474 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 21 val NDCG@10=26.2194 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 22 val NDCG@10=26.3272 (288s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 23 val NDCG@10=26.5196 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 24 val NDCG@10=26.6324 (288s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 25 val NDCG@10=26.7931 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 26 val NDCG@10=26.8813 (287s) rss=3.5GiB vram=13199MiB
+  [BERT4Rec] epoch 27 val NDCG@10=27.0065 (287s) rss=3.5GiB vram=13200MiB
+  [BERT4Rec] epoch 28 val NDCG@10=26.9643 (288s) rss=3.5GiB vram=13225MiB
+  [BERT4Rec] epoch 29 val NDCG@10=27.0356 (287s) rss=3.5GiB vram=13225MiB
+  [BERT4Rec] epoch 30 val NDCG@10=27.0867 (288s) rss=3.5GiB vram=13225MiB
+  [BERT4Rec] epoch 31 val NDCG@10=27.0865 (287s) rss=3.5GiB vram=13225MiB
+  [BERT4Rec] epoch 32 val NDCG@10=27.1662 (287s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 33 val NDCG@10=27.3572 (287s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 34 val NDCG@10=27.2902 (288s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 35 val NDCG@10=27.3721 (288s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 36 val NDCG@10=27.4520 (287s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 37 val NDCG@10=27.3886 (288s) rss=3.5GiB vram=13230MiB
+  [BERT4Rec] epoch 38 val NDCG@10=27.5583 (288s) rss=3.5GiB vram=13238MiB
+  [BERT4Rec] epoch 39 val NDCG@10=27.4777 (287s) rss=3.5GiB vram=13238MiB
+[S5] BERT4Rec DONE val NDCG@10=27.5583 -> /home/arthur/erich/discovery-fusion/control_t2/outputs/bert4rec_best_state.pt

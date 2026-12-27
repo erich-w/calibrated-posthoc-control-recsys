@@ -1,0 +1,17 @@
+{
+  "gate": "S4",
+  "component": "personalized_boost_diversity",
+  "dataset": "m4a_onion",
+  "backbone": "frozen_W1a_SASRec",
+  "criterion": "(a) mean coverage gap at matched 60% satisfaction within +-5.0pp of unsteered (62.00%); (b) HR@10 retention vs B-lambda at matched 60%, mean per-request CI lower bound >= -2.0pp.",
+  "unsteered_coverage_pct": 62.00194707496239,
+  "mean_coverage_gap_pp": 15.82590440654743,
+  "pass_a_coverage": false,
+  "mean_hr10_ci_lower_pp": -0.3305263157894737,
+  "pass_b_retention": true,
+  "concentration_personalized_mean_pct": 25.050193390075638,
+  "concentration_personalized_max_pct": 44.31006669291902,
+  "concentration_blambda_mean_pct": 26.641210127215658,
+  "phase1_concentration_baseline_pct": 64.0,
+  "verdict": "FAIL"
+}

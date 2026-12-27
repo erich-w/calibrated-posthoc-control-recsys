@@ -1,0 +1,29 @@
+{
+  "gate": "W1a",
+  "criterion": "unconditioned (no conditioning pathway) HR@5 within +-0.5pp of 34.37",
+  "overall_HR@5": 34.3733,
+  "repeat_HR@5": 56.5593,
+  "novel_HR@5": 21.3174,
+  "reference_HR@5": 34.37,
+  "diff_pp": 0.0033,
+  "verdict": "PASS",
+  "n_test": 15000,
+  "repeat_fraction_pct": 37.0467,
+  "train_meta": {
+    "seed": 1997,
+    "hidden": 128,
+    "lr": 0.001,
+    "blocks": 2,
+    "heads": 2,
+    "dropout": 0.2,
+    "max_len": 50,
+    "n_items": 56495,
+    "val_ndcg10_best": 31.4166,
+    "n_train": 2955000,
+    "n_val": 15000,
+    "n_test": 15000,
+    "elapsed_sec": 4124.0,
+    "peak_rss_gib": 9.05227279663086,
+    "peak_vram_mib": 1060.58837890625
+  }
+}

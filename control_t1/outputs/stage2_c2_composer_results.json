@@ -1,0 +1,485 @@
+{
+  "per_request": [
+    {
+      "id": "c2:punk+EXT_HIGH_A",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct": 80.31465911865234,
+      "composer_worst_attr_satisfaction_pct": 89.49000549316406,
+      "worst_attr_improvement_pp": 9.175342559814453,
+      "worst_attr_improvement_ci95_pp": [
+        9.04798378846546,
+        9.301350510063271
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 80.21666407585144,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 88.16265869140625,
+      "blambda_HR10_pct_at_s1": 0.5400000214576721,
+      "composer_HR10_pct_at_matched_s": 0.48666664958000183,
+      "HR10_diff_pp": -0.05333333333333334,
+      "HR10_diff_ci95_pp": [
+        -0.11333333333333334,
+        0.0
+      ],
+      "HR10_diff_p": 0.0706,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:punk+LVLA",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct": 96.66533660888672,
+      "composer_worst_attr_satisfaction_pct": 99.30933380126953,
+      "worst_attr_improvement_pp": 2.6440024375915527,
+      "worst_attr_improvement_ci95_pp": [
+        2.561999445269505,
+        2.7273327503502367
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 96.59333229064941,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 99.0806655883789,
+      "blambda_HR10_pct_at_s1": 0.3733333349227905,
+      "composer_HR10_pct_at_matched_s": 0.3333333432674408,
+      "HR10_diff_pp": -0.04,
+      "HR10_diff_ci95_pp": [
+        -0.08666666666666667,
+        0.0
+      ],
+      "HR10_diff_p": 0.064,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:soul+HVLA",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:HVLA",
+      "blambda_worst_attr_satisfaction_pct": 99.96399688720703,
+      "composer_worst_attr_satisfaction_pct": 99.98933410644531,
+      "worst_attr_improvement_pp": 0.025337934494018555,
+      "worst_attr_improvement_ci95_pp": [
+        0.017333327134450276,
+        0.03333332141240438
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 99.96199607849121,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 99.98799896240234,
+      "blambda_HR10_pct_at_s1": 0.226666659116745,
+      "composer_HR10_pct_at_matched_s": 0.13333332538604736,
+      "HR10_diff_pp": -0.09333333333333334,
+      "HR10_diff_ci95_pp": [
+        -0.14666666666666667,
+        -0.04666666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:soul+LVHA",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:LVHA",
+      "blambda_worst_attr_satisfaction_pct": 94.29933166503906,
+      "composer_worst_attr_satisfaction_pct": 98.51266479492188,
+      "worst_attr_improvement_pp": 4.213327407836914,
+      "worst_attr_improvement_ci95_pp": [
+        4.1193324887553855,
+        4.306665803313256
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 94.2306637763977,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 98.26667022705078,
+      "blambda_HR10_pct_at_s1": 0.8733333349227905,
+      "composer_HR10_pct_at_matched_s": 0.7133333683013916,
+      "HR10_diff_pp": -0.16,
+      "HR10_diff_ci95_pp": [
+        -0.22666666666666668,
+        -0.1
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:electronic+HVHA",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct": 99.73999786376953,
+      "composer_worst_attr_satisfaction_pct": 99.93267059326172,
+      "worst_attr_improvement_pp": 0.1926720142364502,
+      "worst_attr_improvement_ci95_pp": [
+        0.1693332874774933,
+        0.21666661143302915
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 99.73933696746826,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 99.93133544921875,
+      "blambda_HR10_pct_at_s1": 0.6333333253860474,
+      "composer_HR10_pct_at_matched_s": 0.35999998450279236,
+      "HR10_diff_pp": -0.2733333333333333,
+      "HR10_diff_ci95_pp": [
+        -0.36,
+        -0.19333333333333333
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:singer-songwriter+EXT_HIGH_A",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct": 99.41333770751953,
+      "composer_worst_attr_satisfaction_pct": 99.85200500488281,
+      "worst_attr_improvement_pp": 0.43866634368896484,
+      "worst_attr_improvement_ci95_pp": [
+        0.40133325814207405,
+        0.47666657845179244
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 99.40666556358337,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 99.83267211914062,
+      "blambda_HR10_pct_at_s1": 0.6399999856948853,
+      "composer_HR10_pct_at_matched_s": 0.48666664958000183,
+      "HR10_diff_pp": -0.15333333333333335,
+      "HR10_diff_ci95_pp": [
+        -0.22666666666666668,
+        -0.08666666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:pop+HEAD",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "genre:pop",
+      "blambda_worst_attr_satisfaction_pct": 100.0,
+      "composer_worst_attr_satisfaction_pct": 100.0,
+      "worst_attr_improvement_pp": 0.0,
+      "worst_attr_improvement_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "worst_attr_improvement_p": 1.0,
+      "blambda_joint_satisfaction_pct_at_s1": 100.0,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 100.0,
+      "blambda_HR10_pct_at_s1": 0.9333332777023315,
+      "composer_HR10_pct_at_matched_s": 0.9333332777023315,
+      "HR10_diff_pp": 0.0,
+      "HR10_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "HR10_diff_p": 1.0,
+      "holm_significant_improvement": false,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "id": "c2:pop+TAIL",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "genre:pop",
+      "blambda_worst_attr_satisfaction_pct": 100.0,
+      "composer_worst_attr_satisfaction_pct": 100.0,
+      "worst_attr_improvement_pp": 0.0,
+      "worst_attr_improvement_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "worst_attr_improvement_p": 1.0,
+      "blambda_joint_satisfaction_pct_at_s1": 100.0,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 100.0,
+      "blambda_HR10_pct_at_s1": 1.600000023841858,
+      "composer_HR10_pct_at_matched_s": 1.600000023841858,
+      "HR10_diff_pp": 0.0,
+      "HR10_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "HR10_diff_p": 1.0,
+      "holm_significant_improvement": false,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "id": "c2:punk+TAIL",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "genre:punk",
+      "blambda_worst_attr_satisfaction_pct": 100.0,
+      "composer_worst_attr_satisfaction_pct": 100.0,
+      "worst_attr_improvement_pp": 0.0,
+      "worst_attr_improvement_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "worst_attr_improvement_p": 1.0,
+      "blambda_joint_satisfaction_pct_at_s1": 100.0,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 100.0,
+      "blambda_HR10_pct_at_s1": 0.36666664481163025,
+      "composer_HR10_pct_at_matched_s": 0.36666664481163025,
+      "HR10_diff_pp": 0.0,
+      "HR10_diff_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "HR10_diff_p": 1.0,
+      "holm_significant_improvement": false,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "id": "c2:HVHA+HEAD",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct": 90.0546646118164,
+      "composer_worst_attr_satisfaction_pct": 93.80066680908203,
+      "worst_attr_improvement_pp": 3.7460029125213623,
+      "worst_attr_improvement_ci95_pp": [
+        3.6613330188790956,
+        3.832666350613038
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 90.04732966423035,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 93.7373275756836,
+      "blambda_HR10_pct_at_s1": 3.133333444595337,
+      "composer_HR10_pct_at_matched_s": 2.7133333683013916,
+      "HR10_diff_pp": -0.42,
+      "HR10_diff_ci95_pp": [
+        -0.5266666666666667,
+        -0.32
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c2:LVLA+TAIL",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct": 99.99666595458984,
+      "composer_worst_attr_satisfaction_pct": 100.0,
+      "worst_attr_improvement_pp": 0.003331899642944336,
+      "worst_attr_improvement_ci95_pp": [
+        0.0006666664282480876,
+        0.006666664282480876
+      ],
+      "worst_attr_improvement_p": 0.0148,
+      "blambda_joint_satisfaction_pct_at_s1": 99.99666810035706,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 100.0,
+      "blambda_HR10_pct_at_s1": 0.3733333349227905,
+      "composer_HR10_pct_at_matched_s": 0.2666666507720947,
+      "HR10_diff_pp": -0.10666666666666667,
+      "HR10_diff_ci95_pp": [
+        -0.16,
+        -0.06
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": false,
+      "holm_adjusted_p": 0.0592
+    },
+    {
+      "id": "c2:EXT_HIGH_A+HEAD",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct": 61.721336364746094,
+      "composer_worst_attr_satisfaction_pct": 71.64266967773438,
+      "worst_attr_improvement_pp": 9.921330451965332,
+      "worst_attr_improvement_ci95_pp": [
+        9.793333468310534,
+        10.051333464557926
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 61.68000102043152,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 71.08599853515625,
+      "blambda_HR10_pct_at_s1": 4.806666851043701,
+      "composer_HR10_pct_at_matched_s": 4.606666564941406,
+      "HR10_diff_pp": -0.2,
+      "HR10_diff_ci95_pp": [
+        -0.2866666666666667,
+        -0.12
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:punk+EXT_HIGH_A+TAIL",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct": 77.68133544921875,
+      "composer_worst_attr_satisfaction_pct": 86.94999694824219,
+      "worst_attr_improvement_pp": 9.268665313720703,
+      "worst_attr_improvement_ci95_pp": [
+        9.146667351742584,
+        9.39200071080029
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 77.56799459457397,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 84.82133483886719,
+      "blambda_HR10_pct_at_s1": 0.31333333253860474,
+      "composer_HR10_pct_at_matched_s": 0.3333333432674408,
+      "HR10_diff_pp": 0.02,
+      "HR10_diff_ci95_pp": [
+        -0.013333333333333334,
+        0.05333333333333334
+      ],
+      "HR10_diff_p": 0.3328,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:pop+HVHA+HEAD",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:HVHA",
+      "blambda_worst_attr_satisfaction_pct": 36.747337341308594,
+      "composer_worst_attr_satisfaction_pct": 38.258670806884766,
+      "worst_attr_improvement_pp": 1.5113353729248047,
+      "worst_attr_improvement_ci95_pp": [
+        1.4513332736467321,
+        1.5713332664097346
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 36.73800230026245,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 37.96733474731445,
+      "blambda_HR10_pct_at_s1": 0.9266667366027832,
+      "composer_HR10_pct_at_matched_s": 0.9266667366027832,
+      "HR10_diff_pp": 0.0,
+      "HR10_diff_ci95_pp": [
+        -0.02,
+        0.02
+      ],
+      "HR10_diff_p": 1.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:soul+HVLA+TORSO",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:HVLA",
+      "blambda_worst_attr_satisfaction_pct": 19.957334518432617,
+      "composer_worst_attr_satisfaction_pct": 20.14400291442871,
+      "worst_attr_improvement_pp": 0.18666833639144897,
+      "worst_attr_improvement_ci95_pp": [
+        0.1646666788049042,
+        0.20866668139894803
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 19.94933784008026,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 19.994003295898438,
+      "blambda_HR10_pct_at_s1": 0.4933333396911621,
+      "composer_HR10_pct_at_matched_s": 0.5199999809265137,
+      "HR10_diff_pp": 0.02666666666666667,
+      "HR10_diff_ci95_pp": [
+        0.006666666666666667,
+        0.05333333333333334
+      ],
+      "HR10_diff_p": 0.0366,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:indie_rock+LVLA+TAIL",
+      "hypothesis": "compatible",
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct": 99.94866180419922,
+      "composer_worst_attr_satisfaction_pct": 99.98133087158203,
+      "worst_attr_improvement_pp": 0.0326693058013916,
+      "worst_attr_improvement_ci95_pp": [
+        0.023333327770233156,
+        0.041999988953272505
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 99.94733333587646,
+      "composer_matched_s": 1.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 99.97866821289062,
+      "blambda_HR10_pct_at_s1": 0.2666666507720947,
+      "composer_HR10_pct_at_matched_s": 0.1733333319425583,
+      "HR10_diff_pp": -0.09333333333333334,
+      "HR10_diff_ci95_pp": [
+        -0.14666666666666667,
+        -0.04666666666666667
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:electronic+LVLA+HEAD",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:LVLA",
+      "blambda_worst_attr_satisfaction_pct": 10.009334564208984,
+      "composer_worst_attr_satisfaction_pct": 10.112668991088867,
+      "worst_attr_improvement_pp": 0.10333433747291565,
+      "worst_attr_improvement_ci95_pp": [
+        0.0866666680574417,
+        0.12000000248352687
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 10.000001639127731,
+      "composer_matched_s": 0.8,
+      "composer_joint_satisfaction_pct_at_matched_s": 10.000001907348633,
+      "blambda_HR10_pct_at_s1": 0.6266666650772095,
+      "composer_HR10_pct_at_matched_s": 16.240001678466797,
+      "HR10_diff_pp": 15.613333333333335,
+      "HR10_diff_ci95_pp": [
+        15.033333333333335,
+        16.193333333333335
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "id": "c3:singer-songwriter+EXT_HIGH_A+HEAD",
+      "hypothesis": "tension",
+      "worst_attribute_by_blambda": "va:EXT_HIGH_A",
+      "blambda_worst_attr_satisfaction_pct": 20.013336181640625,
+      "composer_worst_attr_satisfaction_pct": 21.35066795349121,
+      "worst_attr_improvement_pp": 1.3373315334320068,
+      "worst_attr_improvement_ci95_pp": [
+        1.2813334447120626,
+        1.393333454437554
+      ],
+      "worst_attr_improvement_p": 0.0,
+      "blambda_joint_satisfaction_pct_at_s1": 0.0,
+      "composer_matched_s": 0.0,
+      "composer_joint_satisfaction_pct_at_matched_s": 0.0,
+      "blambda_HR10_pct_at_s1": 0.18666666746139526,
+      "composer_HR10_pct_at_matched_s": 39.89999771118164,
+      "HR10_diff_pp": 39.71333333333333,
+      "HR10_diff_ci95_pp": [
+        38.933166666666665,
+        40.49333333333333
+      ],
+      "HR10_diff_p": 0.0,
+      "holm_significant_improvement": true,
+      "holm_adjusted_p": 0.0
+    }
+  ],
+  "gate_C2b": {
+    "gate": "C2b",
+    "component": "C2_composer",
+    "criterion": "(a) mean worst-attribute satisfaction improvement over B-lambda at matched joint strength (s=1.0) across the 18-request composed panel >= 15.0pp; (b) HR@10 retention within CI of B-lambda at matched joint satisfaction (mean CI lower bound >= -2.0pp). Both required.",
+    "mean_worst_attr_improvement_pp": 2.377778786751959,
+    "n_requests_individually_ge_15pp": 0,
+    "n_requests_total": 18,
+    "mean_hr10_ci_lower_bound_pp": 2.869990740740741,
+    "n_requests_hr10_within_ci": 18,
+    "pass_a_satisfaction_improvement": false,
+    "pass_b_hr10_retention": true,
+    "verdict": "FAIL"
+  }
+}

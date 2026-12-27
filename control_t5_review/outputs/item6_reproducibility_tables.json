@@ -1,0 +1,1035 @@
+{
+  "models_meta": {
+    "m4a_plain_sasrec_seed1997": {
+      "seed": 1997,
+      "hidden": 128,
+      "lr": 0.001,
+      "blocks": 2,
+      "heads": 2,
+      "dropout": 0.2,
+      "max_len": 50,
+      "n_items": 56495,
+      "val_ndcg10_best": 31.4166,
+      "n_train": 2955000,
+      "n_val": 15000,
+      "n_test": 15000,
+      "elapsed_sec": 4124.0,
+      "peak_rss_gib": 9.05227279663086,
+      "peak_vram_mib": 1060.58837890625
+    },
+    "m4a_plain_sasrec_seed13": {
+      "seed": 13,
+      "hidden": 128,
+      "lr": 0.001,
+      "config": "W1a-identical",
+      "val_ndcg10_best": 31.636,
+      "n_items": 56495,
+      "elapsed_sec": 4078.7,
+      "peak_vram_mib": 950.24462890625
+    },
+    "m4a_plain_sasrec_seed42": {
+      "seed": 42,
+      "hidden": 128,
+      "lr": 0.001,
+      "config": "W1a-identical",
+      "val_ndcg10_best": 31.463,
+      "n_items": 56495,
+      "elapsed_sec": 4082.9,
+      "peak_vram_mib": 1037.11669921875
+    },
+    "m4a_control_sasrec_seed1997": {
+      "seed": 1997,
+      "hidden": 128,
+      "lr": 0.001,
+      "blocks": 2,
+      "heads": 2,
+      "dropout": 0.2,
+      "cond_dropout_p": 0.5,
+      "max_len": 50,
+      "n_genre_tokens": 686,
+      "n_items": 56495,
+      "val_ndcg10_unconditioned_best": 30.8677,
+      "n_train": 2955000,
+      "n_val": 15000,
+      "n_test": 15000,
+      "elapsed_sec": 7907.1,
+      "peak_rss_gib": 8.758415222167969,
+      "peak_vram_mib": 1049.3515625
+    },
+    "m4a_bert4rec_seed1997": {
+      "seed": 1997,
+      "hidden": 128,
+      "lr": 0.0005,
+      "mask_prob": 0.3,
+      "config": "EACA-tuned BERT4Rec, W1a-matched budget",
+      "val_ndcg10_best": 27.5583,
+      "n_items": 56495,
+      "elapsed_sec": 11516.8,
+      "eaca_reference_val_ndcg10": 27.6832
+    },
+    "amazon_sasrec_ref": {
+      "label": "reference config, not a tuned baseline (per MODEGATE-P0X handoff \u00a73/\u00a76)",
+      "best_cfg": {
+        "hidden": 128,
+        "lr": 0.001,
+        "seed": 1997
+      },
+      "lr_grid_tried": [
+        0.001,
+        0.0003
+      ],
+      "val_ndcg10_best": 0.0622,
+      "n_train": 4435713,
+      "n_val": 729576,
+      "n_test": 729576,
+      "n_items": 207649,
+      "elapsed_sec": 19272.3
+    },
+    "amazon_sasrec_gbce": {
+      "label": "Stage B1 gBCE-SASRec, same fixed budget/architecture as P2-AMZ reference",
+      "best_cfg": {
+        "hidden": 128,
+        "lr": 0.001,
+        "seed": 1997,
+        "negs_per_pos": 256,
+        "gbce_t": 0.75
+      },
+      "val_ndcg10_best": 0.0586,
+      "n_train": 4435713,
+      "n_val": 729576,
+      "n_test": 729576,
+      "n_items": 207649,
+      "elapsed_sec": 11545.3,
+      "peak_rss_gib": 14.350326538085938,
+      "peak_vram_mib": 2120.22900390625
+    },
+    "amazon_sasrec_logq": {
+      "label": "Stage B2 sampled-softmax+logQ SASRec, same fixed budget/architecture as reference",
+      "best_cfg": {
+        "hidden": 128,
+        "lr": 0.001,
+        "seed": 1997,
+        "negs_per_pos": 256,
+        "laplace_alpha": 1.0
+      },
+      "val_ndcg10_best": 0.0609,
+      "n_train": 4435713,
+      "n_val": 729576,
+      "n_test": 729576,
+      "n_items": 207649,
+      "elapsed_sec": 7791.2,
+      "peak_rss_gib": 14.315910339355469,
+      "peak_vram_mib": 2124.25927734375
+    },
+    "amazon_sasrec_4xbudget": {
+      "label": "4x-epoch-budget audit (SCALE-KT2 T3): same reference config as probes/p2_amazon/train_sasrec_reference.py best_cfg, MAX_EPOCHS=160 (4x the original 40), PATIENCE=10 unchanged",
+      "best_cfg": {
+        "hidden": 128,
+        "lr": 0.001,
+        "seed": 1997
+      },
+      "original_max_epochs": 40,
+      "budget_mult": 4,
+      "max_epochs_this_run": 160,
+      "patience": 10,
+      "val_ndcg10_best": 0.0763,
+      "final_test_HR10_pct": 0.1569,
+      "final_test_NDCG10_pct": 0.0712,
+      "popularity_HR10_test_pct": 0.8839,
+      "fork_threshold_2x_popularity_pct": 1.7678,
+      "fork_crossed_at_epoch": null,
+      "fork_verdict": "OPEN_PROBLEM_HARDENED",
+      "n_train": 4435713,
+      "n_val": 729576,
+      "n_test": 729576,
+      "n_items": 207649,
+      "elapsed_sec": 9234.8,
+      "peak_rss_gib": 14.278762817382812,
+      "peak_vram_mib": 2465.75830078125
+    },
+    "steam_sasrec_seed1997": {
+      "seed": 1997,
+      "hidden": 128,
+      "lr": 0.001,
+      "n_items": 11961,
+      "max_len": 50,
+      "val_ndcg10_best": 0.1669,
+      "n_train": 2585259,
+      "n_val": 281210,
+      "elapsed_sec": 3162.6
+    }
+  },
+  "script_specs": {
+    "m4a_plain_sasrec": {
+      "optimizer": "Adam",
+      "batch_size": 512,
+      "max_epochs": 40,
+      "patience": 10,
+      "loss": "Full-catalog CrossEntropy (tied output)"
+    },
+    "m4a_control_sasrec": {
+      "optimizer": "Adam",
+      "batch_size": 512,
+      "max_epochs": 40,
+      "patience": 10,
+      "loss": "Full-catalog CrossEntropy (tied output), cond_dropout_p=0.5, additive genre_emb on final state"
+    },
+    "m4a_bert4rec": {
+      "optimizer": "Adam",
+      "batch_size": 1024,
+      "max_epochs": 40,
+      "patience": 10,
+      "mask_prob": 0.3,
+      "loss": "Masked LM CrossEntropy"
+    },
+    "steam_sasrec": {
+      "optimizer": "Adam",
+      "batch_size": 512,
+      "max_epochs": 40,
+      "patience": 10,
+      "blocks": 2,
+      "heads": 2,
+      "dropout": 0.2
+    },
+    "amazon_item_knn": {
+      "similarity": "Cosine co-occurrence over val histories (binary user-item matrix)",
+      "seen_item_masking": true
+    }
+  },
+  "composed_requests": {
+    "m4a": [
+      {
+        "id": "c2:punk+EXT_HIGH_A",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ]
+        ]
+      },
+      {
+        "id": "c2:punk+LVLA",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "LVLA"
+          ]
+        ]
+      },
+      {
+        "id": "c2:soul+HVLA",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "HVLA"
+          ]
+        ]
+      },
+      {
+        "id": "c2:soul+LVHA",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "LVHA"
+          ]
+        ]
+      },
+      {
+        "id": "c2:electronic+HVHA",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "electronic"
+          ],
+          [
+            "va",
+            "HVHA"
+          ]
+        ]
+      },
+      {
+        "id": "c2:singer-songwriter+EXT_HIGH_A",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "singer-songwriter"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ]
+        ]
+      },
+      {
+        "id": "c2:pop+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:pop+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:punk+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:HVHA+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "va",
+            "HVHA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:LVLA+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:EXT_HIGH_A+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:punk+EXT_HIGH_A+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "punk"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:pop+HVHA+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "pop"
+          ],
+          [
+            "va",
+            "HVHA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:soul+HVLA+TORSO",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "soul"
+          ],
+          [
+            "va",
+            "HVLA"
+          ],
+          [
+            "novelty_tier",
+            "TORSO"
+          ]
+        ]
+      },
+      {
+        "id": "c3:indie_rock+LVLA+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genre",
+            "indie rock"
+          ],
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:electronic+LVLA+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "electronic"
+          ],
+          [
+            "va",
+            "LVLA"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:singer-songwriter+EXT_HIGH_A+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genre",
+            "singer-songwriter"
+          ],
+          [
+            "va",
+            "EXT_HIGH_A"
+          ],
+          [
+            "novelty_tier",
+            "HEAD"
+          ]
+        ]
+      }
+    ],
+    "amazon": [
+      {
+        "id": "c2:Fragrance+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Fragrance+P10",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Tools+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Tools & Accessories"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ]
+      },
+      {
+        "id": "c2:SkinCare+P50",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Skin Care"
+          ],
+          [
+            "price",
+            "P50"
+          ]
+        ]
+      },
+      {
+        "id": "c2:SalonEquip+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Makeup+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Makeup+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:HairCare+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Hair Care"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:SalonEquip+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P90+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Makeup+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Makeup"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Fragrance+P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Tools+P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Tools & Accessories"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:HairCare+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "category",
+            "Hair Care"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:SalonEquip+P10+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Salon & Spa Equipment"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Fragrance+P10+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "category",
+            "Fragrance"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "brand_tier",
+            "TAIL"
+          ]
+        ]
+      }
+    ],
+    "steam": [
+      {
+        "id": "c2:RPG+P90",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "RPG"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Casual+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Indie+P10",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P10"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Action+P50",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "price",
+            "P50"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Strategy+P90",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "price",
+            "P90"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Action+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Indie+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Casual+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:Strategy+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c2:P90+TAIL",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Action+P50+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Action"
+          ],
+          [
+            "price",
+            "P50"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:RPG+P90+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "RPG"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Indie+P10+TAIL",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "TAIL"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Casual+P10+HEAD",
+        "hypothesis": "compatible",
+        "attrs": [
+          [
+            "genres",
+            "Casual"
+          ],
+          [
+            "price",
+            "P10"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Strategy+P90+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Strategy"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      },
+      {
+        "id": "c3:Indie+P90+HEAD",
+        "hypothesis": "tension",
+        "attrs": [
+          [
+            "genres",
+            "Indie"
+          ],
+          [
+            "price",
+            "P90"
+          ],
+          [
+            "pop_tier",
+            "HEAD"
+          ]
+        ]
+      }
+    ]
+  }
+}

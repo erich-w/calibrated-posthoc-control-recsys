@@ -1,0 +1,102 @@
+{
+  "sasrec_seed1997": {
+    "lambda_full": {
+      "genre": 27.493513107299805,
+      "novelty_tier": 26.281391143798828,
+      "va": 25.578298568725586
+    },
+    "calibrator_pp": 2.0352191478013983,
+    "frozen_calibrator_pp": 2.0384,
+    "global_11pt_pp": 9.457596469866601,
+    "frozen_global_11pt_pp": 9.4691,
+    "global_200pt_pp": 5.622061275337872,
+    "global_11pt_per_type": {
+      "genre": 9.483466446399685,
+      "novelty_tier": 14.08466691772143,
+      "va": 7.100944618384044
+    },
+    "global_200pt_per_type": {
+      "genre": 5.326399952173233,
+      "novelty_tier": 13.25522189339002,
+      "va": 2.2982498382528624
+    },
+    "relative_improvement_vs_11pt": 0.7848058801952559,
+    "relative_improvement_vs_200pt": 0.6379941362913931,
+    "clears_5pp_and_50pct_vs_200pt": true
+  },
+  "sasrec_seed13": {
+    "lambda_full": {
+      "genre": 26.18329620361328,
+      "novelty_tier": 25.94481086730957,
+      "va": 24.56776237487793
+    },
+    "calibrator_pp": 2.1043773740530005,
+    "frozen_calibrator_pp": 2.1,
+    "global_11pt_pp": 9.034604988992214,
+    "frozen_global_11pt_pp": 9.04,
+    "global_200pt_pp": 5.634578935017712,
+    "global_11pt_per_type": {
+      "genre": 8.596983175724743,
+      "novelty_tier": 13.658110747734705,
+      "va": 7.4522217984000845
+    },
+    "global_200pt_per_type": {
+      "genre": 5.299316648393869,
+      "novelty_tier": 12.991055473685265,
+      "va": 2.5151111433903375
+    },
+    "relative_improvement_vs_11pt": 0.7670758847102912,
+    "relative_improvement_vs_200pt": 0.6265244664557378,
+    "clears_5pp_and_50pct_vs_200pt": true
+  },
+  "sasrec_seed42": {
+    "lambda_full": {
+      "genre": 28.26786994934082,
+      "novelty_tier": 24.68209457397461,
+      "va": 25.188438415527344
+    },
+    "calibrator_pp": 2.085070461034774,
+    "frozen_calibrator_pp": 2.09,
+    "global_11pt_pp": 9.552973673531884,
+    "frozen_global_11pt_pp": 9.56,
+    "global_200pt_pp": 5.51023678560006,
+    "global_11pt_per_type": {
+      "genre": 9.646800123155117,
+      "novelty_tier": 14.230666508277258,
+      "va": 7.057749840120475
+    },
+    "global_200pt_per_type": {
+      "genre": 5.096233330667019,
+      "novelty_tier": 13.265222186843554,
+      "va": 2.322749843200048
+    },
+    "relative_improvement_vs_11pt": 0.7817359774776925,
+    "relative_improvement_vs_200pt": 0.6216005696009828,
+    "clears_5pp_and_50pct_vs_200pt": true
+  },
+  "bert4rec_seed1997": {
+    "lambda_full": {
+      "genre": 25.143848419189453,
+      "novelty_tier": 19.833306312561035,
+      "va": 22.483959197998047
+    },
+    "calibrator_pp": 1.5697718882247012,
+    "frozen_calibrator_pp": 1.5708,
+    "global_11pt_pp": 6.927728019654751,
+    "frozen_global_11pt_pp": 6.9253,
+    "global_200pt_pp": 5.613043790585117,
+    "global_11pt_per_type": {
+      "genre": 7.27726661786437,
+      "novelty_tier": 13.88866643110911,
+      "va": 2.8646944835782064
+    },
+    "global_200pt_per_type": {
+      "genre": 5.071916684508324,
+      "novelty_tier": 13.576666514078775,
+      "va": 2.5331109389662743
+    },
+    "relative_improvement_vs_11pt": 0.7734074022867121,
+    "relative_improvement_vs_200pt": 0.7203350006180755,
+    "clears_5pp_and_50pct_vs_200pt": true
+  }
+}

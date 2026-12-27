@@ -1,0 +1,24 @@
+{
+  "gate": "S5",
+  "fidelity": {
+    "0.5": {
+      "frozen_pp": 2.701111111111111,
+      "rederived_pp": 2.701111111111111,
+      "ok": true
+    },
+    "0.65": {
+      "frozen_pp": 1.7533333333333334,
+      "rederived_pp": 1.7533333333333334,
+      "ok": true
+    },
+    "0.8": {
+      "frozen_pp": -0.14777777777777779,
+      "rederived_pp": -0.14777777777777779,
+      "ok": true
+    }
+  },
+  "stop": false,
+  "n_users": 15000,
+  "n_requests": 18,
+  "elapsed_s": 552.7080812454224
+}

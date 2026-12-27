@@ -1,0 +1,490 @@
+{
+  "resampling_unit_verification": {
+    "one_example_per_user": true,
+    "alignment_method": "val/test tensors (or, for Amazon, the fixed-seed sampled seq/target arrays) are loaded/sampled exactly once per gate run, BEFORE the per-request loop, and the identical tensor/array is reused unchanged across every composed request (and, for S3, across all three seed backbones). Row i therefore refers to the same user for the whole gate by construction; verified in each rederive_*.py by using the same in-memory object across the request loop rather than re-sampling per request."
+  },
+  "gates": {
+    "T2": {
+      "50": {
+        "mean_diff_pp": 11.231851577758789,
+        "ci95_pooled_pp": [
+          11.082222312688828,
+          11.379259079694748
+        ],
+        "ci95_userlevel_pp": [
+          10.906648148148147,
+          11.56185185185185
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.2970367670059204,
+        "width_userlevel_pp": 0.6552037037037037,
+        "width_ratio_userlevel_over_pooled": 2.205800010241306,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "65": {
+        "mean_diff_pp": 6.5292589366436005,
+        "ci95_pooled_pp": [
+          6.397407501935959,
+          6.663703918457031
+        ],
+        "ci95_userlevel_pp": [
+          6.294814814814815,
+          6.761851851851852
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.2662964165210724,
+        "width_userlevel_pp": 0.46703703703703664,
+        "width_ratio_userlevel_over_pooled": 1.753823964807575,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": 3.0577776953577995,
+        "ci95_pooled_pp": [
+          2.9470371082425117,
+          3.1655553728342056
+        ],
+        "ci95_userlevel_pp": [
+          2.9018518518518515,
+          3.2118703703703697
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.21851826459169388,
+        "width_userlevel_pp": 0.31001851851851814,
+        "width_ratio_userlevel_over_pooled": 1.4187304621780448,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      }
+    },
+    "S2c": {
+      "50": {
+        "mean_diff_pp": -0.0008333333425980527,
+        "ci95_pooled_pp": [
+          -0.015277777856681496,
+          0.013333333481568843
+        ],
+        "ci95_userlevel_pp": [
+          -0.01777777777777778,
+          0.01583333333333333
+        ],
+        "p_value_userlevel": 0.9004,
+        "width_pooled_pp": 0.02861111133825034,
+        "width_userlevel_pp": 0.03361111111111111,
+        "width_ratio_userlevel_over_pooled": 1.1747572722271802,
+        "excludes_zero_userlevel_raw": false,
+        "n_requests": 18,
+        "n_users": 20000,
+        "holm_p_userlevel": 0.9004,
+        "excludes_zero_userlevel": false
+      },
+      "65": {
+        "mean_diff_pp": 0.033888890175148845,
+        "ci95_pooled_pp": [
+          0.02166666672565043,
+          0.04666666791308671
+        ],
+        "ci95_userlevel_pp": [
+          0.015833333333333335,
+          0.0525
+        ],
+        "p_value_userlevel": 0.0002,
+        "width_pooled_pp": 0.025000001187436283,
+        "width_userlevel_pp": 0.03666666666666666,
+        "width_ratio_userlevel_over_pooled": 1.4666665970037411,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 20000,
+        "holm_p_userlevel": 0.0004,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": 0.030555555713362992,
+        "ci95_pooled_pp": [
+          0.019999999494757503,
+          0.04138888907618821
+        ],
+        "ci95_userlevel_pp": [
+          0.015555555555555557,
+          0.04583333333333334
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.021388889581430703,
+        "width_userlevel_pp": 0.03027777777777778,
+        "width_ratio_userlevel_over_pooled": 1.4155843697498063,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 20000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      }
+    },
+    "S3_seed1997": {
+      "50": {
+        "mean_diff_pp": 1.8833333626389503,
+        "ci95_pooled_pp": [
+          1.7974074929952621,
+          1.971111074090004
+        ],
+        "ci95_userlevel_pp": [
+          1.7596296296296297,
+          2.008518518518519
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.17370358109474182,
+        "width_userlevel_pp": 0.2488888888888891,
+        "width_ratio_userlevel_over_pooled": 1.432836832265073,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "65": {
+        "mean_diff_pp": 2.2414814680814743,
+        "ci95_pooled_pp": [
+          2.1607315680012107,
+          2.3233333602547646
+        ],
+        "ci95_userlevel_pp": [
+          2.117777777777778,
+          2.3640740740740744
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.1626017922535538,
+        "width_userlevel_pp": 0.24629629629629654,
+        "width_ratio_userlevel_over_pooled": 1.5147206736333716,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": 1.1074073612689972,
+        "ci95_pooled_pp": [
+          1.032592635601759,
+          1.1800000444054604
+        ],
+        "ci95_userlevel_pp": [
+          1.005925925925926,
+          1.2062962962962962
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.1474074088037014,
+        "width_userlevel_pp": 0.20037037037037037,
+        "width_ratio_userlevel_over_pooled": 1.3592964695363337,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      }
+    },
+    "S3_seed13": {
+      "50": {
+        "mean_diff_pp": 3.1703703105449677,
+        "ci95_pooled_pp": [
+          3.082592599093914,
+          3.257036954164505
+        ],
+        "ci95_userlevel_pp": [
+          3.018138888888889,
+          3.3188888888888886
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.17444435507059097,
+        "width_userlevel_pp": 0.30074999999999963,
+        "width_ratio_userlevel_over_pooled": 1.7240454692747014,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "65": {
+        "mean_diff_pp": 2.697407454252243,
+        "ci95_pooled_pp": [
+          2.6140740141272545,
+          2.7811111882328987
+        ],
+        "ci95_userlevel_pp": [
+          2.5648148148148153,
+          2.8311203703703702
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.16703717410564423,
+        "width_userlevel_pp": 0.266305555555555,
+        "width_ratio_userlevel_over_pooled": 1.5942891573771931,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": 1.6881480813026428,
+        "ci95_pooled_pp": [
+          1.6192592680454254,
+          1.7570370808243752
+        ],
+        "ci95_userlevel_pp": [
+          1.5836944444444445,
+          1.7914814814814815
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.13777781277894974,
+        "width_userlevel_pp": 0.20778703703703688,
+        "width_ratio_userlevel_over_pooled": 1.508131337303269,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      }
+    },
+    "S3_seed42": {
+      "50": {
+        "mean_diff_pp": 2.414814755320549,
+        "ci95_pooled_pp": [
+          2.331472239457071,
+          2.496675909496844
+        ],
+        "ci95_userlevel_pp": [
+          2.288148148148148,
+          2.5392592592592593
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.16520367003977285,
+        "width_userlevel_pp": 0.25111111111111095,
+        "width_ratio_userlevel_over_pooled": 1.5200092773402425,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "65": {
+        "mean_diff_pp": 3.2903704792261124,
+        "ci95_pooled_pp": [
+          3.204074129462242,
+          3.3770371228456497
+        ],
+        "ci95_userlevel_pp": [
+          3.141842592592593,
+          3.437777777777777
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.1729629933834076,
+        "width_userlevel_pp": 0.29593518518518447,
+        "width_ratio_userlevel_over_pooled": 1.7109740031451934,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": 1.4566666446626186,
+        "ci95_pooled_pp": [
+          1.3837036676704884,
+          1.5285185538232327
+        ],
+        "ci95_userlevel_pp": [
+          1.3485185185185182,
+          1.5629722222222222
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.1448148861527443,
+        "width_userlevel_pp": 0.21445370370370387,
+        "width_ratio_userlevel_over_pooled": 1.4808816234368865,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      }
+    },
+    "S5": {
+      "50": {
+        "mean_diff_pp": 2.701111137866974,
+        "ci95_pooled_pp": [
+          2.617407403886318,
+          2.786296233534813
+        ],
+        "ci95_userlevel_pp": [
+          2.5700000000000003,
+          2.8329629629629633
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.16888882964849472,
+        "width_userlevel_pp": 0.2629629629629631,
+        "width_ratio_userlevel_over_pooled": 1.557018090007866,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "65": {
+        "mean_diff_pp": 1.7533333972096443,
+        "ci95_pooled_pp": [
+          1.6792593523859978,
+          1.8266666680574417
+        ],
+        "ci95_userlevel_pp": [
+          1.63962037037037,
+          1.864824074074074
+        ],
+        "p_value_userlevel": 0.0,
+        "width_pooled_pp": 0.14740731567144394,
+        "width_userlevel_pp": 0.22520370370370385,
+        "width_ratio_userlevel_over_pooled": 1.5277647698684116,
+        "excludes_zero_userlevel_raw": true,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0,
+        "excludes_zero_userlevel": true
+      },
+      "80": {
+        "mean_diff_pp": -0.1477777725085616,
+        "ci95_pooled_pp": [
+          -0.2088888781145215,
+          -0.08555555832572281
+        ],
+        "ci95_userlevel_pp": [
+          -0.23149074074074075,
+          -0.06481481481481481
+        ],
+        "p_value_userlevel": 0.0002,
+        "width_pooled_pp": 0.12333331978879869,
+        "width_userlevel_pp": 0.16667592592592592,
+        "width_ratio_userlevel_over_pooled": 1.3514265748408378,
+        "excludes_zero_userlevel_raw": false,
+        "n_requests": 18,
+        "n_users": 15000,
+        "holm_p_userlevel": 0.0002,
+        "excludes_zero_userlevel": false
+      }
+    }
+  },
+  "predictions": {
+    "B-P1": {
+      "holds": true,
+      "measured": {
+        "50": true,
+        "65": true,
+        "80": true
+      },
+      "threshold": "excludes_zero at all three matched points under user-level resampling",
+      "note": "T2 retains dominance at all three matched points under user-level resampling."
+    },
+    "B-P2": {
+      "holds": false,
+      "measured": {
+        "65": true,
+        "80": true
+      },
+      "threshold": "loses excludes_zero at >=1 of {65,80}% under user-level resampling",
+      "note": "S2c retains excludes_zero at both {65,80}% under user-level resampling -- more robust than the practical-significance caveat implies; margins remain negligible (<0.04pp) regardless."
+    },
+    "B-P3": {
+      "holds": true,
+      "measured": {
+        "50": true,
+        "65": true
+      },
+      "threshold": "excludes_zero at {50,65}% under user-level resampling",
+      "note": "S5 retains dominance at both points its bar was met on."
+    },
+    "B-P4": {
+      "holds": true,
+      "measured": {
+        "T2_50": {
+          "width_userlevel_pp": 0.6552037037037037,
+          "width_pooled_pp": 0.2970367670059204
+        },
+        "T2_65": {
+          "width_userlevel_pp": 0.46703703703703664,
+          "width_pooled_pp": 0.2662964165210724
+        },
+        "T2_80": {
+          "width_userlevel_pp": 0.31001851851851814,
+          "width_pooled_pp": 0.21851826459169388
+        },
+        "S2c_50": {
+          "width_userlevel_pp": 0.03361111111111111,
+          "width_pooled_pp": 0.02861111133825034
+        },
+        "S2c_65": {
+          "width_userlevel_pp": 0.03666666666666666,
+          "width_pooled_pp": 0.025000001187436283
+        },
+        "S2c_80": {
+          "width_userlevel_pp": 0.03027777777777778,
+          "width_pooled_pp": 0.021388889581430703
+        },
+        "S5_50": {
+          "width_userlevel_pp": 0.2629629629629631,
+          "width_pooled_pp": 0.16888882964849472
+        },
+        "S5_65": {
+          "width_userlevel_pp": 0.22520370370370385,
+          "width_pooled_pp": 0.14740731567144394
+        },
+        "S5_80": {
+          "width_userlevel_pp": 0.16667592592592592,
+          "width_pooled_pp": 0.12333331978879869
+        },
+        "S3_seed1997_50": {
+          "width_userlevel_pp": 0.2488888888888891,
+          "width_pooled_pp": 0.17370358109474182
+        },
+        "S3_seed1997_65": {
+          "width_userlevel_pp": 0.24629629629629654,
+          "width_pooled_pp": 0.1626017922535538
+        },
+        "S3_seed1997_80": {
+          "width_userlevel_pp": 0.20037037037037037,
+          "width_pooled_pp": 0.1474074088037014
+        },
+        "S3_seed13_50": {
+          "width_userlevel_pp": 0.30074999999999963,
+          "width_pooled_pp": 0.17444435507059097
+        },
+        "S3_seed13_65": {
+          "width_userlevel_pp": 0.266305555555555,
+          "width_pooled_pp": 0.16703717410564423
+        },
+        "S3_seed13_80": {
+          "width_userlevel_pp": 0.20778703703703688,
+          "width_pooled_pp": 0.13777781277894974
+        },
+        "S3_seed42_50": {
+          "width_userlevel_pp": 0.25111111111111095,
+          "width_pooled_pp": 0.16520367003977285
+        },
+        "S3_seed42_65": {
+          "width_userlevel_pp": 0.29593518518518447,
+          "width_pooled_pp": 0.1729629933834076
+        },
+        "S3_seed42_80": {
+          "width_userlevel_pp": 0.21445370370370387,
+          "width_pooled_pp": 0.1448148861527443
+        }
+      },
+      "threshold": "user-level width > pooled width at every gate/point",
+      "violations": [],
+      "note": "Every user-level interval is wider than its pooled counterpart -- the resampling is behaving as expected."
+    }
+  }
+}

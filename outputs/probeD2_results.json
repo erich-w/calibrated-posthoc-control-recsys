@@ -1,0 +1,12 @@
+{
+  "best_channel": "genres_tfidf",
+  "median_rank_cutoff_top2pct": 1130,
+  "best_median_rank": 4353.0,
+  "popularity_median_rank": 7886.0,
+  "pass_median_criterion": false,
+  "best_HR500": 19.4324,
+  "popularity_HR500": 10.5369,
+  "pass_hr500_criterion": false,
+  "PASS": false,
+  "note": "D2 verdict computed and reported per pre-registered criteria. Per explicit user instruction this session, NO FDSA-lite / Probe 3 run is triggered by this result -- the \"Consequence (binding)\" action from the handoff is deferred, not executed. See DECISION2.md."
+}

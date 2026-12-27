@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the thesis."
+title: "A Calibrated Post-Hoc Control Layer for Sequential Recommendation over Frozen Backbones"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Erich
+    affiliation: "Department of Information Management, National Yunlin University of Science and Technology"
+license: MIT
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "A Calibrated Post-Hoc Control Layer for Sequential Recommendation over Frozen Backbones"
+  authors:
+    - family-names: Wang
+      given-names: Erich
+  institution:
+    name: "National Yunlin University of Science and Technology"
+  year: 2026

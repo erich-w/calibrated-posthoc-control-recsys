@@ -1,0 +1,23 @@
+{
+  "subsample_frac": 0.01,
+  "n_train_dry": 44357,
+  "n_train_full": 4435713,
+  "n_val_dry": 7295,
+  "n_val_full": 729576,
+  "n_test_dry": 7295,
+  "n_test_full": 729576,
+  "rss_after_full_data_load_bytes": 12196110336,
+  "measured_peak_rss_bytes": 12728786944,
+  "measured_peak_vram_bytes": 2585534976,
+  "total_ram_bytes": 100900179968,
+  "total_vram_bytes": 51038257152,
+  "empirical_precedent_peak_rss_gib_gbce": 14.35,
+  "empirical_precedent_peak_rss_gib_logq": 14.32,
+  "projected_rss_bytes": 17376317711.199997,
+  "projected_rss_frac_of_ram": 0.17221295062814368,
+  "projected_vram_bytes": 2585534976,
+  "projected_vram_frac_of_gpu": 0.05065876305885344,
+  "launch_ok": true,
+  "method": "exact_formula_with_safety_margin",
+  "safety_margin": 1.15
+}

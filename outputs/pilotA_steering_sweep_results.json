@@ -1,0 +1,383 @@
+{
+  "panel_genres": [
+    "pop",
+    "indie rock",
+    "electronic",
+    "alternative rock",
+    "singer-songwriter",
+    "hard rock",
+    "soul",
+    "indie pop",
+    "punk",
+    "synthpop"
+  ],
+  "w_sweep": [
+    0,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "results": {
+    "pop": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.06400000303983688,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.8332266666666667,
+          "accuracy_retention_HR10": 0.21480000019073486,
+          "coverage_pct": 29.577838746791752
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9538,
+          "accuracy_retention_HR10": 0.12300000339746475,
+          "coverage_pct": 14.289760155765997
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9850733333333334,
+          "accuracy_retention_HR10": 0.07133333384990692,
+          "coverage_pct": 8.345871316045669
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9977533333333334,
+          "accuracy_retention_HR10": 0.03786666691303253,
+          "coverage_pct": 5.037613948137003
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.99986,
+          "accuracy_retention_HR10": 0.022733332589268684,
+          "coverage_pct": 3.2852464819895566
+        }
+      ]
+    },
+    "indie rock": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.04213333502411842,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.8788466666666667,
+          "accuracy_retention_HR10": 0.1860000044107437,
+          "coverage_pct": 21.462076289937162
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9746133333333333,
+          "accuracy_retention_HR10": 0.08733333647251129,
+          "coverage_pct": 8.036109390211523
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9933933333333334,
+          "accuracy_retention_HR10": 0.045133333653211594,
+          "coverage_pct": 4.29595539428268
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9993466666666667,
+          "accuracy_retention_HR10": 0.02226666733622551,
+          "coverage_pct": 2.697583856978494
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999866666666667,
+          "accuracy_retention_HR10": 0.016066666692495346,
+          "coverage_pct": 1.9647756438622888
+        }
+      ]
+    },
+    "electronic": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.03280000016093254,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.9054666666666666,
+          "accuracy_retention_HR10": 0.17419999837875366,
+          "coverage_pct": 17.79095495176564
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9805933333333333,
+          "accuracy_retention_HR10": 0.07713333517313004,
+          "coverage_pct": 6.1899283122400215
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9949666666666667,
+          "accuracy_retention_HR10": 0.04153333231806755,
+          "coverage_pct": 3.260465527922825
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9994,
+          "accuracy_retention_HR10": 0.02186666615307331,
+          "coverage_pct": 2.0621293919815913
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999933333333333,
+          "accuracy_retention_HR10": 0.015266667120158672,
+          "coverage_pct": 1.5452694928754758
+        }
+      ]
+    },
+    "alternative rock": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.02593333274126053,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.9179,
+          "accuracy_retention_HR10": 0.15433333814144135,
+          "coverage_pct": 15.801398353836623
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9847266666666666,
+          "accuracy_retention_HR10": 0.06266666948795319,
+          "coverage_pct": 5.2217010354898665
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9960333333333333,
+          "accuracy_retention_HR10": 0.03180000185966492,
+          "coverage_pct": 2.7701566510310647
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9996466666666667,
+          "accuracy_retention_HR10": 0.015599999576807022,
+          "coverage_pct": 1.7700681476236835
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 1.0,
+          "accuracy_retention_HR10": 0.011533332988619804,
+          "coverage_pct": 1.3824232232940967
+        }
+      ]
+    },
+    "singer-songwriter": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.025466667488217354,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.8767066666666666,
+          "accuracy_retention_HR10": 0.17919999361038208,
+          "coverage_pct": 20.92220550491194
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9725533333333334,
+          "accuracy_retention_HR10": 0.08606666326522827,
+          "coverage_pct": 7.993627754668554
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.99266,
+          "accuracy_retention_HR10": 0.04386666789650917,
+          "coverage_pct": 4.258783963182583
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.99898,
+          "accuracy_retention_HR10": 0.018933333456516266,
+          "coverage_pct": 2.591379768121073
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999866666666667,
+          "accuracy_retention_HR10": 0.01073333341628313,
+          "coverage_pct": 1.7328967165235862
+        }
+      ]
+    },
+    "hard rock": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.024933332577347755,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.9010666666666667,
+          "accuracy_retention_HR10": 0.1717333346605301,
+          "coverage_pct": 17.53960527480308
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9827933333333333,
+          "accuracy_retention_HR10": 0.06446667015552521,
+          "coverage_pct": 5.253562262147093
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9960933333333334,
+          "accuracy_retention_HR10": 0.028733333572745323,
+          "coverage_pct": 2.5188069740685015
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9996733333333333,
+          "accuracy_retention_HR10": 0.013399999588727951,
+          "coverage_pct": 1.5505796973183468
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 1.0,
+          "accuracy_retention_HR10": 0.008733333088457584,
+          "coverage_pct": 1.1505442959553942
+        }
+      ]
+    },
+    "soul": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.021199999377131462,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.87162,
+          "accuracy_retention_HR10": 0.1690666675567627,
+          "coverage_pct": 20.14337551995752
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9722266666666667,
+          "accuracy_retention_HR10": 0.07519999891519547,
+          "coverage_pct": 7.370563766705018
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9925066666666666,
+          "accuracy_retention_HR10": 0.03686666488647461,
+          "coverage_pct": 3.674661474466767
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9991666666666666,
+          "accuracy_retention_HR10": 0.015933332964777946,
+          "coverage_pct": 1.929374280909815
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999733333333334,
+          "accuracy_retention_HR10": 0.00860000029206276,
+          "coverage_pct": 1.258518452960439
+        }
+      ]
+    },
+    "indie pop": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.02006666734814644,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.8719333333333333,
+          "accuracy_retention_HR10": 0.17159999907016754,
+          "coverage_pct": 19.612355075670415
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.97166,
+          "accuracy_retention_HR10": 0.08086666464805603,
+          "coverage_pct": 7.232498451190371
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9922133333333333,
+          "accuracy_retention_HR10": 0.039799999445676804,
+          "coverage_pct": 3.5684573856093458
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9989733333333334,
+          "accuracy_retention_HR10": 0.016066666692495346,
+          "coverage_pct": 1.947074962386052
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.99994,
+          "accuracy_retention_HR10": 0.008666666224598885,
+          "coverage_pct": 1.3275511107177627
+        }
+      ]
+    },
+    "punk": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.011933333240449429,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.9090333333333334,
+          "accuracy_retention_HR10": 0.14133332669734955,
+          "coverage_pct": 14.82963094079122
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9851466666666666,
+          "accuracy_retention_HR10": 0.045666664838790894,
+          "coverage_pct": 3.99327374103903
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.99678,
+          "accuracy_retention_HR10": 0.018266666680574417,
+          "coverage_pct": 1.7417470572617046
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9996933333333333,
+          "accuracy_retention_HR10": 0.007266666740179062,
+          "coverage_pct": 1.0107089122931232
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999866666666667,
+          "accuracy_retention_HR10": 0.004666666500270367,
+          "coverage_pct": 0.7204177360828392
+        }
+      ]
+    },
+    "synthpop": {
+      "n_test_examples": 15000,
+      "frac_natural_target_genre": 0.009133333340287209,
+      "sweep": [
+        {
+          "w": 0,
+          "control_satisfaction": 0.9214733333333334,
+          "accuracy_retention_HR10": 0.13379999995231628,
+          "coverage_pct": 12.880785910257545
+        },
+        {
+          "w": 0.5,
+          "control_satisfaction": 0.9867533333333334,
+          "accuracy_retention_HR10": 0.044466666877269745,
+          "coverage_pct": 3.6374900433666695
+        },
+        {
+          "w": 1,
+          "control_satisfaction": 0.9971066666666667,
+          "accuracy_retention_HR10": 0.017533333972096443,
+          "coverage_pct": 1.5647402424993362
+        },
+        {
+          "w": 2,
+          "control_satisfaction": 0.9996666666666667,
+          "accuracy_retention_HR10": 0.007199999876320362,
+          "coverage_pct": 0.9098150278785734
+        },
+        {
+          "w": 4,
+          "control_satisfaction": 0.9999866666666667,
+          "accuracy_retention_HR10": 0.004333333112299442,
+          "coverage_pct": 0.6850163731303656
+        }
+      ]
+    }
+  }
+}

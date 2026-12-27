@@ -1,0 +1,43 @@
+{
+  "n_items": 207649,
+  "n_matched": 207649,
+  "category_panel_values": [
+    "Hair Care",
+    "Skin Care",
+    "Foot, Hand & Nail Care",
+    "Makeup",
+    "Tools & Accessories",
+    "Shave & Hair Removal",
+    "Personal Care",
+    "Fragrance",
+    "Salon & Spa",
+    "Salon & Spa Equipment",
+    "Men's Grooming"
+  ],
+  "category_min_items": 500,
+  "category_coverage_pct": 99.817,
+  "brand_tier_scheme": {
+    "head_min_items": 100,
+    "mid_min_items": 10
+  },
+  "brand_tier_coverage_pct": 93.511,
+  "brand_tier_counts": {
+    "0": 37754,
+    "1": 77098,
+    "2": 79322
+  },
+  "price_coverage_pct": 58.226,
+  "price_band_logedges": [
+    2.3005831241607666,
+    2.771963596343994,
+    3.295466423034668
+  ],
+  "price_band_edges_dollars": [
+    9.98,
+    15.99,
+    26.99
+  ],
+  "logprice_present_min": -4.605170249938965,
+  "logprice_present_max": 8.130942344665527,
+  "logprice_present_median": 2.771963596343994
+}

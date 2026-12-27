@@ -1,0 +1,51 @@
+commit	date	subject
+0005b7a4281b319a0ccd1e065fd43c709f5f33e0	2026-07-17T19:44:41+08:00	Initial commit: CONTROL-T1 project state through Stage 2b (T1b)
+e6834413ebd88d1b74537f63bcf48ced9cb61218	2026-07-17T19:45:43+08:00	T1: provenance record for dual Stage 2b execution (owner-reported v1 vs. canonical)
+f01ecc72bbcc4ae3565973b87370d1d04ab2a172	2026-07-17T19:47:28+08:00	T2 pre-registration: composer frontier operating-point grids and dominance criterion
+5d20835c3eccbf344d8dac9637d7c1f53ace6585	2026-07-17T19:54:03+08:00	T3 pre-registration: SCALE-KT2 4x-epoch-budget audit (write before compute)
+a1de66f703c06c30745d35cc533d94bf09fd2289	2026-07-17T19:58:21+08:00	T3: fix dry-run projection method (linear-rescale false positive), LAUNCH OK
+01b90aba340bd66a811a9e2feca701f61d1e6323	2026-07-18T14:26:10+08:00	T2 result: C2' composer frontier dominates B-lambda at 3/3 matched points (PASS)
+b7d495b637e3a2de892b027075545846e6840d10	2026-07-18T14:27:55+08:00	T3 result: 4x epoch budget audit complete, fork verdict OPEN_PROBLEM_HARDENED
+5c06b2ea38f9994ee893b4596643a26767472d41	2026-07-18T14:56:43+08:00	S0: Phase 2 (CONTROL-T2) git workflow formalized; handoff tracked; phase1-complete tagged
+47ad45dd4919eb3ac05d9b2a668dee1d6455bf99	2026-07-18T15:06:35+08:00	S1: repository hygiene sweep (docs-readiness; no science)
+764190fcff8e9716a15e0108c2098cf9dbe8466e	2026-07-18T15:27:02+08:00	S2: Amazon backbone selection (item-kNN wins, HR@10 1.3966%) + attribute pre-registration
+139a4d2a4bab6766953cf49a2c96538a3e236873	2026-07-18T16:21:32+08:00	S2a interim: calibrator on item-kNN — grid-resolution finding (coarse FAIL 10.57pp, fine 3.68pp)
+11c993b1586af54280dfcdfe93db1e71d3d96191	2026-07-18T21:02:02+08:00	S2a FINAL: calibrator PASS on item-kNN Amazon backbone (4.00pp vs B-lambda 11.58pp, +65.4% rel)
+2dd95baf5f36de4480d9e5f2cde459b60ab81ea9	2026-07-18T21:30:31+08:00	S2b PASS: bidirectional avoidance calibrator on item-kNN (1.63pp <= 5pp)
+e39e3d84fc87c4056f51184513c7a5fe48cc55fd	2026-07-18T21:54:19+08:00	S2c PASS: composition frontier on item-kNN (C2' dominates B-lambda 3/3 matched points)
+48532c4bf42aa8f16d4666da2196a5a46c4a612d	2026-07-18T22:10:36+08:00	S4 FAIL: personalized-boost diversity probe (coverage gap 15.83pp) — diversity CLOSED
+af44432311fea1835359b9e7fbe23e8cdf885878	2026-07-18T22:16:02+08:00	S3: seed-13/42 SASRec training script (W1a-identical config, seed-only change)
+bfd493316922cb482d4eac3f1b97e8361919aee1	2026-07-18T22:17:52+08:00	S3: seed-robustness eval script (calibrator C2a + composer T2 over 3 backbones)
+63992428e60a63a7ae7775993aa67e17a18fc771	2026-07-19T01:51:13+08:00	S3 PASS: seed robustness — calibrator + composer hold on 3/3 M4A backbones
+41312b8518d64252cbc0d3856e0b1e80f5f3bfd1	2026-07-19T02:10:48+08:00	S4 mechanism: quantify the self-collinearity that sinks personalized-boost diversity
+c75004a20d1238e2d8d8f3419b2c5e94c1675bd2	2026-07-19T02:41:32+08:00	S5 scaffolding: BERT4Rec backbone (train + eval) for backbone-agnosticism
+325c8e5749e4fa0b522a9ae9ee491ee63d890beb	2026-07-19T14:16:36+08:00	S5: BERT4Rec training complete (val NDCG@10 27.56 == EACA ref 27.68)
+0e115e85142a6483ea95578734cf9b1340d186c1	2026-07-19T14:53:31+08:00	Phase 2 consolidation: docs current through S4; S5 eval handed off to new chat
+1a0abae6b17ca133daaaf092bf4bffdc1d26b144	2026-07-19T15:08:33+08:00	S5 PASS: backbone-agnostic control layer (refit-only) on BERT4Rec
+a3bce1568def42fdcc7b0ee3c3c2ec2fdf71a03d	2026-07-19T15:36:43+08:00	Phase 2 §6 consolidation: five thesis figures from committed gate JSONs
+2b3bd750e74981e41998cd8b851de1adb9748016	2026-07-19T21:24:47+08:00	Pre-freeze audit: findings recorded; Gate S2c fine B-lambda grid revision PRE-REGISTERED
+1c8cffb53b6e96f15accbc573694fe7542ef12cc	2026-07-19T21:59:41+08:00	Gate S2c REVISED: PASS 2/3 {65,80}% with small margins — fair-grid re-run + docs consolidated
+ddfc9865d11574d3658d40be04e8bdef2c2e05b5	2026-07-20T02:07:17+08:00	HARD FREEZE (CONTROL-T2 §7): Phase 2 frozen — DECISION6 freeze entry; tag phase2-freeze applied here
+5ec4bc9c2937d9db1a2305c765fa23aa4cdc4f20	2026-07-20T02:11:23+08:00	Thesis draft v1: full md draft from frozen artifacts (writing-only, post phase2-freeze)
+d26ce52bf483c8aa2ac7b4107b5951eb00fc4adc	2026-07-20T15:53:27+08:00	CONTROL-T3 ADDENDUM-1: protocol amendments (A1 margins, A2 user-level bootstrap, A3 budget=1) pre-registered in DECISION7 before Stage 0
+187eefcec44d8a9677ca193698f95397330626c4	2026-07-20T16:36:28+08:00	CONTROL-T3 Stage 0 (Appendix E): 0.1 ablation GRANULARITY x2, 0.2 replay ROBUSTNESS-CONFIRMATION, 0.3 W1b figure
+c77d8f5c23eac69234f53a27f4aec208ff895969	2026-07-20T16:42:28+08:00	CONTROL-T3 Gate X1 PRE-REGISTRATION + substrate: item-kNN on M4A (HR@10 30.97%, degeneracy 0%); X1-P1/P2 declared before calibrator code
+581c2048ea68cf8cc2c0db07b443c5a6b59bd396	2026-07-20T16:54:02+08:00	CONTROL-T3 Gate X1 VERDICT: CLAIM-C3-SCOPE-NARROWS (mechanical); absolute calibration ports (coarse 5.48pp -> dense 2.80pp), rel bar near-miss 46.2%
+088ddc79b8f945bece0f14a79ef3966f57948788	2026-07-20T19:06:13+08:00	CONTROL-T3 X1 diagnosis (owner-directed): novelty residual is STRUCTURAL (TAIL base-rate floor 67.3% at lambda0, 90% tail catalog) -> A3 budget NOT spent; verdict stands; cross-gate synthesis appended
+384872e2f8a2a01dc256a177f999c201b453bce1	2026-07-20T19:14:29+08:00	CONTROL-T3 SD0 PASS: Steam acquired+built (281210 users/11961 items/3.48M inter, repeat 0.0) + attribute inventory (genres 98.5%, price 90.5%, 12 genres>=300); stop-on-fail cleared
+7460fe0e5f622e54084f2ae76efd4ef39eb1b6c9	2026-07-20T19:24:37+08:00	CONTROL-T3 Stage 2 gate code: common_steam harness (item-kNN + SASRec backbones, shared sweep), SD1 SASRec trainer/selector, SD2a/b/c gates (SD2c w/ A1 margin + A2 user-level bootstrap + K-sensitivity + infeas precision/recall)
+aec0ac9f9f86e55569f00a510317b69680a85cf5	2026-07-20T20:23:14+08:00	CONTROL-T3 SD1: SASRec selected (val HR@10 12.90% > item-kNN 10.18% > popularity 5.68%)
+712936bfd756b72a72c31d16a1290360af8a14db	2026-07-20T20:27:02+08:00	CONTROL-T3 SD2a FAIL: calibrator 6.62pp (>5pp) — pop_tier:HEAD 97.9% base-rate floor (SASRec popularity bias); genres 4.63/price 0.93 pass, rel 68.95%. Structural (X1 precedent) -> A3 not spent; SD2b tests the negative-lambda recovery
+921d3f09d7783b11c790960ef831a317127f3c37	2026-07-20T20:28:50+08:00	CONTROL-T3 SD2b PASS: bidirectional/avoidance 0.515pp — negative-lambda suppresses pop_tier:HEAD from 97.9% base rate to {5,10,20}% targets, recovering the capability SD2a's positive-only calibrator lacked
+981f84c2ddad479eacbd7902cfca872a0283cecd	2026-07-20T20:32:56+08:00	CONTROL-T3 SD2c FAIL: composer does NOT dominate fine-grid B-lambda on strong dense backbone (C2'-B-lambda = -0.48/-0.44/-0.39pp, K-stable, user-level bootstrap); infeas recall 0/4 (dense catalog all feasible). Cross-gate pattern: composition retention edge reverses as backbone strengthens
+05c84c9fa2aae33c9f3c9bdc17554d3ddd5da9a4	2026-07-20T20:33:24+08:00	CONTROL-T3 Stage 2 summary: calibration ports (SD2a genres/price + SD2b bidirectional PASS), composition retention edge reverses on strong dense backbone (SD2c FAIL)
+b28851830c21beeb9fad286fd20e751f27bb1284	2026-07-20T21:08:23+08:00	CONTROL-T3 Gate S6 FAIL (thesis-positive): external genres-TFIDF signal — precondition PASSES (Pearson 0.158<0.5, class genuinely distinct from S4) but semantic profile collapses coverage (+17.3pp) & retention (-3.13pp); random-rotation control PASSES both (+0.9pp, +5.56pp) => content signal is the problem not the class; budget=1, no redesign. 4th characterized diversity negative, sharpens S7.6/S10
+836ec902481278dba5f052a5897a2ccd263052cf	2026-07-20T21:10:02+08:00	CONTROL-T3 closeout: ADDENDUM_REPORT (per-stage verdict/decisive number/thesis-direction) + RESULTS_INDEX extension (append-only)
+ab3f95423d87700f0dbbdba098907bebbed3e585	2026-07-28T21:36:21+08:00	Thesis v2: fold CONTROL-T3 (ADDENDUM-1) post-freeze results into draft + sync normative dossier
+ba11166618d78db92e48db3fec7a70586b8e764f	2026-07-29T20:07:11+08:00	CONTROL-T4 (ADDENDUM-2) Stage B pre-registration + re-derivation harness
+b6b4b2d31f48ded7f075d1916504ae6010acd8ad	2026-07-29T20:08:01+08:00	CONTROL-T4 Stage B verdict: user-level reanalysis (frozen T2/S2c/S3/S5 stand)
+59fb9c54a411ac77fa2882a0ab67c7d1ca1e2c6d	2026-07-29T22:08:07+08:00	CONTROL-T4 Stage C pre-registration + composer sensitivity sweep harness
+359b8edc4e914a0b202d08ae109f046ad5858231	2026-07-29T22:08:50+08:00	CONTROL-T4 Stage C verdict: composer sensitivity sweeps (all 3 predictions hold)
+5eadd0cc961cb611f6c72b5d301e8c297e4fec23	2026-07-29T23:03:29+08:00	CONTROL-T4 Stage A pre-registration + serving-cost timing harness
+f46e773236236f27ee0de66b129ae242465ff6d0	2026-07-29T23:03:51+08:00	CONTROL-T4 Stage A verdict: measured serving cost (P1-P4 fail, P5 holds)
+d1288cdee73b81c7910021e8d703fb6455c3cb4d	2026-07-29T23:10:04+08:00	CONTROL-T4 closeout: ADDENDUM2_REPORT + figures + RESULTS_INDEX/DOSSIER sync

@@ -1,0 +1,28 @@
+{
+  "gate": "SD1_backbone_selection",
+  "dataset": "steam_wckang",
+  "protocol": "full-catalog rank, leave-last-out val target, worst-case ties, seen excluded, FULL val",
+  "n_val": 281210,
+  "popularity": {
+    "HR@5_pct": 3.4739,
+    "HR@10_pct": 5.6765
+  },
+  "item_knn": {
+    "HR@5_pct": 6.3774,
+    "HR@10_pct": 10.1789
+  },
+  "sasrec": {
+    "HR@5_pct": 8.3809,
+    "HR@10_pct": 12.8982,
+    "val_NDCG@10_pct_corrected": 7.0356
+  },
+  "sasrec_val_ndcg10_train_CORRUPTED": 0.1669,
+  "sasrec_forward_note": "training-time eval used nn.TransformerEncoder's fast path which returns NaN on padded rows (M4A had no padding so never hit it); the reported training NDCG is fast-path-corrupted. All numbers here use the NaN-safe forward (verified bit-identical on unpadded rows). Final checkpoint validated strong post-hoc.",
+  "val_HR10_by_backbone": {
+    "popularity": 5.6765,
+    "item_knn": 10.1789,
+    "sasrec": 12.8982
+  },
+  "selected_backbone": "sasrec",
+  "stop_stage2_popularity_won": false
+}

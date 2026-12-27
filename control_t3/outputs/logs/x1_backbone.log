@@ -1,0 +1,43 @@
+[x1-knn] n_items=56495 co-occur users(val)=15000 test=15000
+[x1-knn] S built nnz=17M, freq_nz=50309 (3s)
+[x1-knn] 3000/15000 HR@10=30.0667% (6s)
+[x1-knn] 9000/15000 HR@10=31.0778% (13s)
+[x1-knn] 15000/15000 HR@10=30.9733% (19s)
+[x1-knn] item-kNN {'HR@5_pct': 26.2, 'HR@10_pct': 30.9733, 'reachable_pct': 90.3, 'degenerate_lt10_unseen_pct': 0.0} (19s)
+[x1-knn] popularity {'HR@5_pct': 0.2867, 'HR@10_pct': 0.52} (20s)
+[x1-knn] sasrec(W1a) {'HR@5_pct': 15.7333, 'HR@10_pct': 17.6867} (23s)
+
+{
+  "backbone": "item_knn_cosine_cooccurrence",
+  "dataset": "m4a_onion",
+  "protocol": "full-catalog rank, leave-last-out, worst-case ties, seen items excluded",
+  "cooccurrence_source": "val.pkl audio_seq histories",
+  "n_items": 56495,
+  "n_test": 15000,
+  "item_knn": {
+    "HR@5_pct": 26.2,
+    "HR@10_pct": 30.9733,
+    "reachable_pct": 90.3,
+    "degenerate_lt10_unseen_pct": 0.0
+  },
+  "popularity": {
+    "HR@5_pct": 0.2867,
+    "HR@10_pct": 0.52
+  },
+  "sasrec_w1a": {
+    "HR@5_pct": 15.7333,
+    "HR@10_pct": 17.6867
+  },
+  "degeneracy_gate": {
+    "pct_users_lt10_unseen_nonzero": 0.0,
+    "threshold_pct": 20.0,
+    "covered_subset_needed": false
+  },
+  "leakage_audit": {
+    "S_built_from": "val.pkl audio_seq histories only (no test.pkl)",
+    "test_target_in_val_history_pct": 33.8667,
+    "test_target_in_test_history_pct": 37.0467,
+    "note": "repeat-driven overlap; every such target is a repeat already in the user's own input history and is EXCLUDED from ranking by seen-item exclusion, so it cannot produce a spurious hit. seen-exclusion neutralizes the repeat-leakage confound."
+  },
+  "elapsed_sec": 22.9
+}

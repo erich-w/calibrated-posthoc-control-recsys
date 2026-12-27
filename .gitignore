@@ -1,0 +1,24 @@
+# Datasets and the Music4All-Onion splits (docs/DATA.md)
+data/
+external/
+
+# Per-item labels and caches derived from the datasets
+*attribute_lookups.npz
+outputs/pilotA_genre_map.json
+outputs/probe2_ranks_cache.npz
+control_t1/outputs/score_cache_top2000.npz
+control_t2/outputs/s2_itemknn_S.npz
+control_t3/outputs/*_itemknn_S*.npz
+control_t3/outputs/s6_content_tfidf.npz
+
+# Checkpoints and prediction dumps
+*.pt
+*.pkl
+
+# Runtime logs
+*watchdog*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/

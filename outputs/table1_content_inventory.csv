@@ -1,0 +1,36 @@
+channel,onion_layer,source,status,dim,coverage_pct,dtype,top1_var_share_pct,pathology_flag,note,n_rows_total,n_matched_catalog
+"context_emotion (integrated, recency-weighted V/A)",EMD (derived),old repo processed splits,OK,2.0,100.0,float32,50.04,True,z-scored recency-weighted mean of per-item lyric V/A; already in train/val/test.pkl,,
+Chroma-BoW,Audio,new download (Zenodo 6609677),OK,500.0,100.0,float64,0.32,False,,109270.0,56495.0
+Genres-TFIDF,EGC/UGC,new download (Zenodo 6609677),OK,685.0,100.0,float64,3.92,False,,109270.0,56495.0
+Lyrics-TFIDF,EMD,new download (Zenodo 6609677),OK,1000.0,100.0,float64,1.17,False,,109270.0,56495.0
+Tags-Dict(UGC),EGC/UGC,new download (Zenodo 6609677),OK,1.0,100.28,float64,,,,109270.0,56656.0
+VADER-BoW,EMD,new download (Zenodo 6609677),OK,500.0,100.0,float64,0.47,False,,109270.0,56495.0
+BLF-Correlation,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+BLF-DeltaSpectral,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+BLF-LogFluctuation,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+BLF-Spectral,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+BLF-SpectralContrast,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+BLF-VarDeltaSpectral,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-AudSpec,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-F0,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-HNR,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-Jitter,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-MFCC,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-PCM,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-Shimmer,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ComParE-Voice,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+emobase-BoW,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+emobase-F0,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+emobase-LSP,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+emobase-MFCC,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+Essentia,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+Inception3-frames,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+iVector-1024,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+iVector-256,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+iVector-512,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+Lyrics-Sentiment-Functionals(69col),n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+Lyrics-Word2Vec,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+MFCC-BoW,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+MFCC-Stats,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+ResNet-frames,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,
+VGG19-frames,n/a,not yet downloaded,PENDING_DOWNLOAD,,,,,,,,

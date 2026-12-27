@@ -1,0 +1,11 @@
+{
+  "seed": 1997,
+  "hidden": 128,
+  "lr": 0.0005,
+  "mask_prob": 0.3,
+  "config": "EACA-tuned BERT4Rec, W1a-matched budget",
+  "val_ndcg10_best": 27.5583,
+  "n_items": 56495,
+  "elapsed_sec": 11516.8,
+  "eaca_reference_val_ndcg10": 27.6832
+}

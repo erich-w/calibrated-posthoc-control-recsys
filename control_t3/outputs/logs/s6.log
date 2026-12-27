@@ -1,0 +1,51 @@
+[nvidia-smi CONTROL-T3 S6 pre-launch] compute processes: none (idle)
+[S6] content (56496, 685), zero-rows 0.03% (TFIDF non-degenerate)
+[S6] profiles built (3s)
+[S6] precondition Pearson(logit, content_sim) = 0.1579 (|r|>=0.5 -> stop: False) (6s)
+  [S6] genre:pop: prim cov60=43.4% (gap +18.6) ctrl cov60=61.3% blam cov60=45.4% (11s)
+  [S6] genre:indie rock: prim cov60=43.4% (gap +18.6) ctrl cov60=61.3% blam cov60=44.1% (15s)
+  [S6] genre:electronic: prim cov60=42.3% (gap +19.7) ctrl cov60=61.1% blam cov60=44.5% (20s)
+  [S6] genre:alternative rock: prim cov60=43.2% (gap +18.8) ctrl cov60=61.2% blam cov60=44.5% (24s)
+  [S6] genre:singer-songwriter: prim cov60=41.3% (gap +20.7) ctrl cov60=61.3% blam cov60=42.6% (29s)
+  [S6] genre:hard rock: prim cov60=42.6% (gap +19.4) ctrl cov60=61.4% blam cov60=43.3% (33s)
+  [S6] genre:soul: prim cov60=40.0% (gap +22.0) ctrl cov60=61.5% blam cov60=42.4% (38s)
+  [S6] genre:indie pop: prim cov60=40.3% (gap +21.7) ctrl cov60=61.4% blam cov60=42.3% (42s)
+  [S6] genre:punk: prim cov60=42.3% (gap +19.7) ctrl cov60=61.7% blam cov60=43.4% (47s)
+  [S6] genre:synthpop: prim cov60=40.3% (gap +21.7) ctrl cov60=61.5% blam cov60=42.5% (52s)
+  [S6] novelty_tier:HEAD: prim cov60=47.3% (gap +14.7) ctrl cov60=56.4% blam cov60=47.0% (56s)
+  [S6] novelty_tier:TORSO: prim cov60=54.2% (gap +7.8) ctrl cov60=54.2% blam cov60=52.2% (61s)
+  [S6] novelty_tier:TAIL: prim cov60=64.1% (gap -2.1) ctrl cov60=64.7% blam cov60=63.8% (65s)
+  [S6] va:HVHA: prim cov60=43.5% (gap +18.5) ctrl cov60=61.9% blam cov60=45.2% (70s)
+  [S6] va:LVHA: prim cov60=45.6% (gap +16.4) ctrl cov60=61.9% blam cov60=45.8% (74s)
+  [S6] va:LVLA: prim cov60=45.2% (gap +16.8) ctrl cov60=61.8% blam cov60=45.1% (79s)
+  [S6] va:HVLA: prim cov60=43.6% (gap +18.4) ctrl cov60=61.9% blam cov60=45.1% (83s)
+  [S6] va:EXT_HIGH_V: prim cov60=42.4% (gap +19.6) ctrl cov60=61.9% blam cov60=44.0% (88s)
+  [S6] va:EXT_HIGH_A: prim cov60=44.2% (gap +17.8) ctrl cov60=61.9% blam cov60=45.0% (93s)
+
+{
+  "precondition_pearson_logit_contentsim": 0.15790066601405947,
+  "primary": {
+    "mean_cov_gap_pp": 17.29677923708824,
+    "cov_pass": false,
+    "retention_pp": -3.1315788626670837,
+    "retention_ci95_pp": [
+      -3.3242106437683105,
+      -2.9420962510630493
+    ],
+    "ret_pass": false
+  },
+  "control_random_rotation": {
+    "mean_cov_gap_pp": 0.9325826734187089,
+    "cov_pass": true,
+    "retention_pp": 5.563509091734886,
+    "retention_ci95_pp": [
+      5.287719136103988,
+      5.8343857526779175
+    ],
+    "ret_pass": true
+  },
+  "interpretation": "content signal is the problem, not the class (primary fails, control passes coverage); NO second design (budget=1)",
+  "verdict": "FAIL"
+}
+
+Gate S6: FAIL (95s)

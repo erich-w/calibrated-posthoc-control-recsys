@@ -1,0 +1,15 @@
+{
+  "subsample_frac": 0.01,
+  "n_train_dry": 44357,
+  "n_train_full": 4435713,
+  "rss_after_full_data_load_bytes": 12195786752,
+  "measured_peak_rss_bytes": 13420601344,
+  "measured_peak_vram_bytes": 2238141440,
+  "projected_rss_bytes": 17494115780.8,
+  "projected_rss_frac_of_ram": 0.17338042198089412,
+  "projected_vram_bytes": 2238141440,
+  "projected_vram_frac_of_gpu": 0.04385223095166555,
+  "launch_ok": true,
+  "method": "exact_formula_with_safety_margin",
+  "safety_margin": 1.15
+}

@@ -1,0 +1,125 @@
+{
+  "task1_filter_true_genre_vs_oracle": {
+    "filter_true_genre_HR5": 56.7333,
+    "filter_true_genre_HR10": 65.1533,
+    "oracle_conditioned_HR5": 55.3,
+    "oracle_conditioned_HR10": 63.8267,
+    "diff_HR5_filter_minus_oracle_pp": 1.4333,
+    "ci95_HR5_diff_pp": [
+      0.9133,
+      1.9333
+    ],
+    "diff_HR10_filter_minus_oracle_pp": 1.3267,
+    "ci95_HR10_diff_pp": [
+      0.8267,
+      1.8267
+    ],
+    "n": 15000,
+    "note": "diff = filter_true_genre - oracle_conditioned; negative means filter-then-rank trails oracle conditioning."
+  },
+  "task2_interpolated_compensating_dims": {
+    "40pct": {
+      "target_satisfaction": 0.4,
+      "alpha_native_range": [
+        0.02845066666666667,
+        0.8887273333333333
+      ],
+      "lambda_native_range": [
+        0.028409333333333335,
+        1.0
+      ],
+      "alpha_bracket_satisfaction": [
+        0.31812466666666667,
+        0.4524213333333333
+      ],
+      "lambda_bracket_satisfaction": [
+        0.23658466666666667,
+        0.521604
+      ],
+      "coverage_pct": {
+        "alpha": 52.4864139466942,
+        "lambda": 52.45947543859102,
+        "alpha_beats_lambda": true
+      },
+      "offgenre_HR10_reachability": {
+        "alpha": 0.3350816382635002,
+        "lambda": 0.35950140350142734,
+        "alpha_beats_lambda": false
+      }
+    },
+    "60pct": {
+      "target_satisfaction": 0.6,
+      "alpha_native_range": [
+        0.02845066666666667,
+        0.8887273333333333
+      ],
+      "lambda_native_range": [
+        0.028409333333333335,
+        1.0
+      ],
+      "alpha_bracket_satisfaction": [
+        0.4524213333333333,
+        0.6404093333333334
+      ],
+      "lambda_bracket_satisfaction": [
+        0.521604,
+        0.9526406666666668
+      ],
+      "coverage_pct": {
+        "alpha": 42.391492483337906,
+        "lambda": 41.67523616848274,
+        "alpha_beats_lambda": true
+      },
+      "offgenre_HR10_reachability": {
+        "alpha": 0.2854622696393414,
+        "lambda": 0.31002063789101414,
+        "alpha_beats_lambda": false
+      }
+    },
+    "85pct": {
+      "target_satisfaction": 0.85,
+      "alpha_native_range": [
+        0.02845066666666667,
+        0.8887273333333333
+      ],
+      "lambda_native_range": [
+        0.028409333333333335,
+        1.0
+      ],
+      "alpha_bracket_satisfaction": [
+        0.7798926666666668,
+        0.8887273333333333
+      ],
+      "lambda_bracket_satisfaction": [
+        0.521604,
+        0.9526406666666668
+      ],
+      "coverage_pct": {
+        "alpha": 22.878736403546675,
+        "lambda": 20.96576325773204,
+        "alpha_beats_lambda": true
+      },
+      "offgenre_HR10_reachability": {
+        "alpha": 0.18198727115432017,
+        "lambda": 0.20731314633321316,
+        "alpha_beats_lambda": false
+      }
+    }
+  },
+  "task3_matched_midsat_accuracy_gap": {
+    "mid_satisfaction_target": 0.45858899999999997,
+    "alpha_star": 0.5,
+    "alpha_star_native_satisfaction": 0.4524213333333333,
+    "lambda_star": 5.0,
+    "lambda_star_native_satisfaction": 0.521604,
+    "alpha_HR10_at_alpha_star": 32.9567,
+    "lambda_HR10_at_lambda_star": 34.7393,
+    "diff_HR10_lambda_minus_alpha_pp": 1.7827,
+    "ci95_diff_pp": [
+      1.6393,
+      1.926
+    ],
+    "n_pooled_genre_example_pairs": 150000,
+    "caveat": "pooled across 10 panel genres x 15,000 examples (150,000 rows); the 10 genre-versions of a given example are not independent draws -- the paired bootstrap does not model this correlation. Flagged, not corrected for, per this task's adjudication (not pre-registered-gate) status."
+  }
+}

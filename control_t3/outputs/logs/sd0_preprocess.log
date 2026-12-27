@@ -1,0 +1,36 @@
+  parsed 1000000 (8s) miss=0
+  parsed 2000000 (15s) miss=0
+  parsed 3000000 (23s) miss=0
+  parsed 4000000 (30s) miss=0
+  parsed 5000000 (38s) miss=0
+  parsed 6000000 (46s) miss=0
+  parsed 7000000 (53s) miss=0
+parsed 7793069 records, kept 7793069, miss 0 (59s)
+after dedup: 6889729 interactions (70s)
+  5-core it1: 6889729->3489732 users=281645 items=13045
+  5-core it2: 3489732->3485623 users=281428 items=11978
+  5-core it3: 3485623->3484732 users=281214 items=11968
+  5-core it4: 3484732->3484696 users=281212 items=11961
+  5-core it5: 3484696->3484688 users=281210 items=11961
+  5-core it6: 3484688->3484688 users=281210 items=11961
+
+{
+  "gate": "SD0_preprocess",
+  "dataset": "steam_wckang",
+  "n_users": 281210,
+  "n_items": 11961,
+  "n_interactions_5core": 3484688,
+  "n_train_examples": 2585259,
+  "n_val": 281210,
+  "n_test": 281210,
+  "median_history_len": 7,
+  "mean_history_len": 11.193339497172932,
+  "repeat_target_fraction": 0.0,
+  "repeat_structural_note": "Steam reviews are one-per-(user,game); (user,item) deduped, so repeats are structurally ~0 by construction \u2014 like Amazon, this bounds the replay confound on this dataset.",
+  "max_len": 50,
+  "core": 5,
+  "sd0_pass_test_users_ge_5000": true,
+  "elapsed_sec": 147.6
+}
+
+SD0 test users 281210 >= 5000: True  (148s)

@@ -1,0 +1,13 @@
+{
+  "gate": "A'1",
+  "criterion": "unconditioned HR@5 and oracle HR@5 reproduce prior record within +-0.05pp",
+  "reload_unconditioned_HR@5": 34.16,
+  "reference_unconditioned_HR@5": 34.16,
+  "unconditioned_diff_pp": 0.0,
+  "unconditioned_pass": true,
+  "reload_oracle_HR@5": 55.3,
+  "reference_oracle_HR@5": 55.3,
+  "oracle_diff_pp": 0.0,
+  "oracle_pass": true,
+  "verdict": "PASS"
+}

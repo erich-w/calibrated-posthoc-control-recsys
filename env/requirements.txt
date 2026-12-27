@@ -1,0 +1,22 @@
+# Pinned. Matches package families used by the old EACA_Onion repo (eaca_env)
+# closely enough to load its pickles / reproduce results, but this is a
+# separate, freshly created environment (§1 of the handoff) — never reuse
+# eaca_env directly.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+tqdm==4.67.1
+pyarrow==17.0.0
+matplotlib==3.9.2
+datasets==3.0.1
+huggingface_hub==1.23.0
+requests==2.32.3
+tabulate==0.10.0
+# Added for MODEGATE-P0X §3 (P2-AMZ primary content channel). Bumped
+# huggingface_hub 0.25.2 -> 1.23.0 as a transitive dependency of this install.
+sentence-transformers==5.6.0
+# Added for STEER_SCALE_DUAL_PILOT_HANDOFF.md §2.2/§2.3 (dry-run RSS projection + runtime watchdog)
+psutil==7.2.2

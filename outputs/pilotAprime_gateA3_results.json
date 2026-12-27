@@ -1,0 +1,20 @@
+{
+  "gate": "A'3",
+  "criterion": "conditioned (alpha) curve strictly dominates re-ranker (lambda) curve on some contiguous control-satisfaction region, OR matches it while oracle HR@5 (55.30) exceeds re-ranking's HR@10 at full constraint",
+  "overlap_satisfaction_range": [
+    0.02845066666666667,
+    0.7788913333333334
+  ],
+  "dominance_region_satisfaction": [
+    0.3565327671691793,
+    0.7788913333333334
+  ],
+  "strict_dominance_pass": true,
+  "lambda_full": 24.527517318725586,
+  "lambda_full_control_satisfaction_recall_ceiling": 0.7788913333333334,
+  "lambda_full_HR10": 0.13740666666666665,
+  "oracle_HR5": 55.3,
+  "oracle_exceeds_full_constraint_HR10_pct": true,
+  "mean_recall_ceiling_at_lambda_full": 0.7788913333333334,
+  "verdict": "PASS"
+}

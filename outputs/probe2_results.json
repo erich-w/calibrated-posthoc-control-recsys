@@ -1,0 +1,13 @@
+{
+  "best_channel": "genres_tfidf",
+  "novel_HR5_best_channel": 0.6248,
+  "novel_HR5_popularity": 0.2542,
+  "delta_pp": 0.3706,
+  "ci95_lo_pp": 0.18,
+  "ci95_hi_pp": 0.5613,
+  "ci_excludes_0": true,
+  "bootstrap_p": 0.0002,
+  "pass_significance": true,
+  "pass_absolute_5pp": false,
+  "PASS": false
+}

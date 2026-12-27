@@ -1,0 +1,18 @@
+{
+  "label": "Stage B2 sampled-softmax+logQ SASRec, same fixed budget/architecture as reference",
+  "best_cfg": {
+    "hidden": 128,
+    "lr": 0.001,
+    "seed": 1997,
+    "negs_per_pos": 256,
+    "laplace_alpha": 1.0
+  },
+  "val_ndcg10_best": 0.0609,
+  "n_train": 4435713,
+  "n_val": 729576,
+  "n_test": 729576,
+  "n_items": 207649,
+  "elapsed_sec": 7791.2,
+  "peak_rss_gib": 14.315910339355469,
+  "peak_vram_mib": 2124.25927734375
+}

@@ -1,0 +1,567 @@
+{
+  "panel_genres": [
+    "pop",
+    "indie rock",
+    "electronic",
+    "alternative rock",
+    "singer-songwriter",
+    "hard rock",
+    "soul",
+    "indie pop",
+    "punk",
+    "synthpop"
+  ],
+  "lambda_grid": [
+    0.0,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    24.527517318725586,
+    30.0
+  ],
+  "results": {
+    "pop": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.06953333333333334,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.07449333333333333,
+          "accuracy_retention_HR10": 0.3956
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.08462,
+          "accuracy_retention_HR10": 0.3957333333333333
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.13226,
+          "accuracy_retention_HR10": 0.3944666666666667
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.35921333333333333,
+          "accuracy_retention_HR10": 0.3752666666666667
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.8858733333333333,
+          "accuracy_retention_HR10": 0.19006666666666666
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.9080866666666667,
+          "accuracy_retention_HR10": 0.07833333333333334
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.9080866666666667,
+          "accuracy_retention_HR10": 0.07833333333333334
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.9080866666666667,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.9080866666666667
+    },
+    "indie rock": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.04204666666666667,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.0449,
+          "accuracy_retention_HR10": 0.39526666666666666
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.05152,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.08421333333333333,
+          "accuracy_retention_HR10": 0.39453333333333335
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.2853466666666667,
+          "accuracy_retention_HR10": 0.3802
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.8228,
+          "accuracy_retention_HR10": 0.20426666666666668
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.843,
+          "accuracy_retention_HR10": 0.10953333333333333
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.843,
+          "accuracy_retention_HR10": 0.10953333333333333
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.843,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.843
+    },
+    "electronic": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.030606666666666667,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.03316,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.03896,
+          "accuracy_retention_HR10": 0.395
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.07202,
+          "accuracy_retention_HR10": 0.39526666666666666
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.28834,
+          "accuracy_retention_HR10": 0.38006666666666666
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.8529866666666667,
+          "accuracy_retention_HR10": 0.1934
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.8742733333333333,
+          "accuracy_retention_HR10": 0.09713333333333334
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.8742733333333333,
+          "accuracy_retention_HR10": 0.09713333333333334
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.8742733333333333,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.8742733333333333
+    },
+    "alternative rock": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.029813333333333334,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.0322,
+          "accuracy_retention_HR10": 0.3952
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.03816,
+          "accuracy_retention_HR10": 0.3954666666666667
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.07028666666666666,
+          "accuracy_retention_HR10": 0.39513333333333334
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.29324666666666666,
+          "accuracy_retention_HR10": 0.3796
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.8827,
+          "accuracy_retention_HR10": 0.18646666666666667
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.9060333333333334,
+          "accuracy_retention_HR10": 0.07666666666666666
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.9060333333333334,
+          "accuracy_retention_HR10": 0.07666666666666666
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.9060333333333334,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.9060333333333332
+    },
+    "singer-songwriter": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.02674,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.028993333333333333,
+          "accuracy_retention_HR10": 0.3952
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.03434,
+          "accuracy_retention_HR10": 0.3954
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.06148,
+          "accuracy_retention_HR10": 0.3952
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.2576,
+          "accuracy_retention_HR10": 0.38293333333333335
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.81444,
+          "accuracy_retention_HR10": 0.2096
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.8363933333333333,
+          "accuracy_retention_HR10": 0.10826666666666666
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.8363933333333333,
+          "accuracy_retention_HR10": 0.10826666666666666
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.8363933333333333,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.8363933333333333
+    },
+    "hard rock": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.02352,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.025386666666666665,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.029193333333333335,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.04953333333333333,
+          "accuracy_retention_HR10": 0.3950666666666667
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.20505333333333334,
+          "accuracy_retention_HR10": 0.3863333333333333
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.7241466666666667,
+          "accuracy_retention_HR10": 0.23766666666666666
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.7434933333333333,
+          "accuracy_retention_HR10": 0.1488
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.7434933333333333,
+          "accuracy_retention_HR10": 0.1488
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.7434933333333333,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.7434933333333333
+    },
+    "soul": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.0194,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.020986666666666667,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.02476,
+          "accuracy_retention_HR10": 0.39526666666666666
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.046753333333333334,
+          "accuracy_retention_HR10": 0.39526666666666666
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.21904,
+          "accuracy_retention_HR10": 0.38466666666666666
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.704,
+          "accuracy_retention_HR10": 0.23693333333333333
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.7196933333333333,
+          "accuracy_retention_HR10": 0.16613333333333333
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.7196933333333333,
+          "accuracy_retention_HR10": 0.16613333333333333
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.7196933333333333,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.7196933333333333
+    },
+    "indie pop": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.02074,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.0224,
+          "accuracy_retention_HR10": 0.3954
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.026306666666666666,
+          "accuracy_retention_HR10": 0.3954666666666667
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.048106666666666666,
+          "accuracy_retention_HR10": 0.3948
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.22156666666666666,
+          "accuracy_retention_HR10": 0.3841333333333333
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.7282133333333334,
+          "accuracy_retention_HR10": 0.22993333333333332
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.74632,
+          "accuracy_retention_HR10": 0.14953333333333332
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.74632,
+          "accuracy_retention_HR10": 0.14953333333333332
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.74632,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.74632
+    },
+    "punk": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.009733333333333333,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.010493333333333334,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.012226666666666667,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.022453333333333332,
+          "accuracy_retention_HR10": 0.39493333333333336
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.12679333333333334,
+          "accuracy_retention_HR10": 0.3902
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.5589533333333333,
+          "accuracy_retention_HR10": 0.29233333333333333
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.5721,
+          "accuracy_retention_HR10": 0.2358
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.5721,
+          "accuracy_retention_HR10": 0.2358
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.5721,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.5721
+    },
+    "synthpop": {
+      "sweep": [
+        {
+          "lambda": 0.0,
+          "control_satisfaction": 0.012373333333333333,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.1,
+          "control_satisfaction": 0.013346666666666666,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 0.3,
+          "control_satisfaction": 0.015913333333333335,
+          "accuracy_retention_HR10": 0.3953333333333333
+        },
+        {
+          "lambda": 1.0,
+          "control_satisfaction": 0.029733333333333334,
+          "accuracy_retention_HR10": 0.3950666666666667
+        },
+        {
+          "lambda": 3.0,
+          "control_satisfaction": 0.16096,
+          "accuracy_retention_HR10": 0.38666666666666666
+        },
+        {
+          "lambda": 10.0,
+          "control_satisfaction": 0.62586,
+          "accuracy_retention_HR10": 0.25966666666666666
+        },
+        {
+          "lambda": 24.527517318725586,
+          "control_satisfaction": 0.63952,
+          "accuracy_retention_HR10": 0.20386666666666667
+        },
+        {
+          "lambda": 30.0,
+          "control_satisfaction": 0.63952,
+          "accuracy_retention_HR10": 0.20386666666666667
+        }
+      ],
+      "recall_ceiling_at_lambda_full": 0.63952,
+      "theoretical_ceiling_min_of_candidates_and_10": 0.63952
+    }
+  },
+  "mean_satisfaction_curve_lambda": {
+    "0.0": 0.02845066666666667,
+    "0.1": 0.030636000000000004,
+    "0.3": 0.0356,
+    "1.0": 0.061684,
+    "3.0": 0.241716,
+    "10.0": 0.7599973333333334,
+    "24.527517318725586": 0.7788913333333334,
+    "30.0": 0.7788913333333334
+  },
+  "mean_hr10_curve_lambda": {
+    "0.0": 0.3953333333333333,
+    "0.1": 0.3953333333333333,
+    "0.3": 0.39536666666666664,
+    "1.0": 0.39497333333333334,
+    "3.0": 0.38300666666666666,
+    "10.0": 0.22403333333333336,
+    "24.527517318725586": 0.13740666666666665,
+    "30.0": 0.13740666666666665
+  },
+  "alpha_curve_reference": {
+    "alpha_grid": [
+      0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.65,
+      0.8,
+      1.0
+    ],
+    "mean_satisfaction_curve": [
+      0.02845066666666667,
+      0.03912466666666666,
+      0.05505600000000001,
+      0.077932,
+      0.10891933333333333,
+      0.19833933333333334,
+      0.31812466666666667,
+      0.4524213333333333,
+      0.6404093333333334,
+      0.7798926666666668,
+      0.8887273333333333
+    ],
+    "mean_hr10_curve": [
+      0.3953333333333333,
+      0.39549333333333336,
+      0.39415999999999995,
+      0.39177333333333336,
+      0.38728666666666667,
+      0.37459333333333333,
+      0.35564000000000007,
+      0.3295666666666667,
+      0.28151333333333334,
+      0.23072666666666666,
+      0.16960666666666666
+    ]
+  },
+  "gate_A3": {
+    "gate": "A'3",
+    "criterion": "conditioned (alpha) curve strictly dominates re-ranker (lambda) curve on some contiguous control-satisfaction region, OR matches it while oracle HR@5 (55.30) exceeds re-ranking's HR@10 at full constraint",
+    "overlap_satisfaction_range": [
+      0.02845066666666667,
+      0.7788913333333334
+    ],
+    "dominance_region_satisfaction": [
+      0.3565327671691793,
+      0.7788913333333334
+    ],
+    "strict_dominance_pass": true,
+    "lambda_full": 24.527517318725586,
+    "lambda_full_control_satisfaction_recall_ceiling": 0.7788913333333334,
+    "lambda_full_HR10": 0.13740666666666665,
+    "oracle_HR5": 55.3,
+    "oracle_exceeds_full_constraint_HR10_pct": true,
+    "mean_recall_ceiling_at_lambda_full": 0.7788913333333334,
+    "verdict": "PASS"
+  }
+}

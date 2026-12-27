@@ -1,0 +1,59 @@
+{
+  "handoff": "MODEGATE_P0X_CLAUDE_CODE_HANDOFF.md",
+  "trigger": "Probe 2 (Music4All-Onion content-kNN) FAILED its practical bar: best channel genres_tfidf, novel HR@5 = 0.6248% vs popularity 0.2542%, delta +0.3706pp, p=0.0002, but far below the pre-registered 5.0pp absolute floor.",
+  "D1_popularity_stratified_breakdown": {
+    "descriptive_no_pass_bar": true,
+    "strata_item_counts": {"HEAD": 565, "TORSO": 5085, "TAIL": 50845},
+    "novel_slice_n": 9443,
+    "tail_share_of_novel_targets_pct": 57.04,
+    "sasrec_HR5_by_stratum": {"HEAD": 11.9334, "TORSO": 19.6237, "TAIL": 24.1367},
+    "best_content_HR5_by_stratum": {"HEAD": 0.1850, "TORSO": 0.3360, "TAIL": 0.8912},
+    "sasrec_to_content_ratio_by_stratum": {"HEAD": 64.5, "TORSO": 58.4, "TAIL": 27.1},
+    "finding": "Neither of the handoff's two anticipated branches fits cleanly. SASRec HR@5 does NOT collapse on the tail -- it increases monotonically HEAD->TORSO->TAIL within the novel slice, so there is no CF cold-start gap in the literature's sense. Content stays uniformly weak everywhere (never clears ~1% HR@5). The SASRec/content ratio does narrow toward the tail (64.5x -> 27.1x), a mild echo of the literature's relative-narrowing pattern, but it is swamped by CF getting *stronger*, not weaker, on the tail -- content never becomes practically actionable at any stratum. Table: outputs/tableD1_novel_by_stratum.md. Figure: outputs/figD1_stratum_hr5.png."
+  },
+  "D2_region_retrieval_check": {
+    "source": "outputs/probeD2_results.json",
+    "pass_criterion": "median rank <= 1130 (top 2% of 56,495) AND better than popularity, OR HR@500 >= 20% AND better than popularity",
+    "best_channel": "genres_tfidf",
+    "best_median_rank": 4353.0,
+    "popularity_median_rank": 7886.0,
+    "best_HR500": 19.4324,
+    "popularity_HR500": 10.5369,
+    "PASS": false,
+    "finding": "genres_tfidf clearly beats popularity at every K (e.g. HR@500 19.43% vs 10.54%, HR@1000 27.73% vs 16.40%) but misses both pre-registered absolute bars -- median rank 4353 is far above the 1130 cutoff, and HR@500 at 19.43% is a near-miss just under the 20% floor. Table: outputs/tableD2_region_retrieval.md. Figure: outputs/figX_region_cdf_m4a.png.",
+    "consequence_deferred": "Per explicit user instruction this session, no FDSA-lite / Probe 3 run was triggered by this result regardless of PASS/FAIL."
+  },
+  "P2_AMZ_amazon_content_probe": {
+    "dataset": "Amazon Reviews 2023, Beauty_and_Personal_Care (Probe 0's recommended full-treatment subset)",
+    "preprocessing_crosscheck_vs_probe0": "PASSED (729,576 users / 207,649 items / 6,624,441 interactions post-5-core, exact match)",
+    "repeat_fraction_test_pct": 0.0,
+    "primary_channel": "sentence-transformers/all-MiniLM-L6-v2 (384-dim), title+description",
+    "secondary_channel": "TF-IDF, max_features=5000, same text",
+    "reference_sasrec": {
+      "label": "reference config, not tuned baseline",
+      "best_cfg": {"hidden": 128, "lr": 0.001, "seed": 1997},
+      "lr_grid_tried": [0.001, 0.0003],
+      "val_ndcg10": 0.0622
+    },
+    "test_HR5": {"chance": 0.002408, "popularity": 0.6402, "minilm_PRIMARY": 0.321, "tfidf_SECONDARY": 0.3773, "sasrec_reference": 0.1464},
+    "test_HR10": {"chance": 0.004816, "popularity": 0.8839, "minilm_PRIMARY": 0.5875, "tfidf_SECONDARY": 0.7643, "sasrec_reference": 0.1571},
+    "pass_criterion_a_primary_HR10_ge_30pct_of_sasrec": {
+      "primary_HR10": 0.5875, "sasrec_HR10": 0.1571, "ratio": 3.74, "PASS": true,
+      "caveat": "Passes only because the reference SASRec is very weak on this catalog (207,649 items, 40-epoch budget) -- it is even beaten by plain popularity (0.157% vs 0.884% HR@10). This is not evidence content is strong in absolute terms; see criterion (b)."
+    },
+    "pass_criterion_b_primary_beats_popularity_5x_HR5": {
+      "primary_HR5": 0.321, "popularity_HR5": 0.6402, "ratio": 0.5014,
+      "bootstrap_p": 0.0, "ci95_pp": [-0.3413, -0.2976],
+      "PASS": false,
+      "finding": "Content is significantly WORSE than popularity (about half its HR@5), not better -- the opposite of the required direction."
+    },
+    "region_analysis_primary_vs_popularity": {
+      "popularity_median_rank": 12962, "minilm_median_rank": 50421,
+      "popularity_HR500": 11.2964, "minilm_HR500": 4.9175,
+      "finding": "Content does not even localize the region better than popularity on Amazon -- popularity wins on every region metric too."
+    },
+    "PASS": false,
+    "note": "TF-IDF (secondary) slightly outperforms MiniLM (primary) on every metric here, but the pre-registered PRIMARY channel is not switched post-hoc; PASS is evaluated on MiniLM as designated before this probe ran."
+  },
+  "overall_decision_branch": "FAIL/FAIL (D2 FAIL, P2-AMZ FAIL) -- see outputs/DECISION2.md"
+}

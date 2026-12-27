@@ -1,0 +1,119 @@
+{
+  "gate": "A'2",
+  "criterion": "(1) monotonicity: mean curve non-decreasing AND Spearman>=0.9 for >=8/10 genres; (2) resolution: >=5 alpha points in [base_rate, 0.95*alpha1_value], max adjacent jump <=25pp; (3) graceful retention: HR10 at mid-travel alpha >= 50% of alpha=0 HR10",
+  "mean_satisfaction_curve": {
+    "0": 0.02845066666666667,
+    "0.05": 0.03912466666666666,
+    "0.1": 0.05505600000000001,
+    "0.15": 0.077932,
+    "0.2": 0.10891933333333333,
+    "0.3": 0.19833933333333334,
+    "0.4": 0.31812466666666667,
+    "0.5": 0.4524213333333333,
+    "0.65": 0.6404093333333334,
+    "0.8": 0.7798926666666668,
+    "1.0": 0.8887273333333333
+  },
+  "mean_hr10_curve": {
+    "0": 0.3953333333333333,
+    "0.05": 0.39549333333333336,
+    "0.1": 0.39415999999999995,
+    "0.15": 0.39177333333333336,
+    "0.2": 0.38728666666666667,
+    "0.3": 0.37459333333333333,
+    "0.4": 0.35564000000000007,
+    "0.5": 0.3295666666666667,
+    "0.65": 0.28151333333333334,
+    "0.8": 0.23072666666666666,
+    "1.0": 0.16960666666666666
+  },
+  "criterion_1_monotonicity": {
+    "mean_curve_nondecreasing": true,
+    "per_genre_spearman_pass_count": 10,
+    "per_genre": {
+      "pop": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "indie rock": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "electronic": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "alternative rock": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "singer-songwriter": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "hard rock": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "soul": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "indie pop": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "punk": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      },
+      "synthpop": {
+        "spearman_rho": 1.0,
+        "monotonic_pass": true
+      }
+    },
+    "pass": true
+  },
+  "criterion_2_resolution": {
+    "base_rate_alpha0": 0.02845066666666667,
+    "alpha1_value": 0.8887273333333333,
+    "span_hi_95pct_of_alpha1": 0.8442909666666666,
+    "n_points_in_span": 10,
+    "max_adjacent_jump_pp": 18.79880000000001,
+    "pass": true
+  },
+  "criterion_3_graceful_retention": {
+    "total_travel": 0.8602766666666667,
+    "target_mid_satisfaction": 0.458589,
+    "mid_travel_alpha": 0.5,
+    "hr10_at_mid_alpha": 0.3295666666666667,
+    "hr10_at_alpha0": 0.3953333333333333,
+    "retention_ratio": 0.8336424957841485,
+    "pass": true
+  },
+  "audit": {
+    "audit_frac": 0.01,
+    "n_audit_examples": 150,
+    "n_checks": 16500,
+    "n_violations": 0,
+    "max_slack_bound_minus_top10min": -1.758965015411377,
+    "sound": true
+  },
+  "honesty_check_alpha0_base_rates": {
+    "criterion": "alpha=0 satisfaction per genre should reproduce Gate A3 pure-NULL base rates (~0-10% range)",
+    "per_genre_alpha0_satisfaction": {
+      "pop": 0.06953333333333334,
+      "indie rock": 0.04204666666666667,
+      "electronic": 0.030606666666666667,
+      "alternative rock": 0.029813333333333334,
+      "singer-songwriter": 0.02674,
+      "hard rock": 0.02352,
+      "soul": 0.0194,
+      "indie pop": 0.02074,
+      "punk": 0.009733333333333333,
+      "synthpop": 0.012373333333333333
+    },
+    "all_in_expected_band": true
+  },
+  "verdict": "PASS"
+}
